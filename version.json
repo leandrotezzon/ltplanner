@@ -1,30 +1,85 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "date": "2026-12-16",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.2/LT_Planner_Setup_V1.1.2.exe",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.3/LT_Planner_Setup_V1.1.3.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "Base de navegação gerada a partir da navdata padrão do simulador.",
-      "Indicador e janela de atualização do AIRAC.",
-      "Espaços aéreos: FIR, UIR, CTR, TMA, CTA, ATZ e classes A a G.",
-      "Relevo do perfil de elevação baixado automaticamente, só da região da rota."
+      "Entrar com o e-mail do cadastro feito no site (sem senha).",
+      "Primeira montagem da base bem mais rápida no MSFS 2020: lista exata de VOR, NDB e waypoints lida dos arquivos oficiais do simulador.",
+      "Se o simulador for fechado no meio, a montagem da base continua de onde parou.",
+      "Aviso na primeira vez, com tempo decorrido e estimativa do que falta.",
+      "NDBs passam a entrar na base do MSFS 2020."
     ],
     "en": [
-      "Navigation database built from the simulator's default navdata.",
-      "AIRAC indicator and update window.",
-      "Airspace: FIR, UIR, CTR, TMA, CTA, ATZ and classes A to G.",
-      "Elevation-profile terrain downloaded automatically, only for the route area."
+      "Sign in with the e-mail you registered on the website (no password).",
+      "Much faster first database build on MSFS 2020: exact VOR, NDB and waypoint list read from the simulator's official files.",
+      "If the simulator is closed halfway, the database build continues where it stopped.",
+      "First-time notice with elapsed time and estimated time remaining.",
+      "NDBs are now included in the MSFS 2020 database."
     ],
     "es": [
-      "Base de navegación generada a partir de la navdata predeterminada del simulador.",
-      "Indicador y ventana de actualización del AIRAC.",
-      "Espacios aéreos: FIR, UIR, CTR, TMA, CTA, ATZ y clases A a G.",
-      "Relieve del perfil de elevación descargado automáticamente, solo de la zona de la ruta."
+      "Entrar con el correo del registro hecho en el sitio (sin contraseña).",
+      "Primera generación de la base mucho más rápida en MSFS 2020: lista exacta de VOR, NDB y waypoints leída de los archivos oficiales del simulador.",
+      "Si el simulador se cierra a mitad, la generación de la base continúa donde se detuvo.",
+      "Aviso la primera vez, con tiempo transcurrido y estimación de lo que falta.",
+      "Los NDB pasan a incluirse en la base de MSFS 2020."
     ]
   },
-  "history": [],
+  "history": [
+    {
+      "version": "1.1.3",
+      "date": "2026-12-16",
+      "notes": {
+        "pt": [
+          "Entrar com o e-mail do cadastro feito no site (sem senha).",
+          "Primeira montagem da base bem mais rápida no MSFS 2020: lista exata de VOR, NDB e waypoints lida dos arquivos oficiais do simulador.",
+          "Se o simulador for fechado no meio, a montagem da base continua de onde parou.",
+          "Aviso na primeira vez, com tempo decorrido e estimativa do que falta.",
+          "NDBs passam a entrar na base do MSFS 2020."
+        ],
+        "en": [
+          "Sign in with the e-mail you registered on the website (no password).",
+          "Much faster first database build on MSFS 2020: exact VOR, NDB and waypoint list read from the simulator's official files.",
+          "If the simulator is closed halfway, the database build continues where it stopped.",
+          "First-time notice with elapsed time and estimated time remaining.",
+          "NDBs are now included in the MSFS 2020 database."
+        ],
+        "es": [
+          "Entrar con el correo del registro hecho en el sitio (sin contraseña).",
+          "Primera generación de la base mucho más rápida en MSFS 2020: lista exacta de VOR, NDB y waypoints leída de los archivos oficiales del simulador.",
+          "Si el simulador se cierra a mitad, la generación de la base continúa donde se detuvo.",
+          "Aviso la primera vez, con tiempo transcurrido y estimación de lo que falta.",
+          "Los NDB pasan a incluirse en la base de MSFS 2020."
+        ]
+      }
+    },
+    {
+      "version": "1.1.2",
+      "date": "2026-12-16",
+      "notes": {
+        "pt": [
+          "Base de navegação gerada a partir da navdata padrão do simulador.",
+          "Indicador e janela de atualização do AIRAC.",
+          "Espaços aéreos: FIR, UIR, CTR, TMA, CTA, ATZ e classes A a G.",
+          "Relevo do perfil de elevação baixado automaticamente, só da região da rota."
+        ],
+        "en": [
+          "Navigation database built from the simulator's default navdata.",
+          "AIRAC indicator and update window.",
+          "Airspace: FIR, UIR, CTR, TMA, CTA, ATZ and classes A to G.",
+          "Elevation-profile terrain downloaded automatically, only for the route area."
+        ],
+        "es": [
+          "Base de navegación generada a partir de la navdata predeterminada del simulador.",
+          "Indicador y ventana de actualización del AIRAC.",
+          "Espacios aéreos: FIR, UIR, CTR, TMA, CTA, ATZ y clases A a G.",
+          "Relieve del perfil de elevación descargado automáticamente, solo de la zona de la ruta."
+        ]
+      }
+    }
+  ],
   "donate": {
     "pix_key": "35251dec-efbe-4bec-b7b4-1fd1ab1b8b24",
     "pix_name": "Leandro Tezzon",
