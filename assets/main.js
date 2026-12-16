@@ -124,6 +124,22 @@
     var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
   }
 
+  // Botão flutuante de doação: aparece depois que o cartão de download sai da tela
+  // e some quando a própria seção de doação está visível.
+  (function () {
+    var f = document.getElementById("donate-float");
+    var watch = [document.querySelector(".download-card"), document.getElementById("apoie")].filter(Boolean);
+    if (!f || !watch.length || !("IntersectionObserver" in window)) return;
+    var seen = new Map();
+    f.classList.add("is-hidden");
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { seen.set(e.target, e.isIntersecting); });
+      var any = false; seen.forEach(function (v) { any = any || v; });
+      f.classList.toggle("is-hidden", any);
+    }, { threshold: 0.05 });
+    watch.forEach(function (el) { io.observe(el); });
+  })();
+
   function renderScreens() {
     var g = document.getElementById("gallery");
     var section = document.getElementById("telas");
