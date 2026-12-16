@@ -115,3 +115,17 @@ Object.assign(window.LT_I18N.es, {
   "gold.t1": "Desde 2012", "gold.t2": "Entrenamiento propio", "gold.t3": "Gratis",
   "gold.btn": "Conocer Gold"
 });
+
+// Chamada da Gold no topo
+Object.assign(window.LT_I18N.en, {
+  "goldtop.kicker": "Gold Virtual Airlines",
+  "goldtop.title": "Fly around the world with Gold",
+  "goldtop.p": "Gold has the Around the World Tour, the Garimpo Tour and many other tours to fly with us. It's free: come and meet us!",
+  "goldtop.btn": "Meet Gold", "goldtop.yt": "Watch on YouTube"
+});
+Object.assign(window.LT_I18N.es, {
+  "goldtop.kicker": "Gold Virtual Airlines",
+  "goldtop.title": "Dé la vuelta al mundo con Gold",
+  "goldtop.p": "En Gold está el Tour Vuelta al Mundo, el Tour Garimpo y varios otros tours para volar con nosotros. Es gratis: ¡venga a conocernos!",
+  "goldtop.btn": "Conocer Gold", "goldtop.yt": "Ver en YouTube"
+});

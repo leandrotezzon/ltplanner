@@ -1,33 +1,54 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "date": "2026-12-16",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.3/LT_Planner_Setup_V1.1.3.exe",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.4/LT_Planner_Setup_V1.1.4.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "Entrar com o e-mail do cadastro feito no site (sem senha).",
-      "Primeira montagem da base bem mais rápida no MSFS 2020: lista exata de VOR, NDB e waypoints lida dos arquivos oficiais do simulador.",
-      "Se o simulador for fechado no meio, a montagem da base continua de onde parou.",
-      "Aviso na primeira vez, com tempo decorrido e estimativa do que falta.",
-      "NDBs passam a entrar na base do MSFS 2020."
+      "Fixos da rota voltaram a aparecer no mapa: triângulos amarelos, nomes e altitudes da aproximação.",
+      "Base de navegação com todos os aeroportos (espera maior, com nova tentativa automática).",
+      "Aviso quando faltam as chaves gratuitas do openAIP ou da REDEMET.",
+      "Botão \"Inserir chave openAIP\" e aviso na janela da AIRAC."
     ],
     "en": [
-      "Sign in with the e-mail you registered on the website (no password).",
-      "Much faster first database build on MSFS 2020: exact VOR, NDB and waypoint list read from the simulator's official files.",
-      "If the simulator is closed halfway, the database build continues where it stopped.",
-      "First-time notice with elapsed time and estimated time remaining.",
-      "NDBs are now included in the MSFS 2020 database."
+      "Route fixes are shown on the map again: yellow triangles, names and approach altitudes.",
+      "Navigation database with all airports (longer wait, with automatic retry).",
+      "Notice when the free openAIP or REDEMET keys are missing.",
+      "\"Enter openAIP key\" button and notice in the AIRAC window."
     ],
     "es": [
-      "Entrar con el correo del registro hecho en el sitio (sin contraseña).",
-      "Primera generación de la base mucho más rápida en MSFS 2020: lista exacta de VOR, NDB y waypoints leída de los archivos oficiales del simulador.",
-      "Si el simulador se cierra a mitad, la generación de la base continúa donde se detuvo.",
-      "Aviso la primera vez, con tiempo transcurrido y estimación de lo que falta.",
-      "Los NDB pasan a incluirse en la base de MSFS 2020."
+      "Los fijos de la ruta vuelven a aparecer en el mapa: triángulos amarillos, nombres y altitudes de la aproximación.",
+      "Base de navegación con todos los aeropuertos (espera mayor, con nuevo intento automático).",
+      "Aviso cuando faltan las claves gratuitas de openAIP o de REDEMET.",
+      "Botón \"Ingresar clave openAIP\" y aviso en la ventana de AIRAC."
     ]
   },
   "history": [
+    {
+      "version": "1.1.4",
+      "date": "2026-12-16",
+      "notes": {
+        "pt": [
+          "Fixos da rota voltaram a aparecer no mapa: triângulos amarelos, nomes e altitudes da aproximação.",
+          "Base de navegação com todos os aeroportos (espera maior, com nova tentativa automática).",
+          "Aviso quando faltam as chaves gratuitas do openAIP ou da REDEMET.",
+          "Botão \"Inserir chave openAIP\" e aviso na janela da AIRAC."
+        ],
+        "en": [
+          "Route fixes are shown on the map again: yellow triangles, names and approach altitudes.",
+          "Navigation database with all airports (longer wait, with automatic retry).",
+          "Notice when the free openAIP or REDEMET keys are missing.",
+          "\"Enter openAIP key\" button and notice in the AIRAC window."
+        ],
+        "es": [
+          "Los fijos de la ruta vuelven a aparecer en el mapa: triángulos amarillos, nombres y altitudes de la aproximación.",
+          "Base de navegación con todos los aeropuertos (espera mayor, con nuevo intento automático).",
+          "Aviso cuando faltan las claves gratuitas de openAIP o de REDEMET.",
+          "Botón \"Ingresar clave openAIP\" y aviso en la ventana de AIRAC."
+        ]
+      }
+    },
     {
       "version": "1.1.3",
       "date": "2026-12-16",
