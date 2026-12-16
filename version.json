@@ -8,17 +8,20 @@
     "pt": [
       "Base de navegação gerada a partir da navdata padrão do simulador.",
       "Indicador e janela de atualização do AIRAC.",
-      "Espaços aéreos: FIR, UIR, CTR, TMA, CTA, ATZ e classes A a G."
+      "Espaços aéreos: FIR, UIR, CTR, TMA, CTA, ATZ e classes A a G.",
+      "Relevo do perfil de elevação baixado automaticamente, só da região da rota."
     ],
     "en": [
       "Navigation database built from the simulator's default navdata.",
       "AIRAC indicator and update window.",
-      "Airspace: FIR, UIR, CTR, TMA, CTA, ATZ and classes A to G."
+      "Airspace: FIR, UIR, CTR, TMA, CTA, ATZ and classes A to G.",
+      "Elevation-profile terrain downloaded automatically, only for the route area."
     ],
     "es": [
       "Base de navegación generada a partir de la navdata predeterminada del simulador.",
       "Indicador y ventana de actualización del AIRAC.",
-      "Espacios aéreos: FIR, UIR, CTR, TMA, CTA, ATZ y clases A a G."
+      "Espacios aéreos: FIR, UIR, CTR, TMA, CTA, ATZ y clases A a G.",
+      "Relieve del perfil de elevación descargado automáticamente, solo de la zona de la ruta."
     ]
   },
   "history": [],
@@ -37,11 +40,11 @@
       },
       {
         "label": {
-          "pt": "PayPal",
-          "en": "PayPal",
-          "es": "PayPal"
+          "pt": "PayPal (cartão internacional)",
+          "en": "PayPal (international cards)",
+          "es": "PayPal (tarjeta internacional)"
         },
-        "url": ""
+        "url": "https://www.paypal.com/donate/?hosted_button_id=NRFTVC4PMS5FJ"
       }
     ],
     "pix_code": "00020126580014br.gov.bcb.pix013635251dec-efbe-4bec-b7b4-1fd1ab1b8b24520400005303986540540.005802BR5914LEANDRO TEZZON6007JUNDIAI62070503***63048E6F"
