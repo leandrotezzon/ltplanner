@@ -1,0 +1,7 @@
+[
+  {"file": "01-rota-perfil.jpg", "caption": {"pt": "Rota no mapa com perfil de elevação e nuvens na rota", "en": "Route on the map with elevation profile and en-route clouds", "es": "Ruta en el mapa con perfil de elevación y nubes en ruta"}},
+  {"file": "02-rota-painel.jpg", "caption": {"pt": "Planejamento do voo: pernas, rumos, distâncias e tempos", "en": "Flight planning: legs, headings, distances and times", "es": "Planificación del vuelo: tramos, rumbos, distancias y tiempos"}},
+  {"file": "03-combustivel.jpg", "caption": {"pt": "Perfil da aeronave e cálculo de combustível", "en": "Aircraft profile and fuel calculation", "es": "Perfil de la aeronave y cálculo de combustible"}},
+  {"file": "04-espacos-aereos.jpg", "caption": {"pt": "Espaços aéreos: FIR, TMA, CTR e CTA", "en": "Airspaces: FIR, TMA, CTR and CTA", "es": "Espacios aéreos: FIR, TMA, CTR y CTA"}},
+  {"file": "05-airac.jpg", "caption": {"pt": "Base de navegação gerada a partir do próprio simulador (AIRAC)", "en": "Navigation database generated from your own simulator (AIRAC)", "es": "Base de navegación generada desde tu propio simulador (AIRAC)"}}
+]

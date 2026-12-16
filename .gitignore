@@ -1,0 +1,11 @@
+# Instaladores vão em Releases, nunca no repositório.
+*.exe
+*.zip
+*.msi
+# Nenhuma base de dados pode ser publicada.
+*.sqlite
+*.sqlite-*
+*.db
+lt-db/
+Thumbs.db
+desktop.ini

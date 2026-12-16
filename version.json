@@ -1,0 +1,49 @@
+{
+  "version": "1.1.1",
+  "date": "2026-12-15",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.1/LT_Planner_Setup_V1.1.1.exe",
+  "page_url": "https://leandrotezzon.github.io/ltplanner/",
+  "repo_url": "https://github.com/leandrotezzon/ltplanner",
+  "notes": {
+    "pt": [
+      "Base de navegação gerada a partir da navdata padrão do simulador.",
+      "Indicador e janela de atualização do AIRAC.",
+      "Espaços aéreos: FIR, UIR, CTR, TMA, CTA, ATZ e classes A a G."
+    ],
+    "en": [
+      "Navigation database built from the simulator's default navdata.",
+      "AIRAC indicator and update window.",
+      "Airspace: FIR, UIR, CTR, TMA, CTA, ATZ and classes A to G."
+    ],
+    "es": [
+      "Base de navegación generada a partir de la navdata predeterminada del simulador.",
+      "Indicador y ventana de actualización del AIRAC.",
+      "Espacios aéreos: FIR, UIR, CTR, TMA, CTA, ATZ y clases A a G."
+    ]
+  },
+  "history": [],
+  "donate": {
+    "pix_key": "35251dec-efbe-4bec-b7b4-1fd1ab1b8b24",
+    "pix_name": "Leandro Tezzon",
+    "pix_qr": "pix-qr.png",
+    "links": [
+      {
+        "label": {
+          "pt": "Doar com cartão (Mercado Pago)",
+          "en": "Donate by card (Mercado Pago)",
+          "es": "Donar con tarjeta (Mercado Pago)"
+        },
+        "url": "https://mpago.la/2uBpuRC"
+      },
+      {
+        "label": {
+          "pt": "PayPal",
+          "en": "PayPal",
+          "es": "PayPal"
+        },
+        "url": ""
+      }
+    ],
+    "pix_code": "00020126580014br.gov.bcb.pix013635251dec-efbe-4bec-b7b4-1fd1ab1b8b24520400005303986540540.005802BR5914LEANDRO TEZZON6007JUNDIAI62070503***63048E6F"
+  }
+}

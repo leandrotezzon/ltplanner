@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LT Planner — Planejador de voo gratuito para simuladores</title>
+<meta name="claude:search" content="Site de apresentação do LT Planner, um planejador de voo gratuito para simuladores de voo. Mostra os recursos, a versão atual com botão de download, como instalar, novidades e créditos das fontes de dados. Tema escuro azul com foto aérea de uma pista, em português, inglês e espanhol.">
+
+<meta name="description" content="LT Planner: planejador de voo gratuito para Microsoft Flight Simulator 2020 e 2024. Rotas, SID, STAR, aproximações, espaços aéreos, meteorologia e tráfego online. Somente para simulação.">
+<meta property="og:title" content="LT Planner">
+<meta property="og:description" content="Planejador de voo gratuito para simuladores. Somente para simulação.">
+<meta property="og:image" content="assets/img/compartilhar.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d1424">
+<link rel="icon" href="assets/img/icone.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#inicio" aria-label="LT Planner">
+    <img src="assets/img/logo-pequeno.png" alt="LT Planner" width="420" height="108">
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#nuvens" data-i18n="nav.clouds">Nuvens no perfil</a>
+    <a href="#recursos" data-i18n="nav.features">Recursos</a>
+    <a href="#telas" data-i18n="nav.screens">Telas</a>
+    <a href="#instalar" data-i18n="nav.install">Instalar</a>
+    <a href="#novidades" data-i18n="nav.news">Novidades</a>
+    <a href="#creditos" data-i18n="nav.credits">Créditos</a>
+  </nav>
+  <div class="langs" role="group" aria-label="Idioma">
+    <button type="button" data-lang="pt">PT</button>
+    <button type="button" data-lang="en">EN</button>
+    <button type="button" data-lang="es">ES</button>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="hero">
+    <img class="hero-img" src="assets/img/hero.jpg" alt="" width="2040" height="1292">
+    <div class="hero-fade"></div>
+    <img class="hero-logo" src="assets/img/logo.png" alt="LT Planner" width="1400" height="360">
+  </section>
+
+  <section class="intro">
+    <div class="intro-text">
+      <h1 data-i18n="hero.title">Planeje seus voos no simulador, do táxi ao pouso.</h1>
+      <p class="lead" data-i18n="hero.lead">Rotas com aerovias, SID, STAR e aproximações, espaços aéreos, meteorologia e tráfego online num só lugar. Gratuito, para Microsoft Flight Simulator 2020 e 2024.</p>
+      <ul class="chips">
+        <li data-i18n="hero.chip1">Gratuito</li>
+        <li>Windows 10/11</li>
+        <li>MSFS 2020 · MSFS 2024</li>
+        <li data-i18n="hero.chip4">Português · English · Español</li>
+      </ul>
+    </div>
+    <div class="download-card">
+      <p class="dl-label" data-i18n="dl.label">Versão atual</p>
+      <p class="dl-version"><span id="dl-version">—</span></p>
+      <p class="dl-date" id="dl-date"></p>
+      <a id="dl-button" class="btn btn-primary" href="#instalar" data-i18n="dl.button">Baixar o LT Planner</a>
+      <p class="dl-note" data-i18n="dl.note">Instalador para Windows. Somente para simulação.</p>
+    </div>
+  </section>
+
+  <section id="nuvens" class="section feature">
+    <div class="feature-text">
+      <p class="tag" data-i18n="clouds.tag">Exclusivo do LT Planner</p>
+      <h2 data-i18n="clouds.title">Veja as nuvens no perfil do voo e escolha uma altitude livre delas</h2>
+      <p data-i18n="clouds.d1">O perfil de elevação mostra o relevo e, por cima dele, as camadas de nuvem na posição certa de cada trecho da rota, com base e topo. Assim você enxerga antes da decolagem em que altitude dá para voar longe das nuvens.</p>
+      <ul class="checks">
+        <li data-i18n="clouds.l1">Com o Active Sky aberto: usa a meteorologia que ele está aplicando no simulador.</li>
+        <li data-i18n="clouds.l2">Sem o simulador: usa a previsão gratuita do Open-Meteo, combinada com os METAR dos aeroportos próximos.</li>
+        <li data-i18n="clouds.l3">Atualiza sozinho enquanto você ajusta a rota.</li>
+      </ul>
+    </div>
+    <figure class="profile-art" aria-label="Ilustração do perfil de elevação com nuvens">
+      <svg viewBox="0 0 640 300" role="img">
+        <rect width="640" height="300" fill="#111921"/>
+        <g stroke="#2c3e4e" stroke-width="1">
+          <line x1="40" y1="60" x2="630" y2="60"/><line x1="40" y1="120" x2="630" y2="120"/><line x1="40" y1="180" x2="630" y2="180"/><line x1="40" y1="240" x2="630" y2="240"/>
+        </g>
+        <g fill="#a9c5da" font-size="12" font-family="Segoe UI, sans-serif">
+          <text x="6" y="64">FL150</text><text x="6" y="124">FL100</text><text x="6" y="184">5000</text><text x="16" y="244">GND</text>
+        </g>
+        <path d="M40 262 L90 240 L130 250 L190 196 L230 214 L290 168 L330 190 L380 206 L440 160 L480 186 L540 222 L590 236 L630 248 L630 300 L40 300 Z" fill="#3b5a3f"/>
+        <g fill="#e8f1f8" opacity=".92">
+          <ellipse cx="200" cy="140" rx="60" ry="15"/><ellipse cx="235" cy="132" rx="38" ry="13"/>
+          <ellipse cx="420" cy="128" rx="72" ry="17"/><ellipse cx="455" cy="118" rx="42" ry="15"/>
+          <ellipse cx="560" cy="152" rx="50" ry="12"/>
+        </g>
+        <rect x="40" y="82" width="590" height="22" fill="#4ade80" opacity=".16"/>
+        <path d="M40 262 L120 120 L160 92 L560 92 L610 200 L630 248" fill="none" stroke="#1fb5ea" stroke-width="3"/>
+        <g fill="#1fb5ea"><circle cx="160" cy="92" r="5"/><circle cx="360" cy="92" r="5"/><circle cx="560" cy="92" r="5"/></g>
+        <text x="300" y="80" fill="#4ade80" font-size="13" font-family="Segoe UI, sans-serif" data-i18n="clouds.svg">Altitude livre de nuvens</text>
+      </svg>
+      <figcaption class="muted small" data-i18n="clouds.cap">Ilustração. A tela real do programa entra aqui.</figcaption>
+    </figure>
+  </section>
+
+  <section id="recursos" class="section">
+    <h2 data-i18n="features.title">O que o LT Planner faz</h2>
+    <div class="grid">
+      <article class="card">
+        <h3 data-i18n="f1.t">Plano de voo completo</h3>
+        <p data-i18n="f1.d">Rota por aerovias e fixos, SID, STAR e aproximações por pista, com rumo magnético, distância e tempo entre fixos e o perfil vertical do voo.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="f2.t">Dados do seu próprio simulador</h3>
+        <p data-i18n="f2.d">Aeroportos, pistas, pátios, gates e navegação gerados no seu computador a partir da navdata padrão do simulador. Um indicador avisa quando o AIRAC muda.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="f3.t">Espaços aéreos</h3>
+        <p data-i18n="f3.d">FIR, UIR, CTR, TMA, CTA, ATZ e classes A a G no mapa, com limites verticais e frequência.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="f4.t">Meteorologia na rota</h3>
+        <p data-i18n="f4.d">METAR e TAF, REDEMET para o Brasil (com a sua chave), Active Sky e Open-Meteo para vento e nuvens ao longo do corredor da rota.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="f5.t">Tráfego online</h3>
+        <p data-i18n="f5.d">Veja no mapa os pilotos e controladores conectados à VATSIM e à IVAO.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="f6.t">Aeronave e combustível</h3>
+        <p data-i18n="f6.d">Cadastre perfis de aeronave com desempenho e combustível e acompanhe a posição do avião ao vivo conectado ao simulador.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="f7.t">Cartas e mapas</h3>
+        <p data-i18n="f7.d">Insira as suas cartas aeronáuticas sobre o mapa e escolha entre vários tipos de mapa base.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="f8.t">Exporta para o simulador</h3>
+        <p data-i18n="f8.d">Salve o plano em .pln para carregar no Microsoft Flight Simulator e no GPS da aeronave.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="telas" class="section">
+    <h2 data-i18n="screens.title">Telas</h2>
+    <p class="muted" data-i18n="screens.lead">Algumas telas do LT Planner.</p>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section id="instalar" class="section">
+    <h2 data-i18n="install.title">Como instalar</h2>
+    <ol class="steps">
+      <li data-i18n="install.s1">Baixe o instalador na versão atual, acima.</li>
+      <li data-i18n="install.s2">Execute o arquivo e siga as etapas. O Windows pode pedir confirmação por ser um programa novo.</li>
+      <li data-i18n="install.s3">Abra o simulador e espere o menu principal.</li>
+      <li data-i18n="install.s4">No LT Planner, vá em Configurações › Atualizar AIRAC para gerar a base no seu computador.</li>
+      <li data-i18n="install.s5">Opcional: Configurações › Atualizar espaços aéreos (FIR e UIR sem chave; CTR, TMA e classes com a sua chave gratuita do openAIP).</li>
+    </ol>
+    <div class="note">
+      <strong data-i18n="install.upd.t">Atualizações automáticas</strong>
+      <p data-i18n="install.upd.d">Quando sair uma versão nova, o LT Planner avisa ao abrir e traz o link para baixar.</p>
+    </div>
+    <h3 data-i18n="req.title">Requisitos</h3>
+    <ul class="plain">
+      <li data-i18n="req.1">Windows 10 ou 11, 64 bits.</li>
+      <li data-i18n="req.2">Microsoft Flight Simulator 2020 ou 2024 instalado no mesmo computador.</li>
+      <li data-i18n="req.3">Internet para mapas, meteorologia, tráfego online e espaços aéreos.</li>
+    </ul>
+  </section>
+
+  <section id="novidades" class="section">
+    <h2 data-i18n="news.title">Novidades</h2>
+    <div id="changelog" class="changelog"><p class="muted">—</p></div>
+  </section>
+
+  <section id="apoie" class="section support">
+    <h2 data-i18n="support.title">Apoie o projeto</h2>
+    <p data-i18n="support.d">O LT Planner é gratuito e sempre vai ser. Se ele ajudou nos seus voos, uma doação voluntária ajuda a manter o desenvolvimento.</p>
+    <div class="donate" id="donate" hidden>
+      <div class="donate-box" id="donate-pix" hidden>
+        <h3>PIX</h3>
+        <img id="pix-qr" class="pix-qr" alt="QR Code PIX" hidden>
+        <p class="muted small" data-i18n="support.pixkey">Chave PIX</p>
+        <p class="pix-key"><code id="pix-key"></code></p>
+        <p class="muted small" id="pix-name"></p>
+        <button type="button" class="btn btn-outline" id="pix-copy" data-i18n="support.copy">Copiar chave PIX</button>
+        <button type="button" class="btn btn-outline" id="pix-code-copy" data-i18n="support.copycode" hidden>Copiar código PIX (copia e cola)</button>
+      </div>
+      <div class="donate-box" id="donate-links" hidden>
+        <h3 data-i18n="support.card">Cartão de crédito e outros</h3>
+        <p class="muted small" data-i18n="support.cardnote">Pagamento feito no site seguro do serviço escolhido. O LT Planner não recebe nem guarda dados de cartão.</p>
+        <div id="donate-buttons" class="donate-buttons"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="creditos" class="section credits">
+    <h2 data-i18n="credits.title">Créditos e avisos</h2>
+    <p class="author"><span data-i18n="footer.dev">Desenvolvido por</span> <strong>Leandro Tezzon</strong>. <span data-i18n="credits.contact">Dúvidas, sugestões e erros:</span> <a class="contact-link" href="#creditos"><span class="contact-addr">—</span></a></p>
+    <p class="warn" data-i18n="credits.sim">Somente para simulação. Nunca use o LT Planner para navegação real.</p>
+    <h3 data-i18n="credits.data">Fontes de dados</h3>
+    <ul class="plain">
+      <li data-i18n="credits.d1">Navegação, aeroportos e procedimentos: navdata padrão do simulador instalado no seu computador, lida pela SimConnect. Nenhuma base é distribuída com o programa.</li>
+      <li>OurAirports — ourairports.com (<span data-i18n="credits.pd">domínio público</span>)</li>
+      <li>VATSpy Data Project — FIR/UIR (CC BY-SA 4.0)</li>
+      <li><a href="https://www.openaip.net" target="_blank" rel="noopener">openAIP</a> — <span data-i18n="credits.oa">espaços aéreos</span> (CC BY-NC 4.0)</li>
+      <li>© OpenStreetMap contributors — <span data-i18n="credits.osm">mapa base</span></li>
+      <li><a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo.com</a> — <span data-i18n="credits.om">previsão do tempo</span> (CC BY 4.0)</li>
+    </ul>
+    <p class="muted small" data-i18n="credits.tm">Microsoft Flight Simulator é marca da Microsoft Corporation. Active Sky é marca da HiFi Simulation Software. O LT Planner é um projeto independente, sem vínculo com essas empresas nem com qualquer fornecedor de navdata.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> LT Planner · <span data-i18n="footer.dev">Desenvolvido por</span> <strong>Leandro Tezzon</strong></span>
+  <span class="footer-links"><a class="contact-link" href="#creditos" data-i18n="footer.contact">Contato</a> <a id="repo-link" href="#" hidden>GitHub</a></span>
+</footer>
+
+<script src="assets/i18n.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
