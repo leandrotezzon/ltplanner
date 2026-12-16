@@ -45,7 +45,7 @@ window.LT_I18N = {
     "credits.title": "Credits and notices", "credits.sim": "Simulation use only. Never use LT Planner for real-world navigation.",
     "credits.data": "Data sources",
     "credits.d1": "Navigation, airports and procedures: the default navdata of the simulator installed on your computer, read through SimConnect. No database is shipped with the program.",
-    "credits.pd": "public domain", "credits.oa": "airspace", "credits.osm": "base map",
+    "credits.pd": "public domain", "credits.oa": "airspace", "credits.globe": "elevation profile terrain", "credits.osm": "base map",
     "dl.released": "Released on", "dl.soon": "Coming soon"
   },
   es: {
@@ -92,7 +92,7 @@ window.LT_I18N = {
     "credits.title": "Créditos y avisos", "credits.sim": "Solo para simulación. Nunca use LT Planner para navegación real.",
     "credits.data": "Fuentes de datos",
     "credits.d1": "Navegación, aeropuertos y procedimientos: navdata predeterminada del simulador instalado en su equipo, leída por SimConnect. No se distribuye ninguna base con el programa.",
-    "credits.pd": "dominio público", "credits.oa": "espacio aéreo", "credits.osm": "mapa base",
+    "credits.pd": "dominio público", "credits.oa": "espacio aéreo", "credits.globe": "relieve del perfil de elevación", "credits.osm": "mapa base",
     "dl.released": "Publicada el", "dl.soon": "Próximamente"
   }
 };
