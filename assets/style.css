@@ -150,3 +150,31 @@ img { max-width: 100%; display: block; }
 /* Logo original sobre a foto da capa */
 .hero-logo { position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); width: min(78%, 1000px); height: auto; filter: drop-shadow(0 6px 18px rgba(0,0,0,.55)); }
 #pix-code-copy { margin-top: 8px; }
+
+/* Chamada para doação (topo e cartão de download) */
+.donate-cta {
+  display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
+  padding: 7px 14px; background: var(--yellow); color: #1a1400; font-weight: 700; font-size: 14px;
+  text-decoration: none; animation: lt-pulse 2.2s ease-in-out infinite;
+}
+.donate-cta:hover { background: #fff07a; animation-play-state: paused; }
+.donate-cta .heart, .dl-donate .heart { color: #e0245e; }
+.dl-donate {
+  display: block; margin-top: 12px; padding: 10px 12px; border: 1px solid var(--yellow);
+  color: var(--yellow); font-weight: 700; font-size: 14px; text-align: center; text-decoration: none;
+}
+.dl-donate:hover { background: rgba(255, 223, 64, .12); }
+.dl-donate .heart { display: inline-block; animation: lt-beat 1.4s ease-in-out infinite; }
+@keyframes lt-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 223, 64, .55); }
+  50% { box-shadow: 0 0 0 7px rgba(255, 223, 64, 0); }
+}
+@keyframes lt-beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.25); } 30% { transform: scale(1); } }
+@media (max-width: 820px) { .donate-cta { margin-left: auto; padding: 6px 10px; font-size: 13px; } }
+@media (prefers-reduced-motion: reduce) { .donate-cta, .dl-donate .heart { animation: none; } }
+@media (max-width: 520px) {
+  .topbar { gap: 8px; padding: 8px 10px; }
+  .brand img { height: 28px; }
+  .donate-cta { padding: 5px 8px; font-size: 12px; }
+  .langs button { padding: 4px 6px; }
+}
