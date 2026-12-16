@@ -45,7 +45,7 @@ window.LT_I18N = {
     "credits.title": "Credits and notices", "credits.sim": "Simulation use only. Never use LT Planner for real-world navigation.",
     "credits.data": "Data sources",
     "credits.d1": "Navigation, airports and procedures: the default navdata of the simulator installed on your computer, read through SimConnect. No database is shipped with the program.",
-    "credits.pd": "public domain", "credits.oa": "airspace", "credits.globe": "elevation profile terrain", "credits.osm": "base map",
+    "credits.pd": "public domain", "credits.oa": "airspace", "credits.globe": "elevation profile terrain", "privacy.title": "Privacy policy", "privacy.p1": "The first time you open LT Planner, it asks for your first name, last name, e-mail and how you heard about it. This data is only used so the developer knows who uses LT Planner and can contact you about news and support. It is never sold or shared with anyone.", "privacy.p2": "The data is stored in a cloud database (Supabase) that only the developer can read. The program also keeps a copy on your computer, so it does not ask again if you reinstall. To see, correct or delete your data, write to the contact above.", "privacy.p3": "LT Planner does not collect your location, your flights or anything from your computer. Donations are made directly via PIX, Mercado Pago or PayPal; LT Planner never receives card data.", "credits.osm": "base map",
     "dl.released": "Released on", "dl.soon": "Coming soon"
   },
   es: {
@@ -92,7 +92,7 @@ window.LT_I18N = {
     "credits.title": "Créditos y avisos", "credits.sim": "Solo para simulación. Nunca use LT Planner para navegación real.",
     "credits.data": "Fuentes de datos",
     "credits.d1": "Navegación, aeropuertos y procedimientos: navdata predeterminada del simulador instalado en su equipo, leída por SimConnect. No se distribuye ninguna base con el programa.",
-    "credits.pd": "dominio público", "credits.oa": "espacio aéreo", "credits.globe": "relieve del perfil de elevación", "credits.osm": "mapa base",
+    "credits.pd": "dominio público", "credits.oa": "espacio aéreo", "credits.globe": "relieve del perfil de elevación", "privacy.title": "Política de privacidad", "privacy.p1": "La primera vez que abre LT Planner, le pide nombre, apellido, correo y cómo conoció el programa. Estos datos solo se usan para que el desarrollador sepa quién usa LT Planner y pueda contactarle sobre novedades y soporte. Nunca se venden ni se comparten con nadie.", "privacy.p2": "Los datos se guardan en una base de datos en la nube (Supabase) que solo el desarrollador puede leer. El programa también guarda una copia en su computadora, para no pedir el registro de nuevo si reinstala. Para ver, corregir o borrar sus datos, escriba al contacto de arriba.", "privacy.p3": "LT Planner no recopila su ubicación, sus vuelos ni nada de su computadora. Las donaciones se hacen directamente por PIX, Mercado Pago o PayPal; LT Planner nunca recibe datos de tarjeta.", "credits.osm": "mapa base",
     "dl.released": "Publicada el", "dl.soon": "Próximamente"
   }
 };
