@@ -233,3 +233,28 @@ a.acc-small { color: var(--cyan); }
 .donate-who.ok { color: var(--green); font-weight: 700; }
 .donated.donate-float, .donated.donate-cta, .donated.dl-donate { display: none !important; }
 @media (max-width: 520px) { .acc-row { grid-template-columns: 1fr; } .acc-hello { display: none; } }
+
+/* Destaque: Gold Virtual Airlines */
+.gold-card {
+  display: grid; grid-template-columns: 1.6fr 1fr; gap: 28px; align-items: center;
+  background: linear-gradient(120deg, #0b1a33 0%, #10264a 60%, #1b2f4f 100%);
+  border-left: 6px solid #f2b51e; padding: 32px 36px;
+}
+.gold-kicker { color: #f2b51e; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 13px; margin: 0 0 6px; }
+.gold-card h2 { margin: 0 0 10px; color: #fff; font-size: 30px; }
+.gold-card p { color: #d6e2f2; max-width: 620px; }
+.gold-tags { list-style: none; padding: 0; margin: 14px 0 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+.gold-tags li { border: 1px solid rgba(242,181,30,.55); color: #ffe6a6; padding: 3px 12px; font-size: 14px; }
+.gold-btn { background: #f2b51e; color: #0b1a33; font-weight: 700; border: 0; }
+.gold-btn:hover { background: #ffc93d; color: #0b1a33; }
+.gold-mark { display: flex; flex-direction: column; align-items: center; text-decoration: none; justify-self: center; }
+.gold-word { font: italic 900 72px/1 "Segoe UI", Arial, sans-serif; color: #fff; letter-spacing: .02em; transform: skewX(-8deg); }
+.gold-sub { color: #f2b51e; font-weight: 700; letter-spacing: .2em; font-size: 14px; margin-top: 4px; }
+.gold-mark:hover .gold-word { color: #ffe6a6; }
+@media (max-width: 760px) {
+  .gold-card { grid-template-columns: 1fr; padding: 24px; }
+  .gold-mark { order: -1; justify-self: start; align-items: flex-start; }
+  .gold-word { font-size: 48px; }
+}
+.gold-card h2::after { background: #f2b51e; }
+.gold-kicker { color: #f2b51e !important; }

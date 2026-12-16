@@ -99,3 +99,19 @@ window.LT_I18N = {
 window.LT_I18N.pt["dl.released"] = "Publicada em";
 window.LT_I18N.pt["dl.soon"] = "Em breve";
 window.LT_I18N.pt["support.copied"] = "Copiado!";
+
+// Destaque: Gold Virtual Airlines
+Object.assign(window.LT_I18N.en, {
+  "gold.kicker": "Recommended virtual airline",
+  "gold.title": "Want to fly like in real life?",
+  "gold.p": "At Gold Virtual Airlines you fly airline and air taxi flights in your simulator, with in-house training and a welcoming crew. Whether you want to learn to fly the right way or just have fun, joining is free.",
+  "gold.t1": "Since 2012", "gold.t2": "In-house training", "gold.t3": "Free",
+  "gold.btn": "Meet Gold"
+});
+Object.assign(window.LT_I18N.es, {
+  "gold.kicker": "Aerolínea virtual recomendada",
+  "gold.title": "¿Quiere volar como en la vida real?",
+  "gold.p": "En Gold Virtual Airlines usted hace vuelos comerciales y de taxi aéreo en el simulador, con entrenamiento propio y una tripulación que acoge. Ya sea para aprender a volar de la forma correcta o solo para divertirse, participar es gratis.",
+  "gold.t1": "Desde 2012", "gold.t2": "Entrenamiento propio", "gold.t3": "Gratis",
+  "gold.btn": "Conocer Gold"
+});
