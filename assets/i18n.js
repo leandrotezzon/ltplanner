@@ -4,7 +4,7 @@ window.LT_I18N = {
   en: {
     "footer.dev": "Developed by", "footer.contact": "Contact", "credits.contact": "Questions, suggestions and bugs:",
     "nav.clouds": "Clouds in the profile",
-    "clouds.tag": "Only in LT Planner", "clouds.title": "See the clouds in your flight profile and pick an altitude clear of them",
+    "clouds.tag": "Weather in the profile", "clouds.title": "See the clouds in your flight profile and pick an altitude clear of them",
     "clouds.d1": "The elevation profile shows the terrain and, above it, the cloud layers at the right place on each leg of the route, with base and top. Before takeoff you can see which altitude keeps you clear of the clouds.",
     "clouds.l1": "With Active Sky running: uses the weather it is applying in the simulator.",
     "clouds.l2": "Without the simulator: uses the free Open-Meteo forecast, combined with METARs from nearby airports.",
@@ -51,7 +51,7 @@ window.LT_I18N = {
   es: {
     "footer.dev": "Desarrollado por", "footer.contact": "Contacto", "credits.contact": "Dudas, sugerencias y errores:",
     "nav.clouds": "Nubes en el perfil",
-    "clouds.tag": "Exclusivo de LT Planner", "clouds.title": "Vea las nubes en el perfil del vuelo y elija una altitud libre de ellas",
+    "clouds.tag": "Meteorología en el perfil", "clouds.title": "Vea las nubes en el perfil del vuelo y elija una altitud libre de ellas",
     "clouds.d1": "El perfil de elevación muestra el relieve y, encima, las capas de nubes en la posición correcta de cada tramo de la ruta, con base y tope. Antes del despegue usted ve a qué altitud puede volar lejos de las nubes.",
     "clouds.l1": "Con Active Sky abierto: usa la meteorología que aplica en el simulador.",
     "clouds.l2": "Sin el simulador: usa el pronóstico gratuito de Open-Meteo, combinado con los METAR de los aeropuertos cercanos.",
