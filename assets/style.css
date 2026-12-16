@@ -196,3 +196,40 @@ img { max-width: 100%; display: block; }
 }
 @media (max-width: 520px) { .donate-float { right: 14px; bottom: 14px; padding: 10px 14px; font-size: 14px; } }
 @media (prefers-reduced-motion: reduce) { .donate-float, .donate-float .heart { animation: none; } }
+
+/* Conta do usuário */
+.account { display: flex; align-items: center; gap: 8px; }
+.acc-btn { background: transparent; color: var(--text); border: 1px solid var(--line); padding: 5px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+.acc-btn:hover { border-color: var(--cyan); color: #fff; }
+.acc-hello { color: var(--muted); font-size: 14px; white-space: nowrap; max-width: 160px; overflow: hidden; text-overflow: ellipsis; }
+.acc-backdrop { position: fixed; inset: 0; z-index: 50; background: rgba(5, 10, 20, .78); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.acc-backdrop[hidden] { display: none; }
+.acc-box { position: relative; width: 100%; max-width: 480px; max-height: 92vh; overflow: auto; background: var(--bg-2); border: 1px solid var(--line); padding: 26px 26px 20px; }
+.acc-box h2 { margin: 0 0 10px; font-size: 22px; color: #fff; }
+.acc-x { position: absolute; top: 8px; right: 10px; background: none; border: 0; color: var(--muted); font-size: 26px; cursor: pointer; line-height: 1; }
+.acc-x:hover { color: #fff; }
+.acc-field { display: block; margin: 10px 0; }
+.acc-field span { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.acc-box input[type=text], .acc-box input[type=email], .acc-box input[type=password], .acc-box select {
+  width: 100%; background: var(--card); color: #fff; border: 1px solid var(--line); padding: 9px 10px; font: inherit; font-size: 15px; }
+.acc-box input:focus, .acc-box select:focus { outline: none; border-color: var(--cyan); }
+.acc-box input[name=other] { margin-top: -2px; }
+.acc-code { letter-spacing: 6px; font-size: 22px !important; text-align: center; }
+.acc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.acc-row .acc-field { margin: 10px 0 0; }
+.acc-check { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0 6px; font-size: 13px; color: var(--text); }
+.acc-check input { margin-top: 3px; }
+.acc-box .btn-primary { margin-top: 14px; border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.acc-box .btn-primary:disabled { opacity: .6; cursor: wait; }
+.acc-link { background: none; border: 0; padding: 0; color: var(--cyan); font: inherit; font-size: 14px; cursor: pointer; text-decoration: underline; }
+.acc-links { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+.acc-alt { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+.acc-small { display: inline-block; font-size: 13px; color: var(--muted); margin: 6px 0 0; }
+a.acc-small { color: var(--cyan); }
+.acc-why { background: rgba(31, 181, 234, .12); border-left: 3px solid var(--cyan); padding: 8px 10px; font-size: 14px; }
+.acc-msg { margin: 12px 0 0; color: var(--red); font-weight: 700; font-size: 14px; }
+.acc-msg.ok { color: var(--green); }
+.donate-who { text-align: center; color: var(--muted); }
+.donate-who.ok { color: var(--green); font-weight: 700; }
+.donated.donate-float, .donated.donate-cta, .donated.dl-donate { display: none !important; }
+@media (max-width: 520px) { .acc-row { grid-template-columns: 1fr; } .acc-hello { display: none; } }

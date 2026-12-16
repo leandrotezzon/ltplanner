@@ -1,0 +1,241 @@
+// LT Planner — cadastro simples no site (sem senha).
+// Cadastro: nome completo, e-mail e como conheceu. Entrar: só o e-mail.
+// A chave abaixo é a chave PÚBLICA do projeto: ela não lê as tabelas; só chama as funções
+// lt_cadastrar / lt_entrar / lt_doacao, que respondem apenas "cadastrado?" e "doou?".
+(function () {
+  var SUPABASE_URL = "https://fzoahwuywxwrwekesjpq.supabase.co";
+  var SUPABASE_KEY = "sb_publishable_P77ELaeGpiP-2Rk6j_erag_5hKJ7t77";
+  var STORE = "lt-usuario";
+  var SOURCES = ["youtube", "instagram", "facebook", "grupo", "forum", "amigo", "google", "outro"];
+  var EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/;
+
+  var TX = {
+    pt: {
+      enter: "Entrar", create: "Cadastrar", logout: "Sair", hello: "Olá,",
+      email: "E-mail", name: "Nome completo",
+      source: "Como você conheceu o LT Planner?", select: "Selecione…", other_ph: "Conte onde foi",
+      src_youtube: "YouTube", src_instagram: "Instagram", src_facebook: "Facebook", src_grupo: "Grupo de WhatsApp ou Telegram",
+      src_forum: "Discord ou fórum de simulação", src_amigo: "Indicação de um amigo", src_google: "Pesquisa no Google", src_outro: "Outro",
+      consent: "Concordo que meus dados sejam guardados para contato sobre o LT Planner (novidades e suporte). Eles não são vendidos nem compartilhados.",
+      privacy: "Política de privacidade",
+      login_title: "Entrar", login_text: "Digite o e-mail do seu cadastro.",
+      login_need: "Entre ou faça seu cadastro para baixar o LT Planner. É grátis e rápido.",
+      donate_need: "Entre com seu e-mail para a doação ficar ligada ao seu cadastro.",
+      signup_title: "Fazer cadastro", have: "Já tenho cadastro", no_account: "Ainda não tem cadastro?",
+      not_found: "Este e-mail ainda não tem cadastro. Faça agora, é rápido:",
+      already: "Este e-mail já tinha cadastro. Você já está dentro.",
+      welcome: "Cadastro feito. Bem-vindo ao LT Planner!", wait: "Aguarde…",
+      e_name: "Digite seu nome completo (nome e sobrenome).", e_email: "Informe um e-mail válido.",
+      e_source: "Escolha como conheceu o LT Planner.", e_other: "Conte onde conheceu o LT Planner.",
+      e_consent: "Marque a caixa de concordância para continuar.",
+      e_net: "Sem conexão com o servidor. Tente de novo em instantes.", e_generic: "Não foi possível concluir. Tente de novo.",
+      thanks: "Obrigado por apoiar o LT Planner!"
+    },
+    en: {
+      enter: "Sign in", create: "Sign up", logout: "Sign out", hello: "Hi,",
+      email: "E-mail", name: "Full name",
+      source: "How did you hear about LT Planner?", select: "Select…", other_ph: "Tell us where",
+      src_youtube: "YouTube", src_instagram: "Instagram", src_facebook: "Facebook", src_grupo: "WhatsApp or Telegram group",
+      src_forum: "Discord or flight sim forum", src_amigo: "A friend told me", src_google: "Google search", src_outro: "Other",
+      consent: "I agree that my data is stored to contact me about LT Planner (news and support). It is never sold or shared.",
+      privacy: "Privacy policy",
+      login_title: "Sign in", login_text: "Enter the e-mail you signed up with.",
+      login_need: "Sign in or sign up to download LT Planner. It is free and quick.",
+      donate_need: "Sign in with your e-mail so your donation is linked to you.",
+      signup_title: "Sign up", have: "I already signed up", no_account: "Not signed up yet?",
+      not_found: "This e-mail is not signed up yet. Do it now, it is quick:",
+      already: "This e-mail was already signed up. You are in.",
+      welcome: "Signed up. Welcome to LT Planner!", wait: "Please wait…",
+      e_name: "Enter your full name (first and last name).", e_email: "Please enter a valid e-mail.",
+      e_source: "Choose how you heard about LT Planner.", e_other: "Tell us where you heard about LT Planner.",
+      e_consent: "Tick the consent box to continue.",
+      e_net: "Cannot reach the server. Try again in a moment.", e_generic: "Could not finish. Please try again.",
+      thanks: "Thank you for supporting LT Planner!"
+    },
+    es: {
+      enter: "Entrar", create: "Registrarse", logout: "Salir", hello: "Hola,",
+      email: "Correo electrónico", name: "Nombre completo",
+      source: "¿Cómo conoció LT Planner?", select: "Seleccione…", other_ph: "Cuéntenos dónde",
+      src_youtube: "YouTube", src_instagram: "Instagram", src_facebook: "Facebook", src_grupo: "Grupo de WhatsApp o Telegram",
+      src_forum: "Discord o foro de simulación", src_amigo: "Recomendación de un amigo", src_google: "Búsqueda en Google", src_outro: "Otro",
+      consent: "Acepto que mis datos se guarden para contactarme sobre LT Planner (novedades y soporte). No se venden ni se comparten.",
+      privacy: "Política de privacidad",
+      login_title: "Entrar", login_text: "Escriba el correo de su registro.",
+      login_need: "Entre o regístrese para descargar LT Planner. Es gratis y rápido.",
+      donate_need: "Entre con su correo para que la donación quede vinculada a su registro.",
+      signup_title: "Registrarse", have: "Ya me registré", no_account: "¿Todavía no se registró?",
+      not_found: "Este correo todavía no está registrado. Hágalo ahora, es rápido:",
+      already: "Este correo ya estaba registrado. Ya está dentro.",
+      welcome: "Registro hecho. ¡Bienvenido a LT Planner!", wait: "Espere…",
+      e_name: "Escriba su nombre completo (nombre y apellido).", e_email: "Ingrese un correo válido.",
+      e_source: "Elija cómo conoció LT Planner.", e_other: "Cuéntenos dónde conoció LT Planner.",
+      e_consent: "Marque la casilla de aceptación para continuar.",
+      e_net: "Sin conexión con el servidor. Intente de nuevo en un momento.", e_generic: "No fue posible completar. Intente de nuevo.",
+      thanks: "¡Gracias por apoyar LT Planner!"
+    }
+  };
+
+  var lang = "pt", user = null, listeners = [], pending = null, view = "login", ctx = {};
+  function tx(k) { return (TX[lang] || TX.pt)[k] || TX.pt[k] || k; }
+
+  function load() { try { user = JSON.parse(localStorage.getItem(STORE) || "null"); } catch (e) { user = null; } }
+  function save(u) { user = u; try { u ? localStorage.setItem(STORE, JSON.stringify(u)) : localStorage.removeItem(STORE); } catch (e) { /* modo privado */ } }
+
+  function rpc(fn, args) {
+    return fetch(SUPABASE_URL + "/rest/v1/rpc/" + fn, { method: "POST",
+      headers: { apikey: SUPABASE_KEY, "Content-Type": "application/json" }, body: JSON.stringify(args) })
+      .then(function (r) {
+        return r.json().catch(function () { return null; }).then(function (d) {
+          if (!r.ok) { var e = new Error((d && d.message) || ("HTTP " + r.status)); e.code = d && d.code; throw e; }
+          return d;
+        });
+      }, function () { var e = new Error("net"); e.code = "net"; throw e; });
+  }
+  function errMsg(e) {
+    if (e && e.code === "net") return tx("e_net");
+    if (e && /email/i.test(e.message || "")) return tx("e_email");
+    return tx("e_generic");
+  }
+  function emit() { listeners.forEach(function (f) { try { f(user); } catch (e) { /* ignora */ } }); renderBar(); }
+
+  // Confere no banco se o e-mail guardado ainda existe e se já doou.
+  function refresh() {
+    if (!user) return Promise.resolve(null);
+    return rpc("lt_entrar", { p_email: user.email, p_idioma: lang }).then(function (r) {
+      if (r && r.existe) { save(Object.assign({}, user, { doou: !!r.doou })); } else if (r) { save(null); }
+      emit(); return user;
+    }, function () { emit(); return user; });
+  }
+
+  // ------------------------------------------------------------ janela
+  var modal, body, msgEl;
+  function el(tag, attrs, kids) {
+    var n = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) {
+      if (k === "text") n.textContent = attrs[k];
+      else if (k === "on") Object.keys(attrs.on).forEach(function (ev) { n.addEventListener(ev, attrs.on[ev]); });
+      else n.setAttribute(k, attrs[k]);
+    });
+    (kids || []).forEach(function (c) { if (c) n.appendChild(c); });
+    return n;
+  }
+  function field(label, input) { return el("label", { "class": "acc-field" }, [el("span", { text: label }), input]); }
+  function input(type, name, extra) { return el("input", Object.assign({ type: type, name: name }, extra || {})); }
+  function link(text, fn) { return el("button", { type: "button", "class": "acc-link", text: text, on: { click: fn } }); }
+  function say(text, ok) { msgEl.textContent = text || ""; msgEl.className = "acc-msg" + (ok ? " ok" : ""); msgEl.hidden = !text; }
+  function busy(btn, on) { btn.disabled = on; if (on) { btn.dataset.label = btn.textContent; btn.textContent = tx("wait"); } else if (btn.dataset.label) btn.textContent = btn.dataset.label; }
+
+  function ensureModal() {
+    if (modal) return;
+    modal = el("div", { "class": "acc-backdrop", role: "dialog", "aria-modal": "true" });
+    var box = el("div", { "class": "acc-box" });
+    box.appendChild(el("button", { type: "button", "class": "acc-x", "aria-label": "×", text: "×", on: { click: close } }));
+    body = el("div", { "class": "acc-body" }); msgEl = el("p", { "class": "acc-msg", hidden: "" });
+    box.appendChild(body); modal.appendChild(box);
+    modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && modal && !modal.hidden) close(); });
+    document.body.appendChild(modal);
+  }
+  function close() { if (modal) modal.hidden = true; pending = null; }
+  function open(v, why) { ensureModal(); ctx.why = why || ""; show(v); modal.hidden = false; }
+  function show(v, note) {
+    view = v; body.innerHTML = ""; say("");
+    ({ login: vLogin, signup: vSignup })[v](note);
+    body.appendChild(msgEl);
+    var first = body.querySelector("input:not([type=checkbox]),select"); if (first) setTimeout(function () { first.focus(); }, 30);
+  }
+
+  function vLogin() {
+    var em = input("email", "email", { autocomplete: "email", maxlength: "120", value: ctx.email || "" });
+    var btn = el("button", { type: "submit", "class": "btn btn-primary", text: tx("enter") });
+    body.appendChild(el("form", { on: { submit: function (e) {
+      e.preventDefault(); var email = em.value.trim().toLowerCase(); ctx.email = email;
+      if (!EMAIL_RE.test(email)) return say(tx("e_email"));
+      busy(btn, true);
+      rpc("lt_entrar", { p_email: email, p_idioma: lang }).then(function (r) {
+        busy(btn, false);
+        if (r && r.existe) { save({ email: email, doou: !!r.doou }); emit(); done(); }
+        else show("signup", tx("not_found"));
+      }, function (err) { busy(btn, false); say(errMsg(err)); });
+    } } }, [
+      el("h2", { text: tx("login_title") }),
+      ctx.why ? el("p", { "class": "acc-why", text: ctx.why }) : null,
+      el("p", { text: tx("login_text") }),
+      field(tx("email"), em), btn,
+      el("p", { "class": "acc-alt" }, [document.createTextNode(tx("no_account") + " "), link(tx("create"), function () { ctx.email = em.value.trim(); show("signup"); })])
+    ]));
+  }
+
+  function vSignup(note) {
+    var nm = input("text", "name", { maxlength: "120", autocomplete: "name" });
+    var em = input("email", "email", { maxlength: "120", autocomplete: "email", value: ctx.email || "" });
+    var sel = el("select", { name: "source" }, [el("option", { value: "", text: tx("select") })]
+      .concat(SOURCES.map(function (s) { return el("option", { value: s, text: tx("src_" + s) }); })));
+    var other = input("text", "other", { maxlength: "120", placeholder: tx("other_ph") }); other.hidden = true;
+    sel.addEventListener("change", function () { other.hidden = sel.value !== "outro"; });
+    var ok = input("checkbox", "consent");
+    var btn = el("button", { type: "submit", "class": "btn btn-primary", text: tx("create") });
+    body.appendChild(el("form", { on: { submit: function (e) {
+      e.preventDefault();
+      var name = nm.value.trim().replace(/\s+/g, " "), email = em.value.trim().toLowerCase();
+      if (name.length < 3 || name.indexOf(" ") < 0) return say(tx("e_name"));
+      if (email.length > 120 || !EMAIL_RE.test(email)) return say(tx("e_email"));
+      if (!sel.value) return say(tx("e_source"));
+      var origem = TX.pt["src_" + sel.value];
+      if (sel.value === "outro") { var o = other.value.trim().replace(/\s+/g, " "); if (!o) return say(tx("e_other")); origem = "Outro: " + o; }
+      if (!ok.checked) return say(tx("e_consent"));
+      busy(btn, true); ctx.email = email;
+      rpc("lt_cadastrar", { p_nome: name, p_email: email, p_origem: origem.slice(0, 160), p_idioma: lang }).then(function (r) {
+        busy(btn, false);
+        save({ email: email, nome: name, doou: !!(r && r.doou) }); emit();
+        say(r && r.novo === false ? tx("already") : tx("welcome"), true);
+        setTimeout(done, 1100);
+      }, function (err) { busy(btn, false); say(errMsg(err)); });
+    } } }, [
+      el("h2", { text: tx("signup_title") }),
+      note ? el("p", { "class": "acc-why", text: note }) : (ctx.why ? el("p", { "class": "acc-why", text: ctx.why }) : null),
+      field(tx("name"), nm), field(tx("email"), em), field(tx("source"), sel), other,
+      el("label", { "class": "acc-check" }, [ok, el("span", { text: tx("consent") })]),
+      el("a", { href: "#privacidade", "class": "acc-small", text: tx("privacy"), on: { click: close } }),
+      btn,
+      el("p", { "class": "acc-alt" }, [link(tx("have"), function () { ctx.email = em.value.trim(); show("login"); })])
+    ]));
+  }
+
+  function done() { var next = pending; pending = null; if (modal) modal.hidden = true; if (typeof next === "function") next(); }
+
+  // ------------------------------------------------------------ barra do topo
+  function renderBar() {
+    var slot = document.getElementById("account-slot"); if (!slot) return;
+    slot.innerHTML = "";
+    if (user) {
+      var name = (user.nome || "").split(" ")[0] || user.email.split("@")[0];
+      slot.appendChild(el("span", { "class": "acc-hello", text: tx("hello") + " " + name }));
+      slot.appendChild(el("button", { type: "button", "class": "acc-btn", text: tx("logout"), on: { click: function () { save(null); emit(); } } }));
+    } else {
+      slot.appendChild(el("button", { type: "button", "class": "acc-btn", text: tx("enter"), on: { click: function () { open("login"); } } }));
+    }
+  }
+
+  // ------------------------------------------------------------ interface pública
+  window.LTConta = {
+    setLang: function (l) { lang = TX[l] ? l : "pt"; renderBar(); if (modal && !modal.hidden) show(view); },
+    session: function () { return user; },
+    profile: function () { return user; },
+    onChange: function (f) { listeners.push(f); },
+    open: open,
+    requireLogin: function (next, why) { if (user) { next(); return; } pending = next; open("login", why); },
+    logDonation: function (metodo) {
+      if (!user) return Promise.resolve(false);
+      return rpc("lt_doacao", { p_email: user.email, p_metodo: metodo }).then(function (r) { return !!r; }, function () { return false; });
+    },
+    tx: tx
+  };
+
+  load();
+  document.addEventListener("DOMContentLoaded", function () {
+    renderBar(); refresh();
+    var q = (location.search.match(/[?&]conta=(\w+)/) || [])[1];
+    if (q === "criar") open("signup"); else if (q === "entrar") open("login");
+  });
+})();

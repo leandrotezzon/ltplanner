@@ -49,6 +49,7 @@
     });
     renderVersion();
     renderScreens();
+    if (window.LTConta) { LTConta.setLang(state.lang); renderDonateWho(); }
   }
 
   function renderVersion() {
@@ -101,19 +102,49 @@
       var a = document.createElement("a");
       a.className = "btn btn-outline"; a.href = l.url; a.target = "_blank"; a.rel = "noopener";
       a.textContent = localized(l.label) || l.url;
+      var metodo = /mpago|mercadopago/i.test(l.url) ? "mercadopago" : /paypal/i.test(l.url) ? "paypal" : "";
+      if (metodo) a.addEventListener("click", function () { if (window.LTConta) LTConta.logDonation(metodo); });
       wrap.appendChild(a);
     });
     links.hidden = !list.length;
     box.hidden = !hasPix && !list.length;
   }
 
+  // Download: pede login (ou criação da conta) antes de baixar.
+  document.getElementById("dl-button").addEventListener("click", function (e) {
+    var v = state.version;
+    if (!window.LTConta || !v || !v.download_url) return;
+    e.preventDefault();
+    LTConta.requireLogin(function () { window.location.href = v.download_url; }, LTConta.tx("login_need"));
+  });
+
+  // Doação: mostra se ela vai ficar ligada à conta; agradece quem já doou.
+  function renderDonateWho() {
+    var p = document.getElementById("donate-who"); if (!p || !window.LTConta) return;
+    var s = LTConta.session(), prof = LTConta.profile();
+    p.innerHTML = ""; p.hidden = false;
+    if (prof && prof.doou) { p.textContent = "\u2764 " + LTConta.tx("thanks"); p.className = "donate-who ok"; }
+    else if (s) { p.textContent = ""; p.hidden = true; }
+    else {
+      p.className = "donate-who";
+      p.appendChild(document.createTextNode(LTConta.tx("donate_need") + " "));
+      var b = document.createElement("button"); b.type = "button"; b.className = "acc-link"; b.textContent = LTConta.tx("enter");
+      b.addEventListener("click", function () { LTConta.open("login"); }); p.appendChild(b);
+    }
+    var donated = !!(prof && prof.doou);
+    document.querySelectorAll(".donate-cta,.donate-float,.dl-donate").forEach(function (el) { el.classList.toggle("donated", donated); });
+  }
+  if (window.LTConta) LTConta.onChange(renderDonateWho);
+
   document.getElementById("pix-copy").addEventListener("click", function () {
+    if (window.LTConta) LTConta.logDonation("pix");
     var btn = this, key = document.getElementById("pix-key").textContent;
     var done = function () { btn.textContent = t("support.copied"); setTimeout(function () { btn.textContent = t("support.copy"); }, 1800); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(key).then(done, function () { selectKey(); });
     else selectKey();
   });
   document.getElementById("pix-code-copy").addEventListener("click", function () {
+    if (window.LTConta) LTConta.logDonation("pix");
     var btn = this, code = btn.getAttribute("data-code") || "";
     var done = function () { btn.textContent = t("support.copied"); setTimeout(function () { btn.textContent = t("support.copycode"); }, 1800); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(done, function () { window.prompt("PIX", code); });

@@ -30,6 +30,7 @@
     <a href="#creditos" data-i18n="nav.credits">Créditos</a>
   </nav>
   <a class="donate-cta" href="#apoie"><span class="heart" aria-hidden="true">&#10084;</span> <span data-i18n="nav.donate">Faça sua doação</span></a>
+  <div class="account" id="account-slot"></div>
   <div class="langs" role="group" aria-label="Idioma">
     <button type="button" data-lang="pt">PT</button>
     <button type="button" data-lang="en">EN</button>
@@ -173,6 +174,7 @@
   <section id="apoie" class="section support">
     <h2 data-i18n="support.title">Apoie o projeto</h2>
     <p data-i18n="support.d">O LT Planner é gratuito e sempre vai ser. Se ele ajudou nos seus voos, uma doação voluntária ajuda a manter o desenvolvimento.</p>
+    <p class="donate-who" id="donate-who" hidden></p>
     <div class="donate" id="donate" hidden>
       <div class="donate-box" id="donate-pix" hidden>
         <h3>PIX</h3>
@@ -206,8 +208,8 @@
       <li><a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo.com</a> — <span data-i18n="credits.om">previsão do tempo</span> (CC BY 4.0)</li>
     </ul>
     <h3 id="privacidade" data-i18n="privacy.title">Política de privacidade</h3>
-    <p class="small" data-i18n="privacy.p1">Na primeira vez que você abre o LT Planner, ele pede nome, sobrenome, e-mail e como você conheceu o programa. Esses dados são usados só para o desenvolvedor saber quem usa o LT Planner e entrar em contato sobre novidades e suporte. Eles não são vendidos nem compartilhados com ninguém.</p>
-    <p class="small" data-i18n="privacy.p2">Os dados ficam guardados num banco de dados na nuvem (Supabase) que só o desenvolvedor consegue ler. O programa também guarda uma cópia no seu computador, para não pedir o cadastro de novo se você reinstalar. Para ver, corrigir ou apagar seus dados, escreva para o contato acima.</p>
+    <p class="small" data-i18n="privacy.p1">Para baixar o LT Planner você faz um cadastro rápido no site, com nome completo, e-mail e como conheceu o programa. Não tem senha: para entrar, no site ou no programa, basta digitar o e-mail do cadastro. Esses dados são usados só para o desenvolvedor saber quem usa o LT Planner, saber quem apoiou o projeto e entrar em contato sobre novidades e suporte. Eles não são vendidos nem compartilhados com ninguém.</p>
+    <p class="small" data-i18n="privacy.p2">Os dados ficam num banco de dados na nuvem (Supabase), que só o desenvolvedor consegue ler. O programa guarda no seu computador apenas o e-mail do cadastro e informa ao banco a versão instalada e a data do último acesso. Quando você clica para doar estando logado, o site anota a forma escolhida (PIX, Mercado Pago ou PayPal) para ligar a doação ao seu cadastro. Para ver, corrigir ou apagar seus dados, escreva para o contato acima.</p>
     <p class="small" data-i18n="privacy.p3">O LT Planner não coleta a sua localização, os seus voos nem nada do seu computador. Doações são feitas direto no PIX, Mercado Pago ou PayPal; o LT Planner nunca recebe dados de cartão.</p>
     <p class="muted small" data-i18n="credits.tm">Microsoft Flight Simulator é marca da Microsoft Corporation. Active Sky é marca da HiFi Simulation Software. O LT Planner é um projeto independente, sem vínculo com essas empresas nem com qualquer fornecedor de navdata.</p>
   </section>
@@ -221,6 +223,7 @@
 </footer>
 
 <script src="assets/i18n.js"></script>
+<script src="assets/conta.js"></script>
 <script src="assets/main.js"></script>
 </body>
 </html>
