@@ -158,7 +158,8 @@ Object.assign(window.LT_I18N.en, {
  "hl4.s1": "Build your route as usual. The elevation profile shows below the map.",
  "hl4.s2": "With Active Sky open, the clouds come from the weather it applies in the simulator. Without it, they come from the Open-Meteo forecast and the METARs of nearby airports.",
  "hl4.s3": "Change the cruise altitude and see right away whether the route goes through the clouds or clear of them.",
- "hl4.n": "Without Active Sky, an internet connection is needed. The clouds update by themselves while you adjust the route."
+ "hl4.n": "Without Active Sky, an internet connection is needed. The clouds update by themselves while you adjust the route.",
+ "privacy.lgpd": "Your sign-up data is stored in a cloud database that only the developer can access. To see, correct or delete your data, write to the contact above."
 });
 Object.assign(window.LT_I18N.es, {
  "hl.tag": "Novedades",
@@ -187,5 +188,6 @@ Object.assign(window.LT_I18N.es, {
  "hl4.s1": "Arme su ruta como siempre. El perfil de elevación aparece debajo del mapa.",
  "hl4.s2": "Con Active Sky abierto, las nubes vienen de la meteorología que aplica en el simulador. Sin él, vienen del pronóstico de Open-Meteo y de los METAR de los aeropuertos cercanos.",
  "hl4.s3": "Cambie la altitud de crucero y vea en el momento si la ruta pasa por dentro o por fuera de las nubes.",
- "hl4.n": "Sin Active Sky, necesita internet. Las nubes se actualizan solas mientras ajusta la ruta."
+ "hl4.n": "Sin Active Sky, necesita internet. Las nubes se actualizan solas mientras ajusta la ruta.",
+ "privacy.lgpd": "Los datos del registro se guardan en una base de datos en la nube a la que solo accede el desarrollador. Para ver, corregir o borrar sus datos, escriba al contacto de arriba."
 });
