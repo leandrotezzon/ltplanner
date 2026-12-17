@@ -1,30 +1,48 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "date": "2026-12-17",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.7/LT_Planner_Setup_V1.1.7.exe",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.8/LT_Planner_Setup_V1.1.8.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "Cartas REA, REH, REUL, WAC, ENRC e ARC direto do DECEA (GeoAISWEB), sempre na edição publicada e já posicionadas sobre a rota. O instalador ficou cerca de 1,2 GB mais leve.",
-      "Acompanhe o voo no celular ou tablet pelo Wi-Fi: mapa, rota, avião ao vivo, perfil com nuvens, cartas, STAR e aproximação, aeroporto, NOTAM e tráfego VATSIM/IVAO (Configurações > Tablet ou celular (Wi-Fi)).",
-      "TOD do VNAV: com o VNAV acionado no aviônico (G1000 NXi, G3000, GTN 750 em modo WTT), o TOD dele aparece na rota e no perfil, junto do TOD do perfil da aeronave.",
-      "Mapa mais leve com muito tráfego VATSIM/IVAO na tela, no PC e no celular/tablet."
+      "Cartas do DECEA (REA, REH, WAC...) carregam por inteiro: o programa baixa cada pedaço com novas tentativas e guarda no PC, e na segunda vez a carta abre na hora. Vale para o PC e para o celular/tablet.",
+      "Botão de Configurações (engrenagem): um clique abre, outro clique fecha. Clicar no mapa também fecha.",
+      "Celular/tablet: some o aviso \"Carregando mapa online...\" que ficava no mapa."
     ],
     "en": [
-      "REA, REH, REUL, WAC, ENRC and ARC charts straight from DECEA (GeoAISWEB), always the published edition and already placed over the route. The installer is about 1.2 GB lighter.",
-      "Follow your flight on your phone or tablet over Wi-Fi: map, route, live aircraft, profile with clouds, charts, STAR and approach, airport, NOTAMs and VATSIM/IVAO traffic (Settings > Tablet or phone (Wi-Fi)).",
-      "VNAV TOD: with VNAV engaged on the avionics (G1000 NXi, G3000, GTN 750 in WTT mode), its TOD shows on the route and profile, next to the TOD from the aircraft profile.",
-      "Lighter map with lots of VATSIM/IVAO traffic on screen, on the PC and on the phone/tablet."
+      "DECEA charts (REA, REH, WAC...) now load completely: the program downloads each tile with retries and keeps it on the PC, so the chart opens instantly the second time. Works on the PC and on the phone/tablet.",
+      "Settings button (gear): one click opens, another click closes. Clicking the map also closes it.",
+      "Phone/tablet: the \"Loading online map...\" text that stayed on the map is gone."
     ],
     "es": [
-      "Cartas REA, REH, REUL, WAC, ENRC y ARC directo del DECEA (GeoAISWEB), siempre en la edición publicada y ya ubicadas sobre la ruta. El instalador quedó unos 1,2 GB más liviano.",
-      "Siga su vuelo en el celular o tablet por Wi-Fi: mapa, ruta, avión en vivo, perfil con nubes, cartas, STAR y aproximación, aeropuerto, NOTAM y tráfico VATSIM/IVAO (Configuración > Tablet o celular (Wi-Fi)).",
-      "TOD del VNAV: con el VNAV activado en la aviónica (G1000 NXi, G3000, GTN 750 en modo WTT), su TOD aparece en la ruta y en el perfil, junto al TOD del perfil de la aeronave.",
-      "Mapa más liviano con mucho tráfico VATSIM/IVAO en pantalla, en el PC y en el celular/tablet."
+      "Las cartas del DECEA (REA, REH, WAC...) cargan completas: el programa descarga cada parte con reintentos y la guarda en el PC, y la segunda vez la carta abre al instante. Vale para el PC y para el celular/tablet.",
+      "Botón de Configuración (engranaje): un clic abre, otro clic cierra. Hacer clic en el mapa también lo cierra.",
+      "Celular/tablet: desaparece el aviso \"Cargando mapa en línea...\" que quedaba en el mapa."
     ]
   },
   "history": [
+    {
+      "version": "1.1.8",
+      "date": "2026-12-17",
+      "notes": {
+        "pt": [
+          "Cartas do DECEA (REA, REH, WAC...) carregam por inteiro: o programa baixa cada pedaço com novas tentativas e guarda no PC, e na segunda vez a carta abre na hora. Vale para o PC e para o celular/tablet.",
+          "Botão de Configurações (engrenagem): um clique abre, outro clique fecha. Clicar no mapa também fecha.",
+          "Celular/tablet: some o aviso \"Carregando mapa online...\" que ficava no mapa."
+        ],
+        "en": [
+          "DECEA charts (REA, REH, WAC...) now load completely: the program downloads each tile with retries and keeps it on the PC, so the chart opens instantly the second time. Works on the PC and on the phone/tablet.",
+          "Settings button (gear): one click opens, another click closes. Clicking the map also closes it.",
+          "Phone/tablet: the \"Loading online map...\" text that stayed on the map is gone."
+        ],
+        "es": [
+          "Las cartas del DECEA (REA, REH, WAC...) cargan completas: el programa descarga cada parte con reintentos y la guarda en el PC, y la segunda vez la carta abre al instante. Vale para el PC y para el celular/tablet.",
+          "Botón de Configuración (engranaje): un clic abre, otro clic cierra. Hacer clic en el mapa también lo cierra.",
+          "Celular/tablet: desaparece el aviso \"Cargando mapa en línea...\" que quedaba en el mapa."
+        ]
+      }
+    },
     {
       "version": "1.1.7",
       "date": "2026-12-17",
