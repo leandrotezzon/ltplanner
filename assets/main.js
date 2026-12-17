@@ -68,7 +68,7 @@
 
     var box = document.getElementById("changelog");
     box.innerHTML = "";
-    ((v.history && v.history.length) ? v.history : [{ version: v.version, date: v.date, notes: v.notes }]).forEach(function (item) {
+    [{ version: v.version, date: v.date, notes: v.notes }].forEach(function (item) {
       var art = document.createElement("article");
       var h = document.createElement("h3"); h.textContent = "LT Planner " + item.version; art.appendChild(h);
       var when = document.createElement("p"); when.className = "when"; when.textContent = formatDate(item.date); art.appendChild(when);

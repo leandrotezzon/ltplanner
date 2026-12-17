@@ -324,3 +324,4 @@ a.acc-small { color: var(--cyan); }
   .highlights .hl { grid-template-columns: 1fr; }
   .highlights .hl.hl-rev img { order: 0; }
 }
+.profile-art img { width: 100%; height: auto; display: block; }

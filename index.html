@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0d1424">
 <link rel="icon" href="assets/img/icone.png">
-<link rel="stylesheet" href="assets/style.css?v=202612171421">
+<link rel="stylesheet" href="assets/style.css?v=202612171511">
 </head>
 <body>
 
@@ -27,7 +27,7 @@
     <a href="#recursos" data-i18n="nav.features">Recursos</a>
     <a href="#telas" data-i18n="nav.screens">Telas</a>
     <a href="#instalar" data-i18n="nav.install">Instalar</a>
-    <a href="#novidades" data-i18n="nav.news">Novidades</a>
+    <a href="#novidades" data-i18n="nav.news">Atualizações</a>
     <a href="#creditos" data-i18n="nav.credits">Créditos</a>
   </nav>
   <a class="donate-cta" href="#apoie"><span class="heart" aria-hidden="true">&#10084;</span> <span data-i18n="nav.donate">Faça sua doação</span></a>
@@ -80,8 +80,8 @@
   </section>
 
   <section id="destaques" class="section highlights">
-    <p class="tag" data-i18n="hl.tag">Novidades desta versão</p>
-    <h2 data-i18n="hl.title">Três novidades para o seu voo</h2>
+    <p class="tag" data-i18n="hl.tag">Novidades</p>
+    <h2 data-i18n="hl.title">Novidades para o seu voo</h2>
 
     <article class="hl">
       <img src="assets/img/novidades/cartas-decea.jpg" alt="Carta REA de São Paulo do DECEA sobre a rota, no tablet" loading="lazy" width="1600" height="1000">
@@ -127,6 +127,20 @@
         <p class="muted small" data-i18n="hl3.n">Para aviônicos com VNAV da Working Title, como o G1000 NXi e o G3000, e o GTN 750 em modo WTT. O GNS 530 não tem VNAV.</p>
       </div>
     </article>
+    <article class="hl hl-rev">
+      <img src="assets/img/novidades/perfil-nuvens.jpg" alt="Perfil de elevação com nuvens desenhadas por camada, base e topo, ao longo da rota" loading="lazy" width="1600" height="1000">
+      <div class="hl-text">
+        <h3 data-i18n="hl4.t">Perfil de elevação com nuvens</h3>
+        <p data-i18n="hl4.d">Uma novidade do LT Planner: o perfil de elevação mostra as nuvens ao longo da rota, cada camada com base, topo e tipo (cúmulos, estratocúmulos, altostratos e outras). Para ficar o mais perto possível do céu real, o programa tem um motor gráfico próprio que desenha cada nuvem conforme o tipo e a cobertura informados pela meteorologia. Assim você escolhe antes da decolagem uma altitude de cruzeiro longe das nuvens.</p>
+        <p class="how" data-i18n="how">Como usar</p>
+        <ol class="steps">
+          <li data-i18n="hl4.s1">Monte a sua rota normalmente. O perfil de elevação aparece embaixo do mapa.</li>
+          <li data-i18n="hl4.s2">Com o Active Sky aberto, as nuvens vêm da meteorologia que ele aplica no simulador. Sem ele, vêm da previsão do Open-Meteo e dos METAR dos aeroportos próximos.</li>
+          <li data-i18n="hl4.s3">Mude a altitude de cruzeiro e veja na hora se a rota passa por dentro ou por fora das nuvens.</li>
+        </ol>
+        <p class="muted small" data-i18n="hl4.n">Sem o Active Sky, precisa de internet. As nuvens se atualizam sozinhas enquanto você ajusta a rota.</p>
+      </div>
+    </article>
   </section>
 
   <section id="nuvens" class="section feature">
@@ -140,27 +154,9 @@
         <li data-i18n="clouds.l3">Atualiza sozinho enquanto você ajusta a rota.</li>
       </ul>
     </div>
-    <figure class="profile-art" aria-label="Ilustração do perfil de elevação com nuvens">
-      <svg viewBox="0 0 640 300" role="img">
-        <rect width="640" height="300" fill="#111921"/>
-        <g stroke="#2c3e4e" stroke-width="1">
-          <line x1="40" y1="60" x2="630" y2="60"/><line x1="40" y1="120" x2="630" y2="120"/><line x1="40" y1="180" x2="630" y2="180"/><line x1="40" y1="240" x2="630" y2="240"/>
-        </g>
-        <g fill="#a9c5da" font-size="12" font-family="Segoe UI, sans-serif">
-          <text x="6" y="64">FL150</text><text x="6" y="124">FL100</text><text x="6" y="184">5000</text><text x="16" y="244">GND</text>
-        </g>
-        <path d="M40 262 L90 240 L130 250 L190 196 L230 214 L290 168 L330 190 L380 206 L440 160 L480 186 L540 222 L590 236 L630 248 L630 300 L40 300 Z" fill="#3b5a3f"/>
-        <g fill="#e8f1f8" opacity=".92">
-          <ellipse cx="200" cy="140" rx="60" ry="15"/><ellipse cx="235" cy="132" rx="38" ry="13"/>
-          <ellipse cx="420" cy="128" rx="72" ry="17"/><ellipse cx="455" cy="118" rx="42" ry="15"/>
-          <ellipse cx="560" cy="152" rx="50" ry="12"/>
-        </g>
-        <rect x="40" y="82" width="590" height="22" fill="#4ade80" opacity=".16"/>
-        <path d="M40 262 L120 120 L160 92 L560 92 L610 200 L630 248" fill="none" stroke="#1fb5ea" stroke-width="3"/>
-        <g fill="#1fb5ea"><circle cx="160" cy="92" r="5"/><circle cx="360" cy="92" r="5"/><circle cx="560" cy="92" r="5"/></g>
-        <text x="300" y="80" fill="#4ade80" font-size="13" font-family="Segoe UI, sans-serif" data-i18n="clouds.svg">Altitude livre de nuvens</text>
-      </svg>
-      <figcaption class="muted small" data-i18n="clouds.cap">Ilustração. A tela real do programa entra aqui.</figcaption>
+    <figure class="profile-art">
+      <img src="assets/img/novidades/perfil-nuvens-tela.jpg" alt="Perfil de elevação do LT Planner com camadas de nuvem ao longo da rota e o cruzeiro passando entre elas" loading="lazy" width="1600" height="392">
+      <figcaption class="muted small" data-i18n="clouds.cap">Tela real do programa (meteorologia de exemplo).</figcaption>
     </figure>
   </section>
 
@@ -251,7 +247,8 @@
   </section>
 
   <section id="novidades" class="section">
-    <h2 data-i18n="news.title">Novidades</h2>
+    <h2 data-i18n="news.title">Notas de atualização</h2>
+    <p class="muted" data-i18n="news.sub">O que mudou na versão mais recente do LT Planner.</p>
     <div id="changelog" class="changelog"><p class="muted">—</p></div>
   </section>
 
@@ -306,8 +303,8 @@
   <span class="footer-links"><a class="contact-link" href="#creditos" data-i18n="footer.contact">Contato</a> <a id="repo-link" href="#" hidden>GitHub</a></span>
 </footer>
 
-<script src="assets/i18n.js?v=202612171421"></script>
-<script src="assets/conta.js?v=202612171421"></script>
-<script src="assets/main.js?v=202612171421"></script>
+<script src="assets/i18n.js?v=202612171511"></script>
+<script src="assets/conta.js?v=202612171511"></script>
+<script src="assets/main.js?v=202612171511"></script>
 </body>
 </html>
