@@ -115,7 +115,11 @@
     var v = state.version;
     if (!window.LTConta || !v || !v.download_url) return;
     e.preventDefault();
-    LTConta.requireLogin(function () { window.location.href = v.download_url; }, LTConta.tx("login_need"));
+    LTConta.requireLogin(function () {
+      // Anota o download no cadastro (data e quantidade); não espera mais que 1,5 s para baixar.
+      var go = function () { if (go) { go = null; window.location.href = v.download_url; } };
+      LTConta.logDownload().then(function () { if (go) go(); }); setTimeout(function () { if (go) go(); }, 1500);
+    }, LTConta.tx("login_need"));
   });
 
   // Doação: mostra se ela vai ficar ligada à conta; agradece quem já doou.

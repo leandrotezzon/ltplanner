@@ -297,3 +297,16 @@ a.acc-small { color: var(--cyan); }
   .gold-tour-body { text-align: center; }
   .gold-tour-btns { justify-content: center; }
 }
+
+/* Painel do administrador (Gerenciar usuários) */
+.menu .admin-link { color: #ffdf40; font-weight: 700; }
+.menu .admin-link[hidden] { display: none; }
+.adm-box { max-width: min(1400px, 96vw); width: 96vw; }
+.adm-tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 6px 0 4px; }
+.adm-tools .adm-search { flex: 1 1 260px; min-width: 200px; }
+.adm-total { color: var(--muted); font-size: 14px; margin: 8px 0; }
+.adm-wrap { overflow: auto; max-height: 68vh; border: 1px solid var(--line); }
+.adm-table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.adm-table th { position: sticky; top: 0; background: var(--bg-2); color: #fff; text-align: left; padding: 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.adm-table td { padding: 6px 8px; border-bottom: 1px solid rgba(255,255,255,.06); vertical-align: top; }
+.adm-table tr:hover td { background: rgba(31,181,234,.08); }

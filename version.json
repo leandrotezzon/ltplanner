@@ -1,39 +1,54 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "date": "2026-12-16",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.5/LT_Planner_Setup_V1.1.5.exe",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.6/LT_Planner_Setup_V1.1.6.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "Cartas do aeródromo dentro do programa, para o Brasil (AISWEB, DECEA) e os Estados Unidos (FAA): a lista abre agrupada por tipo, e as cartas do seu plano ficam destacadas em azul.",
-      "Para os outros países, o programa avisa que as cartas ainda não estão disponíveis. Novos países vêm aos poucos.",
-      "NOTAM dos aeródromos do Brasil direto na aba NOTAM (AISWEB, DECEA). Sem a chave do AISWEB, o NOTAM abre no site.",
-      "Painel do NOTAM se ajusta ao conteúdo ao abrir e ao clicar em Atualizar.",
-      "Espaços aéreos se corrigem sozinhos: se o download foi interrompido, o programa baixa de novo e instala.",
-      "Em caso de erro, o programa avisa e tenta de novo sozinho, com o AIRAC e os espaços aéreos separados.",
-      "Perfil de nuvens (Open-Meteo) mais econômico, com espera automática quando o limite gratuito de consultas é atingido."
+      "Aeroportos aparecem também com o mapa afastado (continente inteiro), com ícone menor; o código ICAO aparece a partir do zoom 5, onde couber.",
+      "Corrigido: aeroportos (inclusive Community) às vezes ficavam invisíveis no mapa.",
+      "Corrigido: a bolinha do TOC/TOD ficava por baixo da rota e dos espaços aéreos; agora fica sempre por cima.",
+      "Corrigido: ao marcar uma camada ou arrastar o mapa, às vezes os aeroportos não apareciam."
     ],
     "en": [
-      "Aerodrome charts inside the program for Brazil (AISWEB, DECEA) and the United States (FAA): the list is grouped by type, and the charts in your plan are highlighted in blue.",
-      "For other countries, the program says charts are not available yet. More countries will come over time.",
-      "Brazilian aerodrome NOTAMs right in the NOTAM tab (AISWEB, DECEA). Without an AISWEB key, NOTAMs open on the website.",
-      "The NOTAM panel now fits its content when opened and after Refresh.",
-      "Airspace fixes itself: if the download was interrupted, the program downloads and installs it again.",
-      "On errors, the program tells you and retries by itself, with AIRAC and airspace handled separately.",
-      "Cloud profile (Open-Meteo) uses fewer queries and waits automatically when the free query limit is reached."
+      "Airports are now shown with the map zoomed out too (whole continent), with a smaller icon; ICAO codes show from zoom 5 where they fit.",
+      "Fixed: airports (including Community) were sometimes invisible on the map.",
+      "Fixed: the TOC/TOD dot was hidden under the route and airspace; it is now always on top.",
+      "Fixed: sometimes airports did not appear after ticking a layer or dragging the map."
     ],
     "es": [
-      "Cartas del aeródromo dentro del programa para Brasil (AISWEB, DECEA) y Estados Unidos (FAA): la lista se agrupa por tipo y las cartas de su plan quedan resaltadas en azul.",
-      "Para los demás países, el programa avisa que las cartas aún no están disponibles. Más países llegarán poco a poco.",
-      "NOTAM de los aeródromos de Brasil directamente en la pestaña NOTAM (AISWEB, DECEA). Sin la clave de AISWEB, el NOTAM se abre en el sitio.",
-      "El panel de NOTAM se ajusta al contenido al abrirlo y al pulsar Actualizar.",
-      "Los espacios aéreos se corrigen solos: si la descarga se interrumpió, el programa la descarga e instala de nuevo.",
-      "Ante un error, el programa avisa y lo intenta de nuevo solo, con AIRAC y espacios aéreos por separado.",
-      "Perfil de nubes (Open-Meteo) con menos consultas y espera automática cuando se alcanza el límite gratuito."
+      "Los aeropuertos también aparecen con el mapa alejado (continente entero), con un ícono menor; el código ICAO aparece desde el zoom 5, donde quepa.",
+      "Corregido: los aeropuertos (incluso Community) a veces quedaban invisibles en el mapa.",
+      "Corregido: el punto del TOC/TOD quedaba debajo de la ruta y de los espacios aéreos; ahora queda siempre encima.",
+      "Corregido: a veces los aeropuertos no aparecían al marcar una capa o arrastrar el mapa."
     ]
   },
   "history": [
+    {
+      "version": "1.1.6",
+      "date": "2026-12-16",
+      "notes": {
+        "pt": [
+          "Aeroportos aparecem também com o mapa afastado (continente inteiro), com ícone menor; o código ICAO aparece a partir do zoom 5, onde couber.",
+          "Corrigido: aeroportos (inclusive Community) às vezes ficavam invisíveis no mapa.",
+          "Corrigido: a bolinha do TOC/TOD ficava por baixo da rota e dos espaços aéreos; agora fica sempre por cima.",
+          "Corrigido: ao marcar uma camada ou arrastar o mapa, às vezes os aeroportos não apareciam."
+        ],
+        "en": [
+          "Airports are now shown with the map zoomed out too (whole continent), with a smaller icon; ICAO codes show from zoom 5 where they fit.",
+          "Fixed: airports (including Community) were sometimes invisible on the map.",
+          "Fixed: the TOC/TOD dot was hidden under the route and airspace; it is now always on top.",
+          "Fixed: sometimes airports did not appear after ticking a layer or dragging the map."
+        ],
+        "es": [
+          "Los aeropuertos también aparecen con el mapa alejado (continente entero), con un ícono menor; el código ICAO aparece desde el zoom 5, donde quepa.",
+          "Corregido: los aeropuertos (incluso Community) a veces quedaban invisibles en el mapa.",
+          "Corregido: el punto del TOC/TOD quedaba debajo de la ruta y de los espacios aéreos; ahora queda siempre encima.",
+          "Corregido: a veces los aeropuertos no aparecían al marcar una capa o arrastrar el mapa."
+        ]
+      }
+    },
     {
       "version": "1.1.5",
       "date": "2026-12-16",
@@ -43,6 +58,7 @@
           "Para os outros países, o programa avisa que as cartas ainda não estão disponíveis. Novos países vêm aos poucos.",
           "NOTAM dos aeródromos do Brasil direto na aba NOTAM (AISWEB, DECEA). Sem a chave do AISWEB, o NOTAM abre no site.",
           "Painel do NOTAM se ajusta ao conteúdo ao abrir e ao clicar em Atualizar.",
+          "O indicador do AIRAC também mostra os espaços aéreos (em dia, atualização disponível ou pronto para instalar), e o botão \"Atualizar espaços aéreos\" só fica verde quando há o que atualizar.",
           "Espaços aéreos se corrigem sozinhos: se o download foi interrompido, o programa baixa de novo e instala.",
           "Em caso de erro, o programa avisa e tenta de novo sozinho, com o AIRAC e os espaços aéreos separados.",
           "Perfil de nuvens (Open-Meteo) mais econômico, com espera automática quando o limite gratuito de consultas é atingido."
@@ -52,6 +68,7 @@
           "For other countries, the program says charts are not available yet. More countries will come over time.",
           "Brazilian aerodrome NOTAMs right in the NOTAM tab (AISWEB, DECEA). Without an AISWEB key, NOTAMs open on the website.",
           "The NOTAM panel now fits its content when opened and after Refresh.",
+          "The AIRAC indicator now also shows airspace status (up to date, update available or ready to install), and the \"Update airspace\" button is only green when there is something to update.",
           "Airspace fixes itself: if the download was interrupted, the program downloads and installs it again.",
           "On errors, the program tells you and retries by itself, with AIRAC and airspace handled separately.",
           "Cloud profile (Open-Meteo) uses fewer queries and waits automatically when the free query limit is reached."
@@ -61,6 +78,7 @@
           "Para los demás países, el programa avisa que las cartas aún no están disponibles. Más países llegarán poco a poco.",
           "NOTAM de los aeródromos de Brasil directamente en la pestaña NOTAM (AISWEB, DECEA). Sin la clave de AISWEB, el NOTAM se abre en el sitio.",
           "El panel de NOTAM se ajusta al contenido al abrirlo y al pulsar Actualizar.",
+          "El indicador del AIRAC también muestra los espacios aéreos (al día, actualización disponible o listo para instalar), y el botón \"Actualizar espacios aéreos\" solo queda verde cuando hay algo que actualizar.",
           "Los espacios aéreos se corrigen solos: si la descarga se interrumpió, el programa la descarga e instala de nuevo.",
           "Ante un error, el programa avisa y lo intenta de nuevo solo, con AIRAC y espacios aéreos por separado.",
           "Perfil de nubes (Open-Meteo) con menos consultas y espera automática cuando se alcanza el límite gratuito."
