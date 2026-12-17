@@ -1,37 +1,43 @@
 {
-  "version": "1.1.9",
+  "version": "1.1.10",
   "date": "2026-12-17",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.9/LT_Planner_Setup_V1.1.9.exe",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.10/LT_Planner_Setup_V1.1.10.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
+      "NOTAM e cartas dos aeroportos do Brasil (AISWEB/DECEA) funcionam direto, sem cadastrar chave: o item saiu do menu de Configurações.",
       "Celular/tablet: na janela Cartas, as cartas de procedimentos e as cartas no mapa ficam em faixas que abrem e fecham. Em Camadas, as seções (rota, mapa de fundo, aeroportos, aerovias, espaços aéreos) também.",
       "Celular/tablet: o mapa OpenStreetMap voltou a carregar (aparecia \"Access blocked\"), e a abertura mostra o logo do LT Planner enquanto o mapa carrega."
     ],
     "en": [
+      "Brazilian airport NOTAMs and charts (AISWEB/DECEA) work out of the box, no key needed: the item was removed from the Settings menu.",
       "Phone/tablet: in the Charts window, procedure charts and map charts are in sections that open and close. In Layers, the sections (route, base map, airports, airways, airspaces) too.",
       "Phone/tablet: the OpenStreetMap base map loads again (it showed \"Access blocked\"), and the LT Planner logo shows while the map opens."
     ],
     "es": [
+      "NOTAM y cartas de los aeropuertos de Brasil (AISWEB/DECEA) funcionan directo, sin registrar clave: el ítem salió del menú de Configuración.",
       "Celular/tablet: en la ventana Cartas, las cartas de procedimientos y las cartas en el mapa quedan en secciones que se abren y cierran. En Capas, las secciones (ruta, mapa de fondo, aeropuertos, aerovías, espacios aéreos) también.",
       "Celular/tablet: el mapa OpenStreetMap vuelve a cargar (aparecía \"Access blocked\"), y la apertura muestra el logo de LT Planner mientras carga el mapa."
     ]
   },
   "history": [
     {
-      "version": "1.1.9",
+      "version": "1.1.10",
       "date": "2026-12-17",
       "notes": {
         "pt": [
+          "NOTAM e cartas dos aeroportos do Brasil (AISWEB/DECEA) funcionam direto, sem cadastrar chave: o item saiu do menu de Configurações.",
           "Celular/tablet: na janela Cartas, as cartas de procedimentos e as cartas no mapa ficam em faixas que abrem e fecham. Em Camadas, as seções (rota, mapa de fundo, aeroportos, aerovias, espaços aéreos) também.",
           "Celular/tablet: o mapa OpenStreetMap voltou a carregar (aparecia \"Access blocked\"), e a abertura mostra o logo do LT Planner enquanto o mapa carrega."
         ],
         "en": [
+          "Brazilian airport NOTAMs and charts (AISWEB/DECEA) work out of the box, no key needed: the item was removed from the Settings menu.",
           "Phone/tablet: in the Charts window, procedure charts and map charts are in sections that open and close. In Layers, the sections (route, base map, airports, airways, airspaces) too.",
           "Phone/tablet: the OpenStreetMap base map loads again (it showed \"Access blocked\"), and the LT Planner logo shows while the map opens."
         ],
         "es": [
+          "NOTAM y cartas de los aeropuertos de Brasil (AISWEB/DECEA) funcionan directo, sin registrar clave: el ítem salió del menú de Configuración.",
           "Celular/tablet: en la ventana Cartas, las cartas de procedimientos y las cartas en el mapa quedan en secciones que se abren y cierran. En Capas, las secciones (ruta, mapa de fondo, aeropuertos, aerovías, espacios aéreos) también.",
           "Celular/tablet: el mapa OpenStreetMap vuelve a cargar (aparecía \"Access blocked\"), y la apertura muestra el logo de LT Planner mientras carga el mapa."
         ]
