@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0d1424">
 <link rel="icon" href="assets/img/icone.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=202612171421">
 </head>
 <body>
 
@@ -77,6 +77,56 @@
       <p class="dl-note" data-i18n="dl.note">Instalador para Windows. Somente para simulação.</p>
       <a class="dl-donate" href="#apoie"><span class="heart" aria-hidden="true">&#10084;</span> <span data-i18n="dl.donate">Gostou? Apoie o projeto com uma doação</span></a>
     </div>
+  </section>
+
+  <section id="destaques" class="section highlights">
+    <p class="tag" data-i18n="hl.tag">Novidades desta versão</p>
+    <h2 data-i18n="hl.title">Três novidades para o seu voo</h2>
+
+    <article class="hl">
+      <img src="assets/img/novidades/cartas-decea.jpg" alt="Carta REA de São Paulo do DECEA sobre a rota, no tablet" loading="lazy" width="1600" height="1000">
+      <div class="hl-text">
+        <h3 data-i18n="hl1.t">Cartas REA, REH e WAC direto do DECEA</h3>
+        <p data-i18n="hl1.d">As cartas agora vêm da internet, direto do DECEA (GeoAISWEB), já no lugar certo do mapa e por cima da sua rota. Você vê sempre a edição publicada pelo DECEA, sem baixar nada, e o instalador ficou bem mais leve.</p>
+        <p class="how" data-i18n="how">Como usar</p>
+        <ol class="steps">
+          <li data-i18n="hl1.s1">No programa, clique no botão Cartas aeronáuticas, na barra da esquerda (no celular ou tablet, no botão CARTAS).</li>
+          <li data-i18n="hl1.s2">Escolha o tipo de carta (REA, REH, REUL, WAC, ENRC ou ARC) e a região.</li>
+          <li data-i18n="hl1.s3">Clique em Exibir carta e ajuste a transparência até ver bem a rota por cima.</li>
+        </ol>
+        <p class="muted small" data-i18n="hl1.n">Precisa de internet. Cartas fornecidas pelo DECEA (GeoAISWEB).</p>
+      </div>
+    </article>
+
+    <article class="hl hl-rev">
+      <img src="assets/img/novidades/celular-tablet.jpg" alt="O voo acompanhado ao vivo no tablet e no celular" loading="lazy" width="1600" height="1000">
+      <div class="hl-text">
+        <h3 data-i18n="hl2.t">Acompanhe o voo no celular ou tablet</h3>
+        <p data-i18n="hl2.d">Tem um monitor só? Deixe o simulador em tela cheia e acompanhe o voo no celular ou tablet, pelo Wi-Fi da sua casa: rota no mapa, avião ao vivo, perfil de elevação com nuvens, cartas, STAR e aproximação, aeroportos, NOTAM e tráfego VATSIM e IVAO. Não precisa instalar nada no aparelho.</p>
+        <p class="how" data-i18n="how">Como usar</p>
+        <ol class="steps">
+          <li data-i18n="hl2.s1">No programa, abra Configurações e escolha Tablet ou celular (Wi-Fi). Clique em Ligar.</li>
+          <li data-i18n="hl2.s2">No aparelho, ligado na mesma rede Wi-Fi do PC, aponte a câmera para o código QR ou digite o endereço que aparece na tela.</li>
+          <li data-i18n="hl2.s3">Digite o código de pareamento de 6 dígitos. Pronto: o mapa abre com a sua rota.</li>
+        </ol>
+        <p class="muted small" data-i18n="hl2.n">Na primeira vez, o Windows pode pedir permissão de rede: permita em Redes privadas. A bolinha no canto fica verde com o simulador conectado e amarela sem ele. Nada sai da sua rede.</p>
+      </div>
+    </article>
+
+    <article class="hl">
+      <img src="assets/img/novidades/vnav-tod.jpg" alt="TOD do VNAV na rota e no perfil de elevação, ao lado do TOD do plano" loading="lazy" width="1600" height="1000">
+      <div class="hl-text">
+        <h3 data-i18n="hl3.t">TOD do VNAV na rota e no perfil</h3>
+        <p data-i18n="hl3.d">Quando você aciona o VNAV no aviônico, o ponto de início de descida (TOD) que ele calculou aparece no LT Planner, na rota e no perfil de elevação: uma bolinha cinza com um X e o card VNAV com o tempo até lá. O TOD calculado pelo perfil da sua aeronave continua aparecendo junto, para você comparar.</p>
+        <p class="how" data-i18n="how">Como usar</p>
+        <ol class="steps">
+          <li data-i18n="hl3.s1">Conecte o LT Planner ao simulador e carregue no aviônico o mesmo plano de voo do programa.</li>
+          <li data-i18n="hl3.s2">Em cruzeiro, coloque na altitude selecionada a altitude para onde vai descer.</li>
+          <li data-i18n="hl3.s3">Aperte o botão VNAV (VNV). Em poucos segundos o TOD do VNAV aparece na rota e no perfil.</li>
+        </ol>
+        <p class="muted small" data-i18n="hl3.n">Para aviônicos com VNAV da Working Title, como o G1000 NXi e o G3000, e o GTN 750 em modo WTT. O GNS 530 não tem VNAV.</p>
+      </div>
+    </article>
   </section>
 
   <section id="nuvens" class="section feature">
@@ -143,7 +193,7 @@
       </article>
       <article class="card">
         <h3 data-i18n="f7.t">Cartas e mapas</h3>
-        <p data-i18n="f7.d">Insira as suas cartas aeronáuticas sobre o mapa e escolha entre vários tipos de mapa base.</p>
+        <p data-i18n="f7.d">Cartas REA, REH e WAC do DECEA sobre o mapa, direto da internet, e vários tipos de mapa base.</p>
       </article>
       <article class="card">
         <h3 data-i18n="f8.t">Exporta para o simulador</h3>
@@ -256,8 +306,8 @@
   <span class="footer-links"><a class="contact-link" href="#creditos" data-i18n="footer.contact">Contato</a> <a id="repo-link" href="#" hidden>GitHub</a></span>
 </footer>
 
-<script src="assets/i18n.js"></script>
-<script src="assets/conta.js"></script>
-<script src="assets/main.js"></script>
+<script src="assets/i18n.js?v=202612171421"></script>
+<script src="assets/conta.js?v=202612171421"></script>
+<script src="assets/main.js?v=202612171421"></script>
 </body>
 </html>
