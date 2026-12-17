@@ -35,7 +35,7 @@
       password: "Senha", admin_note: "Conta de administrador: digite também a senha.", e_pw: "Senha incorreta.",
       admin: "Gerenciar usuários", adm_title: "Usuários cadastrados", adm_search: "Buscar por nome, e-mail, cidade…",
       adm_total: "{0} cadastros · {1} com doação valendo · {2} downloads", adm_csv: "Baixar planilha (CSV)",
-      adm_reload: "Atualizar", adm_loading: "Carregando…", adm_denied: "Sessão de administrador expirada. Entre de novo com a senha.",
+      adm_reload: "Atualizar", adm_loading: "Carregando…", adm_denied: "Sessão de administrador expirada. Entre de novo com a senha.", adm_pw: "Digite a senha de administrador para abrir o painel.", e_pw_empty: "Digite a senha.",
       c_nome: "Nome", c_email: "E-mail", c_cad: "Cadastro", c_down: "Último download", c_ndown: "Downloads",
       c_acesso: "Último uso do programa", c_versao: "Versão", c_origem: "Como conheceu", c_local: "Cidade / estado / país",
       c_doou: "Doação", yes_until: "Sim, até {0}", expired: "Venceu em {0}", never: "Não"
@@ -62,7 +62,7 @@
       thanks: "Thank you for supporting LT Planner!",
       country: "Country", state: "State / province", city: "City", country_def: "",
       e_country: "Please enter your country.", e_city: "Please enter your city.",
-      password: "Password", admin_note: "Administrator account: please also enter the password.", e_pw: "Wrong password."
+      e_pw_empty: "Enter the password.", password: "Password", admin_note: "Administrator account: please also enter the password.", e_pw: "Wrong password."
     },
     es: {
       enter: "Entrar", create: "Registrarse", logout: "Salir", hello: "Hola,",
@@ -86,7 +86,7 @@
       thanks: "¡Gracias por apoyar LT Planner!",
       country: "País", state: "Estado / provincia", city: "Ciudad", country_def: "",
       e_country: "Ingrese su país.", e_city: "Ingrese su ciudad.",
-      password: "Contraseña", admin_note: "Cuenta de administrador: escriba también la contraseña.", e_pw: "Contraseña incorrecta."
+      e_pw_empty: "Escriba la contraseña.", password: "Contraseña", admin_note: "Cuenta de administrador: escriba también la contraseña.", e_pw: "Contraseña incorrecta."
     }
   };
 
@@ -165,7 +165,7 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && modal && !modal.hidden) close(); });
     document.body.appendChild(modal);
   }
-  function close() { if (modal) modal.hidden = true; pending = null; }
+  function close() { if (modal) modal.hidden = true; pending = null; ctx.askPw = false; }
   function open(v, why) { ensureModal(); ctx.why = why || ""; show(v); modal.hidden = false; }
   function show(v, note) {
     view = v; body.innerHTML = ""; say("");
@@ -178,12 +178,15 @@
     var em = input("email", "email", { autocomplete: "email", maxlength: "120", value: ctx.email || "" });
     var pw = input("password", "password", { autocomplete: "current-password", maxlength: "72" });
     var pwBox = el("div", {}, [el("p", { "class": "acc-why", text: tx("admin_note") }), field(tx("password"), pw)]);
-    function checkAdmin() { pwBox.hidden = em.value.trim().toLowerCase() !== ADMIN; }
-    em.addEventListener("input", checkAdmin); checkAdmin();
+    // A senha aparece quando a pessoa confirma (Enter) o e-mail do administrador.
+    pwBox.hidden = !(ctx.askPw && (ctx.email || "").toLowerCase() === ADMIN);
+    em.addEventListener("input", function () { if (em.value.trim().toLowerCase() !== ADMIN) pwBox.hidden = true; });
     var btn = el("button", { type: "submit", "class": "btn btn-primary", text: tx("enter") });
     body.appendChild(el("form", { on: { submit: function (e) {
       e.preventDefault(); var email = em.value.trim().toLowerCase(); ctx.email = email;
       if (!EMAIL_RE.test(email)) return say(tx("e_email"));
+      if (email === ADMIN && pwBox.hidden) { pwBox.hidden = false; say(""); setTimeout(function () { pw.focus(); }, 30); return; }
+      if (email === ADMIN && !pw.value) { pw.focus(); return say(tx("e_pw_empty")); }
       busy(btn, true);
       // E-mail do administrador: sem a senha certa não entra (nem como usuário comum).
       (email === ADMIN ? adminLogin(email, pw.value) : Promise.resolve(true)).then(function () {
@@ -245,12 +248,12 @@
     ]));
   }
 
-  function done() { var next = pending; pending = null; if (modal) modal.hidden = true; if (typeof next === "function") next(); }
+  function done() { ctx.askPw = false; var next = pending; pending = null; if (modal) modal.hidden = true; if (typeof next === "function") next(); }
 
   // ------------------------------------------------------------ barra do topo
   function renderBar() {
     var link = document.getElementById("admin-link");
-    if (link) link.hidden = !(user && user.email === ADMIN && adminToken());
+    if (link) link.hidden = !(user && user.email === ADMIN);
     var slot = document.getElementById("account-slot"); if (!slot) return;
     slot.innerHTML = "";
     if (user) {
@@ -280,7 +283,7 @@
     ["c_local", local], ["c_doou", doouText]];
   function openAdmin() {
     var token = adminToken();
-    if (!token) { setAdmin(null); renderBar(); ctx.email = ADMIN; open("login", tx("adm_denied")); return; }
+    if (!token) { setAdmin(null); ctx.email = ADMIN; ctx.askPw = true; pending = openAdmin; open("login", tx("adm_pw")); return; }
     if (!adm) {
       adm = el("div", { "class": "acc-backdrop adm-backdrop", role: "dialog", "aria-modal": "true" });
       var box = el("div", { "class": "acc-box adm-box" });
@@ -292,7 +295,7 @@
     }
     adm.hidden = false; admBody.innerHTML = ""; admBody.appendChild(el("p", { text: tx("adm_loading") }));
     rpc("lt_admin_usuarios", {}, token).then(function (rows) { admRows = rows || []; drawAdmin(); }, function (err) {
-      if (err && (err.code === "42501" || /JWT|denied|negado/i.test(err.message || ""))) { setAdmin(null); renderBar(); adm.hidden = true; ctx.email = ADMIN; open("login", tx("adm_denied")); }
+      if (err && (err.code === "42501" || /JWT|denied|negado/i.test(err.message || ""))) { setAdmin(null); adm.hidden = true; ctx.email = ADMIN; ctx.askPw = true; pending = openAdmin; open("login", tx("adm_denied")); }
       else { admBody.innerHTML = ""; admBody.appendChild(el("p", { "class": "acc-msg", text: errMsg(err) })); }
     });
   }
