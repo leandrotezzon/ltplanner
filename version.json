@@ -1,27 +1,42 @@
 {
-  "version": "1.1.10",
+  "version": "1.2.0",
   "date": "2026-12-17",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.10/LT_Planner_Setup_V1.1.10.exe",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.2.0/LT_Planner_Setup_V1.2.0.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "NOTAM e cartas dos aeroportos do Brasil (AISWEB/DECEA) funcionam direto, sem cadastrar chave: o item saiu do menu de Configurações.",
-      "Celular/tablet: na janela Cartas, as cartas de procedimentos e as cartas no mapa ficam em faixas que abrem e fecham. Em Camadas, as seções (rota, mapa de fundo, aeroportos, aerovias, espaços aéreos) também.",
-      "Celular/tablet: o mapa OpenStreetMap voltou a carregar (aparecia \"Access blocked\"), e a abertura mostra o logo do LT Planner enquanto o mapa carrega."
+      "Declinação magnética agora vem da tabela do próprio simulador (a mesma da bússola e do GPS). O cenário de muitos aeroportos traz 0 ou o sinal trocado, e isso deixava errados os cursos magnéticos do plano e o vento magnético (ex.: SBRP e SBJD vinham com 0°).",
+      "Aba Pistas das informações do aeroporto: corrigido o caso em que um plano salvo antes de gerar a base de navegação de novo mostrava as pistas de outro aeroporto (ex.: SBRP aparecia 23/05 em vez de 18/36)."
     ],
     "en": [
-      "Brazilian airport NOTAMs and charts (AISWEB/DECEA) work out of the box, no key needed: the item was removed from the Settings menu.",
-      "Phone/tablet: in the Charts window, procedure charts and map charts are in sections that open and close. In Layers, the sections (route, base map, airports, airways, airspaces) too.",
-      "Phone/tablet: the OpenStreetMap base map loads again (it showed \"Access blocked\"), and the LT Planner logo shows while the map opens."
+      "Magnetic variation now comes from the simulator's own table (same as the compass and GPS). Many airport sceneries carry 0 or the wrong sign, which made the plan's magnetic courses and magnetic wind wrong.",
+      "Airport info Runways tab: fixed a plan saved before rebuilding the navigation database showing another airport's runways (e.g. SBRP showed 23/05 instead of 18/36)."
     ],
     "es": [
-      "NOTAM y cartas de los aeropuertos de Brasil (AISWEB/DECEA) funcionan directo, sin registrar clave: el ítem salió del menú de Configuración.",
-      "Celular/tablet: en la ventana Cartas, las cartas de procedimientos y las cartas en el mapa quedan en secciones que se abren y cierran. En Capas, las secciones (ruta, mapa de fondo, aeropuertos, aerovías, espacios aéreos) también.",
-      "Celular/tablet: el mapa OpenStreetMap vuelve a cargar (aparecía \"Access blocked\"), y la apertura muestra el logo de LT Planner mientras carga el mapa."
+      "La declinación magnética ahora viene de la tabla del propio simulador (la misma de la brújula y el GPS). El escenario de muchos aeropuertos trae 0 o el signo invertido, y eso dejaba mal los rumbos magnéticos del plan y el viento magnético.",
+      "Pestaña Pistas de la información del aeropuerto: corregido el caso en que un plan guardado antes de regenerar la base de navegación mostraba las pistas de otro aeropuerto (ej.: SBRP aparecía 23/05 en vez de 18/36)."
     ]
   },
   "history": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-17",
+      "notes": {
+        "pt": [
+          "Declinação magnética agora vem da tabela do próprio simulador (a mesma da bússola e do GPS). O cenário de muitos aeroportos traz 0 ou o sinal trocado, e isso deixava errados os cursos magnéticos do plano e o vento magnético (ex.: SBRP e SBJD vinham com 0°).",
+          "Aba Pistas das informações do aeroporto: corrigido o caso em que um plano salvo antes de gerar a base de navegação de novo mostrava as pistas de outro aeroporto (ex.: SBRP aparecia 23/05 em vez de 18/36)."
+        ],
+        "en": [
+          "Magnetic variation now comes from the simulator's own table (same as the compass and GPS). Many airport sceneries carry 0 or the wrong sign, which made the plan's magnetic courses and magnetic wind wrong.",
+          "Airport info Runways tab: fixed a plan saved before rebuilding the navigation database showing another airport's runways (e.g. SBRP showed 23/05 instead of 18/36)."
+        ],
+        "es": [
+          "La declinación magnética ahora viene de la tabla del propio simulador (la misma de la brújula y el GPS). El escenario de muchos aeropuertos trae 0 o el signo invertido, y eso dejaba mal los rumbos magnéticos del plan y el viento magnético.",
+          "Pestaña Pistas de la información del aeropuerto: corregido el caso en que un plan guardado antes de regenerar la base de navegación mostraba las pistas de otro aeropuerto (ej.: SBRP aparecía 23/05 en vez de 18/36)."
+        ]
+      }
+    },
     {
       "version": "1.1.10",
       "date": "2026-12-17",
