@@ -1,33 +1,42 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "date": "2026-12-17",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.8/LT_Planner_Setup_V1.1.8.exe",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.1.9/LT_Planner_Setup_V1.1.9.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "Cartas do DECEA (REA, REH, WAC...) carregam por inteiro: o programa baixa cada pedaço com novas tentativas e guarda no PC, e na segunda vez a carta abre na hora. Vale para o PC e para o celular/tablet.",
-      "Botão de Configurações (engrenagem): um clique abre, outro clique fecha. Clicar no mapa também fecha.",
-      "Celular/tablet: some o aviso \"Carregando mapa online...\" que ficava no mapa.",
       "Celular/tablet: na janela Cartas, as cartas de procedimentos e as cartas no mapa ficam em faixas que abrem e fecham. Em Camadas, as seções (rota, mapa de fundo, aeroportos, aerovias, espaços aéreos) também.",
       "Celular/tablet: o mapa OpenStreetMap voltou a carregar (aparecia \"Access blocked\"), e a abertura mostra o logo do LT Planner enquanto o mapa carrega."
     ],
     "en": [
-      "DECEA charts (REA, REH, WAC...) now load completely: the program downloads each tile with retries and keeps it on the PC, so the chart opens instantly the second time. Works on the PC and on the phone/tablet.",
-      "Settings button (gear): one click opens, another click closes. Clicking the map also closes it.",
-      "Phone/tablet: the \"Loading online map...\" text that stayed on the map is gone.",
       "Phone/tablet: in the Charts window, procedure charts and map charts are in sections that open and close. In Layers, the sections (route, base map, airports, airways, airspaces) too.",
       "Phone/tablet: the OpenStreetMap base map loads again (it showed \"Access blocked\"), and the LT Planner logo shows while the map opens."
     ],
     "es": [
-      "Las cartas del DECEA (REA, REH, WAC...) cargan completas: el programa descarga cada parte con reintentos y la guarda en el PC, y la segunda vez la carta abre al instante. Vale para el PC y para el celular/tablet.",
-      "Botón de Configuración (engranaje): un clic abre, otro clic cierra. Hacer clic en el mapa también lo cierra.",
-      "Celular/tablet: desaparece el aviso \"Cargando mapa en línea...\" que quedaba en el mapa.",
       "Celular/tablet: en la ventana Cartas, las cartas de procedimientos y las cartas en el mapa quedan en secciones que se abren y cierran. En Capas, las secciones (ruta, mapa de fondo, aeropuertos, aerovías, espacios aéreos) también.",
       "Celular/tablet: el mapa OpenStreetMap vuelve a cargar (aparecía \"Access blocked\"), y la apertura muestra el logo de LT Planner mientras carga el mapa."
     ]
   },
   "history": [
+    {
+      "version": "1.1.9",
+      "date": "2026-12-17",
+      "notes": {
+        "pt": [
+          "Celular/tablet: na janela Cartas, as cartas de procedimentos e as cartas no mapa ficam em faixas que abrem e fecham. Em Camadas, as seções (rota, mapa de fundo, aeroportos, aerovias, espaços aéreos) também.",
+          "Celular/tablet: o mapa OpenStreetMap voltou a carregar (aparecia \"Access blocked\"), e a abertura mostra o logo do LT Planner enquanto o mapa carrega."
+        ],
+        "en": [
+          "Phone/tablet: in the Charts window, procedure charts and map charts are in sections that open and close. In Layers, the sections (route, base map, airports, airways, airspaces) too.",
+          "Phone/tablet: the OpenStreetMap base map loads again (it showed \"Access blocked\"), and the LT Planner logo shows while the map opens."
+        ],
+        "es": [
+          "Celular/tablet: en la ventana Cartas, las cartas de procedimientos y las cartas en el mapa quedan en secciones que se abren y cierran. En Capas, las secciones (ruta, mapa de fondo, aeropuertos, aerovías, espacios aéreos) también.",
+          "Celular/tablet: el mapa OpenStreetMap vuelve a cargar (aparecía \"Access blocked\"), y la apertura muestra el logo de LT Planner mientras carga el mapa."
+        ]
+      }
+    },
     {
       "version": "1.1.8",
       "date": "2026-12-17",
@@ -35,23 +44,17 @@
         "pt": [
           "Cartas do DECEA (REA, REH, WAC...) carregam por inteiro: o programa baixa cada pedaço com novas tentativas e guarda no PC, e na segunda vez a carta abre na hora. Vale para o PC e para o celular/tablet.",
           "Botão de Configurações (engrenagem): um clique abre, outro clique fecha. Clicar no mapa também fecha.",
-          "Celular/tablet: some o aviso \"Carregando mapa online...\" que ficava no mapa.",
-          "Celular/tablet: na janela Cartas, as cartas de procedimentos e as cartas no mapa ficam em faixas que abrem e fecham. Em Camadas, as seções (rota, mapa de fundo, aeroportos, aerovias, espaços aéreos) também.",
-          "Celular/tablet: o mapa OpenStreetMap voltou a carregar (aparecia \"Access blocked\"), e a abertura mostra o logo do LT Planner enquanto o mapa carrega."
+          "Celular/tablet: some o aviso \"Carregando mapa online...\" que ficava no mapa."
         ],
         "en": [
           "DECEA charts (REA, REH, WAC...) now load completely: the program downloads each tile with retries and keeps it on the PC, so the chart opens instantly the second time. Works on the PC and on the phone/tablet.",
           "Settings button (gear): one click opens, another click closes. Clicking the map also closes it.",
-          "Phone/tablet: the \"Loading online map...\" text that stayed on the map is gone.",
-          "Phone/tablet: in the Charts window, procedure charts and map charts are in sections that open and close. In Layers, the sections (route, base map, airports, airways, airspaces) too.",
-          "Phone/tablet: the OpenStreetMap base map loads again (it showed \"Access blocked\"), and the LT Planner logo shows while the map opens."
+          "Phone/tablet: the \"Loading online map...\" text that stayed on the map is gone."
         ],
         "es": [
           "Las cartas del DECEA (REA, REH, WAC...) cargan completas: el programa descarga cada parte con reintentos y la guarda en el PC, y la segunda vez la carta abre al instante. Vale para el PC y para el celular/tablet.",
           "Botón de Configuración (engranaje): un clic abre, otro clic cierra. Hacer clic en el mapa también lo cierra.",
-          "Celular/tablet: desaparece el aviso \"Cargando mapa en línea...\" que quedaba en el mapa.",
-          "Celular/tablet: en la ventana Cartas, las cartas de procedimientos y las cartas en el mapa quedan en secciones que se abren y cierran. En Capas, las secciones (ruta, mapa de fondo, aeropuertos, aerovías, espacios aéreos) también.",
-          "Celular/tablet: el mapa OpenStreetMap vuelve a cargar (aparecía \"Access blocked\"), y la apertura muestra el logo de LT Planner mientras carga el mapa."
+          "Celular/tablet: desaparece el aviso \"Cargando mapa en línea...\" que quedaba en el mapa."
         ]
       }
     },
