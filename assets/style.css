@@ -336,13 +336,17 @@ a.acc-small { color: var(--cyan); }
 .gold-tour-body p { font-size: 18px; margin: 0 0 16px; }
 .gold-tour-btns { justify-content: center; gap: 12px; }
 .gold-tour-btns .btn { padding: 12px 22px; font-size: 17px; }
+/* Texto e download à esquerda, Gold à direita; os dois lados nivelados (mesmo topo e mesma base). */
 @media (min-width: 1101px) {
-  .intro { grid-template-columns: calc((100% - min(100%, 1072px)) / 2 + (min(100%, 1072px) - 32px) * 5 / 9 + 4px) 1fr;
-    grid-template-areas: "gold text" "gold dl"; column-gap: 28px; row-gap: 24px; align-items: start; }
+  .intro { grid-template-columns: 1fr calc((100% - min(100%, 1072px)) / 2 + (min(100%, 1072px) - 32px) * 5 / 9 + 4px);
+    grid-template-areas: "text gold" "dl gold"; column-gap: 28px; row-gap: 24px; align-items: stretch; }
   .gold-tour { grid-area: gold; }
-  .intro-text { grid-area: text; padding-top: 110px; }
-  .download-card { grid-area: dl; max-width: 460px; }
+  .intro-text { grid-area: text; align-self: start; padding-top: 4px; }
+  .download-card { grid-area: dl; align-self: end; }
 }
+/* "Gostou? Apoie o projeto": amarelo com letra preta, igual ao botão de doação do topo */
+.dl-donate { background: var(--yellow); color: #1a1400; border-color: var(--yellow); }
+.dl-donate:hover { background: #fff07a; }
 @media (max-width: 1100px) {
   .gold-tour { display: block; }
   .gold-tour-img { width: 100%; margin: 0; }
