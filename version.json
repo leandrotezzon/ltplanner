@@ -1,24 +1,60 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "date": "2026-12-17",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.2.0/LT_Planner_Setup_V1.2.0.exe",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.2.1/LT_Planner_Setup_V1.2.1.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "Declinação magnética agora vem da tabela do próprio simulador (a mesma da bússola e do GPS). O cenário de muitos aeroportos traz 0 ou o sinal trocado, e isso deixava errados os cursos magnéticos do plano e o vento magnético (ex.: SBRP e SBJD vinham com 0°).",
-      "Aba Pistas das informações do aeroporto: corrigido o caso em que um plano salvo antes de gerar a base de navegação de novo mostrava as pistas de outro aeroporto (ex.: SBRP aparecia 23/05 em vez de 18/36)."
+      "Visual novo: botões laterais menores, na cor da barra do logo; quadros, tabela do plano, botões e menus no azul dos painéis; títulos e nomes dos procedimentos em amarelo.",
+      "Procedimentos: botão \"Abrir carta\" em cada procedimento que tem carta publicada; o que já está no plano aparece marcado como \"Inserido\", com o botão Remover; nova aba \"Outras cartas\" com VAC, ADC e PDC do aeroporto.",
+      "Novo botão \"Seguir a aeronave\": o mapa acompanha a aeronave e a mantém no meio em qualquer zoom (arrastar o mapa desliga). O Controle ATC online passou para a coluna da esquerda.",
+      "Clima: as condições de cada fonte ficam no quadro da própria fonte (simulador primeiro). Aba Pistas mostra o rumo magnético de cada cabeceira.",
+      "Celular e tablet com as mesmas mudanças: cores, ícones nos botões do mapa, \"Abrir carta\" só quando há carta, marca \"Inserido\" e a aba \"Outras cartas\"."
     ],
     "en": [
-      "Magnetic variation now comes from the simulator's own table (same as the compass and GPS). Many airport sceneries carry 0 or the wrong sign, which made the plan's magnetic courses and magnetic wind wrong.",
-      "Airport info Runways tab: fixed a plan saved before rebuilding the navigation database showing another airport's runways (e.g. SBRP showed 23/05 instead of 18/36)."
+      "New look: smaller side buttons in the logo bar color; cards, plan table, buttons and menus in the panel blue; headings and procedure names in yellow.",
+      "Procedures: \"Open chart\" button on each procedure that has a published chart; procedures already in the plan show \"Inserted\" with a Remove button; new \"Other charts\" tab with the airport VAC, ADC and PDC.",
+      "New \"Follow aircraft\" button: the map follows the aircraft and keeps it centered at any zoom (dragging the map turns it off). Online ATC moved to the left column.",
+      "Weather: each source conditions are now in that source card (simulator first). Runways tab shows the magnetic heading of each runway end.",
+      "Phone and tablet get the same changes: colors, icons on the map buttons, \"Open chart\" only when there is a chart, \"Inserted\" mark and the \"Other charts\" tab."
     ],
     "es": [
-      "La declinación magnética ahora viene de la tabla del propio simulador (la misma de la brújula y el GPS). El escenario de muchos aeropuertos trae 0 o el signo invertido, y eso dejaba mal los rumbos magnéticos del plan y el viento magnético.",
-      "Pestaña Pistas de la información del aeropuerto: corregido el caso en que un plan guardado antes de regenerar la base de navegación mostraba las pistas de otro aeropuerto (ej.: SBRP aparecía 23/05 en vez de 18/36)."
+      "Nuevo aspecto: botones laterales más pequeños, del color de la barra del logo; tarjetas, tabla del plan, botones y menús en el azul de los paneles; títulos y nombres de procedimientos en amarillo.",
+      "Procedimientos: botón \"Abrir carta\" en cada procedimiento con carta publicada; los que ya están en el plan aparecen como \"Insertado\", con el botón Quitar; nueva pestaña \"Otras cartas\" con VAC, ADC y PDC del aeropuerto.",
+      "Nuevo botón \"Seguir la aeronave\": el mapa acompaña la aeronave y la mantiene en el centro con cualquier zoom (arrastrar el mapa lo apaga). El Control ATC en línea pasó a la columna izquierda.",
+      "Clima: las condiciones de cada fuente quedan en la tarjeta de la propia fuente (simulador primero). La pestaña Pistas muestra el rumbo magnético de cada cabecera.",
+      "Celular y tablet con los mismos cambios: colores, íconos en los botones del mapa, \"Abrir carta\" solo cuando hay carta, marca \"Insertado\" y la pestaña \"Otras cartas\"."
     ]
   },
   "history": [
+    {
+      "version": "1.2.1",
+      "date": "2026-12-17",
+      "notes": {
+        "pt": [
+          "Visual novo: botões laterais menores, na cor da barra do logo; quadros, tabela do plano, botões e menus no azul dos painéis; títulos e nomes dos procedimentos em amarelo.",
+          "Procedimentos: botão \"Abrir carta\" em cada procedimento que tem carta publicada; o que já está no plano aparece marcado como \"Inserido\", com o botão Remover; nova aba \"Outras cartas\" com VAC, ADC e PDC do aeroporto.",
+          "Novo botão \"Seguir a aeronave\": o mapa acompanha a aeronave e a mantém no meio em qualquer zoom (arrastar o mapa desliga). O Controle ATC online passou para a coluna da esquerda.",
+          "Clima: as condições de cada fonte ficam no quadro da própria fonte (simulador primeiro). Aba Pistas mostra o rumo magnético de cada cabeceira.",
+          "Celular e tablet com as mesmas mudanças: cores, ícones nos botões do mapa, \"Abrir carta\" só quando há carta, marca \"Inserido\" e a aba \"Outras cartas\"."
+        ],
+        "en": [
+          "New look: smaller side buttons in the logo bar color; cards, plan table, buttons and menus in the panel blue; headings and procedure names in yellow.",
+          "Procedures: \"Open chart\" button on each procedure that has a published chart; procedures already in the plan show \"Inserted\" with a Remove button; new \"Other charts\" tab with the airport VAC, ADC and PDC.",
+          "New \"Follow aircraft\" button: the map follows the aircraft and keeps it centered at any zoom (dragging the map turns it off). Online ATC moved to the left column.",
+          "Weather: each source conditions are now in that source card (simulator first). Runways tab shows the magnetic heading of each runway end.",
+          "Phone and tablet get the same changes: colors, icons on the map buttons, \"Open chart\" only when there is a chart, \"Inserted\" mark and the \"Other charts\" tab."
+        ],
+        "es": [
+          "Nuevo aspecto: botones laterales más pequeños, del color de la barra del logo; tarjetas, tabla del plan, botones y menús en el azul de los paneles; títulos y nombres de procedimientos en amarillo.",
+          "Procedimientos: botón \"Abrir carta\" en cada procedimiento con carta publicada; los que ya están en el plan aparecen como \"Insertado\", con el botón Quitar; nueva pestaña \"Otras cartas\" con VAC, ADC y PDC del aeropuerto.",
+          "Nuevo botón \"Seguir la aeronave\": el mapa acompaña la aeronave y la mantiene en el centro con cualquier zoom (arrastrar el mapa lo apaga). El Control ATC en línea pasó a la columna izquierda.",
+          "Clima: las condiciones de cada fuente quedan en la tarjeta de la propia fuente (simulador primero). La pestaña Pistas muestra el rumbo magnético de cada cabecera.",
+          "Celular y tablet con los mismos cambios: colores, íconos en los botones del mapa, \"Abrir carta\" solo cuando hay carta, marca \"Insertado\" y la pestaña \"Otras cartas\"."
+        ]
+      }
+    },
     {
       "version": "1.2.0",
       "date": "2026-12-17",
