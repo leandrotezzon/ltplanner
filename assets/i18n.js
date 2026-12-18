@@ -159,6 +159,12 @@ Object.assign(window.LT_I18N.en, {
  "hl4.s2": "With Active Sky open, the clouds come from the weather it applies in the simulator. Without it, they come from the Open-Meteo forecast and the METARs of nearby airports.",
  "hl4.s3": "Change the cruise altitude and see right away whether the route goes through the clouds or clear of them.",
  "hl4.n": "Without Active Sky, an internet connection is needed. The clouds update by themselves while you adjust the route.",
+ "hl5.t": "Procedure charts on the map",
+ "hl5.d": "The SID, STAR or approach chart goes whole onto the map, in the right place and under your route, with the transparency you want. Names and altitudes of fixes already in the route are removed from the chart so they don't show twice. For now, with charts from Brazil (DECEA) and the United States (FAA).",
+ "hl5.s1": "In the program, click Airport procedures and tick the procedure box: it goes into the plan right away (untick to remove).",
+ "hl5.s2": "In the box of the inserted procedure, at the top of the panel, tick Pin on map.",
+ "hl5.s3": "Adjust the transparency on the slider beside it. It works the same way on the phone or tablet.",
+ "hl5.n": "Only Brazil and United States charts for now. A chart only goes onto the map when its fixes match the simulator data; otherwise it still opens with the Open chart button. US SIDs and STARs are drawn not to scale by the FAA and are not placed on the map. Internet required.",
  "privacy.lgpd": "Your sign-up data is stored in a cloud database that only the developer can access. To see, correct or delete your data, write to the contact above."
 });
 Object.assign(window.LT_I18N.es, {
@@ -189,5 +195,11 @@ Object.assign(window.LT_I18N.es, {
  "hl4.s2": "Con Active Sky abierto, las nubes vienen de la meteorología que aplica en el simulador. Sin él, vienen del pronóstico de Open-Meteo y de los METAR de los aeropuertos cercanos.",
  "hl4.s3": "Cambie la altitud de crucero y vea en el momento si la ruta pasa por dentro o por fuera de las nubes.",
  "hl4.n": "Sin Active Sky, necesita internet. Las nubes se actualizan solas mientras ajusta la ruta.",
+ "hl5.t": "Cartas de los procedimientos en el mapa",
+ "hl5.d": "La carta de la SID, de la STAR o de la aproximación va entera al mapa, en la posición correcta y debajo de su ruta, con la transparencia que quiera. Los nombres y altitudes de los fijos que ya están en la ruta salen de la carta, para que no aparezcan repetidos. Por ahora, con las cartas de Brasil (DECEA) y de Estados Unidos (FAA).",
+ "hl5.s1": "En el programa, haga clic en Procedimientos del aeropuerto y marque la casilla del procedimiento: entra en el plan en el momento (desmarcar lo quita).",
+ "hl5.s2": "En la tarjeta del procedimiento insertado, arriba del panel, marque Fijar en el mapa.",
+ "hl5.s3": "Ajuste la transparencia en la barra al lado. En el celular o tablet funciona igual.",
+ "hl5.n": "Solo cartas de Brasil y Estados Unidos, por ahora. La carta solo entra en el mapa cuando sus fijos coinciden con los datos del simulador; si no, sigue abriéndose con el botón Abrir carta. Las SID y STAR de EE. UU. están dibujadas fuera de escala por la FAA y no van al mapa. Necesita internet.",
  "privacy.lgpd": "Los datos del registro se guardan en una base de datos en la nube a la que solo accede el desarrollador. Para ver, corregir o borrar sus datos, escriba al contacto de arriba."
 });
