@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LT Planner — Central de Ajuda</title>
-<meta name="description" content="Central de Ajuda do LT Planner: vídeos completos e por assunto, em português, inglês e espanhol, e o manual em PDF.">
+<meta name="description" content="Central de Ajuda do LT Planner: vídeos completos e por assunto, em português, inglês e espanhol.">
 <meta name="theme-color" content="#0d1424">
 <link rel="icon" href="assets/img/icone.png">
-<link rel="stylesheet" href="assets/style.css?v=202612181647">
+<link rel="stylesheet" href="assets/style.css?v=202612181656">
 <style>
 .help-hero { position: relative; overflow: hidden; height: 50vh; min-height: 300px; max-height: 560px; }
 .help-hero .hero-img { height: 100%; min-height: 300px; }
@@ -35,14 +35,6 @@
 .vid[aria-current="true"] { border-left-color: var(--yellow); background: var(--card-hover); }
 .vid b { color: var(--cyan); font-variant-numeric: tabular-nums; }
 .vid time { color: var(--muted); font-size: 14px; }
-details.chaps { margin-top: 12px; background: var(--card); padding: 0 16px; }
-details.chaps summary { cursor: pointer; font-weight: 700; color: var(--yellow); padding: 14px 0; }
-.chap-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 2px 18px; padding-bottom: 14px; }
-.chap-list button { background: none; border: 0; color: var(--text); font: inherit; text-align: left; padding: 7px 0; cursor: pointer; display: flex; gap: 8px; }
-.chap-list button:hover { color: var(--cyan); }
-.chap-list time { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
-.manual { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; background: var(--card); padding: 16px 20px; border-left: 4px solid var(--cyan); }
-.manual p { margin: 0; color: var(--muted); flex: 1 1 260px; }
 .help-note { margin-top: 30px; color: var(--muted); font-size: 14px; }
 @media (max-width: 720px) { .menu { display: none; } }
 </style>
@@ -77,9 +69,6 @@ details.chaps summary { cursor: pointer; font-weight: 700; color: var(--yellow);
     <h2 data-t="parts"></h2>
     <p data-t="partsd"></p>
     <div class="vids" id="vids"></div>
-    <details class="chaps"><summary data-t="chap"></summary><div class="chap-list" id="chaps"></div></details>
-    <h2 data-t="manual"></h2>
-    <div class="manual"><p data-t="manuald"></p><a class="btn btn-outline" id="pdf" href="#" target="_blank" rel="noopener" data-t="manual"></a></div>
     <p class="help-note" data-t="sim"></p>
   </section>
 </main>
@@ -107,7 +96,6 @@ details.chaps summary { cursor: pointer; font-weight: 700; color: var(--yellow);
     (kids || []).forEach(function (k) { e.appendChild(typeof k === "string" ? document.createTextNode(k) : k); });
     return e;
   }
-  function mmss(s) { s = Math.round(s); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); }
   function play(file, title, start, auto) {
     var src = REL + file;
     if (video.getAttribute("src") !== src) { video.setAttribute("src", src); video.load(); }
@@ -144,14 +132,6 @@ details.chaps summary { cursor: pointer; font-weight: 700; color: var(--yellow);
       b.onclick = function () { play(v.f, v.n + " · " + v.t, 0, true); };
       box.appendChild(b);
     });
-    var settings = d.videos[d.videos.length - 1];
-    var ch = document.getElementById("chaps"); ch.textContent = "";
-    d.chapters.forEach(function (c) {
-      var b = el("button", { type: "button" }, ["\u25B6 " + c.t, el("time", {}, [mmss(c.s)])]);
-      b.onclick = function () { play(settings.f, settings.n + " · " + settings.t + " — " + c.t, c.s, true); };
-      ch.appendChild(b);
-    });
-    document.getElementById("pdf").href = "assets/manual/LT-Planner-" + lang + ".pdf";
     play(d.full.f, t.full, 0, false);
   }
   function setLang(l) {
