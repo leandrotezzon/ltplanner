@@ -1,33 +1,48 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "date": "2026-12-18",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.2.2/LT_Planner_Setup_V1.2.2.exe",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.2.3/LT_Planner_Setup_V1.2.3.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "Cartas dos procedimentos no mapa: na caixinha do procedimento inserido, marque \"Fixar no mapa\" e a carta (SID, STAR ou aproximação) aparece inteira sobre o mapa, na posição certa, com controle de transparência. Desmarcar tira a carta. Os nomes e altitudes dos fixos que já estão na sua rota saem da carta, para não aparecerem repetidos.",
-      "Botão Procedimentos do aeroporto mais organizado: cada procedimento num cartão fino com o nome como está na carta e a pista; marcar a caixinha insere no plano, desmarcar remove, e trocar a transição já atualiza o plano. Os procedimentos inseridos ficam em caixinhas no topo (saída, chegada e aproximação), com transição, pista, Abrir carta, Remover e Fixar no mapa.",
-      "Cores novas: títulos dos quadros de informação do aeroporto e das opções do mapa em amarelo, transições, pista recomendada/em uso e nome da aeronave em laranja, e o resumo do plano em negrito, com as colunas lado a lado.",
-      "Corrigido: um fixo podia aparecer com o nome repetido no mapa quando o procedimento tinha transição (ex.: UGIKI na SID UGIK1C).",
-      "Todos esses ajustes valem para o programa no PC e para a versão do celular/tablet."
+      "Celular/tablet: a barra de cima usa os mesmos ícones do programa no PC (Procedimentos, Cartas aeronáuticas, Aeronave, Aeroporto e Camadas). Os botões Seguir, Rota, Perfil, VATSIM e IVAO subiram para o canto superior direito do mapa.",
+      "Celular/tablet: cartas organizadas como no PC. As dos procedimentos ficam em Procedimentos; as do DECEA no mapa (REA, REH, WAC, ENRC...) no botão Cartas aeronáuticas; as abertas no PC e o envio de PDF em Procedimentos > Outras cartas.",
+      "Celular/tablet: a saída (SID) inserida agora tem o botão Remover, como a chegada e a aproximação."
     ],
     "en": [
-      "Procedure charts on the map: in the box of an inserted procedure, tick \"Pin on map\" and the chart (SID, STAR or approach) is shown whole over the map, in the right place, with a transparency control. Unticking removes it. Names and altitudes of fixes already in your route are removed from the chart so they don't show twice.",
-      "Better organized airport Procedures button: each procedure is a thin card with its chart name and runway; ticking the box inserts it into the plan, unticking removes it, and changing the transition updates the plan right away. Inserted procedures are shown in boxes at the top (departure, arrival and approach), with transition, runway, Open chart, Remove and Pin on map.",
-      "New colors: airport info and map option card titles in yellow; transitions, recommended/active runway and aircraft name in orange; plan summary in bold with columns side by side.",
-      "Fixed: a fix name could show twice on the map when the procedure had a transition (e.g. UGIKI on the UGIK1C SID).",
-      "All of these changes apply to the PC program and to the phone/tablet version."
+      "Phone/tablet: the top bar uses the same icons as the PC program (Procedures, Aeronautical charts, Aircraft, Airport and Layers). The Follow, Route, Profile, VATSIM and IVAO buttons moved to the top right corner of the map.",
+      "Phone/tablet: charts organized as on the PC. Procedure charts are in Procedures; DECEA map charts (REA, REH, WAC, ENRC...) under the Aeronautical charts button; charts opened on the PC and PDF upload in Procedures > Other charts.",
+      "Phone/tablet: an inserted departure (SID) now has the Remove button, like the arrival and approach."
     ],
     "es": [
-      "Cartas de los procedimientos en el mapa: en la tarjeta del procedimiento insertado, marque \"Fijar en el mapa\" y la carta (SID, STAR o aproximación) aparece entera sobre el mapa, en la posición correcta, con control de transparencia. Desmarcar quita la carta. Los nombres y altitudes de los fijos que ya están en su ruta salen de la carta, para que no aparezcan repetidos.",
-      "Botón Procedimientos del aeropuerto más organizado: cada procedimiento en una tarjeta fina con el nombre como en la carta y la pista; marcar la casilla lo inserta en el plan, desmarcar lo quita, y cambiar la transición ya actualiza el plan. Los procedimientos insertados quedan en tarjetas arriba (salida, llegada y aproximación), con transición, pista, Abrir carta, Quitar y Fijar en el mapa.",
-      "Colores nuevos: títulos de las tarjetas de información del aeropuerto y de las opciones del mapa en amarillo; transiciones, pista recomendada/en uso y nombre de la aeronave en naranja; resumen del plan en negrita, con las columnas lado a lado.",
-      "Corregido: un fijo podía aparecer con el nombre repetido en el mapa cuando el procedimiento tenía transición (ej.: UGIKI en la SID UGIK1C).",
-      "Todos estos ajustes valen para el programa en el PC y para la versión del celular/tablet."
+      "Celular/tablet: la barra superior usa los mismos íconos del programa en el PC (Procedimientos, Cartas aeronáuticas, Aeronave, Aeropuerto y Capas). Los botones Seguir, Ruta, Perfil, VATSIM e IVAO subieron a la esquina superior derecha del mapa.",
+      "Celular/tablet: cartas organizadas como en el PC. Las de los procedimientos quedan en Procedimientos; las del DECEA en el mapa (REA, REH, WAC, ENRC...) en el botón Cartas aeronáuticas; las abiertas en el PC y el envío de PDF en Procedimientos > Otras cartas.",
+      "Celular/tablet: la salida (SID) insertada ahora tiene el botón Quitar, como la llegada y la aproximación."
     ]
   },
   "history": [
+    {
+      "version": "1.2.3",
+      "date": "2026-12-18",
+      "notes": {
+        "pt": [
+          "Celular/tablet: a barra de cima usa os mesmos ícones do programa no PC (Procedimentos, Cartas aeronáuticas, Aeronave, Aeroporto e Camadas). Os botões Seguir, Rota, Perfil, VATSIM e IVAO subiram para o canto superior direito do mapa.",
+          "Celular/tablet: cartas organizadas como no PC. As dos procedimentos ficam em Procedimentos; as do DECEA no mapa (REA, REH, WAC, ENRC...) no botão Cartas aeronáuticas; as abertas no PC e o envio de PDF em Procedimentos > Outras cartas.",
+          "Celular/tablet: a saída (SID) inserida agora tem o botão Remover, como a chegada e a aproximação."
+        ],
+        "en": [
+          "Phone/tablet: the top bar uses the same icons as the PC program (Procedures, Aeronautical charts, Aircraft, Airport and Layers). The Follow, Route, Profile, VATSIM and IVAO buttons moved to the top right corner of the map.",
+          "Phone/tablet: charts organized as on the PC. Procedure charts are in Procedures; DECEA map charts (REA, REH, WAC, ENRC...) under the Aeronautical charts button; charts opened on the PC and PDF upload in Procedures > Other charts.",
+          "Phone/tablet: an inserted departure (SID) now has the Remove button, like the arrival and approach."
+        ],
+        "es": [
+          "Celular/tablet: la barra superior usa los mismos íconos del programa en el PC (Procedimientos, Cartas aeronáuticas, Aeronave, Aeropuerto y Capas). Los botones Seguir, Ruta, Perfil, VATSIM e IVAO subieron a la esquina superior derecha del mapa.",
+          "Celular/tablet: cartas organizadas como en el PC. Las de los procedimientos quedan en Procedimientos; las del DECEA en el mapa (REA, REH, WAC, ENRC...) en el botón Cartas aeronáuticas; las abiertas en el PC y el envío de PDF en Procedimientos > Otras cartas.",
+          "Celular/tablet: la salida (SID) insertada ahora tiene el botón Quitar, como la llegada y la aproximación."
+        ]
+      }
+    },
     {
       "version": "1.2.2",
       "date": "2026-12-18",
