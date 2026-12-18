@@ -15,7 +15,7 @@ window.LT_I18N = {
     "support.card": "Credit card and others", "support.cardnote": "Payment is made on the secure site of the chosen service. LT Planner never receives or stores card data.",
     "credits.om": "weather forecast",
     "credits.tm": "Microsoft Flight Simulator is a trademark of Microsoft Corporation. Active Sky is a trademark of HiFi Simulation Software. LT Planner is an independent project, not affiliated with these companies or any navdata provider.",
-    "nav.features": "Features", "nav.screens": "Screens", "nav.install": "Install", "nav.news": "Updates", "nav.credits": "Credits", "nav.donate": "Donate",
+    "nav.features": "Features", "nav.screens": "Screens", "nav.install": "Install", "nav.news": "Updates", "nav.credits": "Credits", "nav.donate": "Donate", "nav.help": "Help Center",
     "hero.title": "Plan your simulator flights, from taxi to landing.",
     "hero.lead": "Routes with airways, SIDs, STARs and approaches, airspace, weather and online traffic in one place. Free, for Microsoft Flight Simulator 2020 and 2024.",
     "hero.chip1": "Free", "hero.chip4": "Português · English · Español",
@@ -62,7 +62,7 @@ window.LT_I18N = {
     "support.card": "Tarjeta de crédito y otros", "support.cardnote": "El pago se hace en el sitio seguro del servicio elegido. LT Planner nunca recibe ni guarda datos de tarjeta.",
     "credits.om": "pronóstico del tiempo",
     "credits.tm": "Microsoft Flight Simulator es una marca de Microsoft Corporation. Active Sky es una marca de HiFi Simulation Software. LT Planner es un proyecto independiente, sin vínculo con estas empresas ni con ningún proveedor de navdata.",
-    "nav.features": "Funciones", "nav.screens": "Pantallas", "nav.install": "Instalar", "nav.news": "Actualizaciones", "nav.credits": "Créditos", "nav.donate": "Haz tu donación",
+    "nav.features": "Funciones", "nav.screens": "Pantallas", "nav.install": "Instalar", "nav.news": "Actualizaciones", "nav.credits": "Créditos", "nav.donate": "Haz tu donación", "nav.help": "Centro de ayuda",
     "hero.title": "Planifique sus vuelos en el simulador, del rodaje al aterrizaje.",
     "hero.lead": "Rutas con aerovías, SID, STAR y aproximaciones, espacio aéreo, meteorología y tráfico en línea en un solo lugar. Gratuito, para Microsoft Flight Simulator 2020 y 2024.",
     "hero.chip1": "Gratuito", "hero.chip4": "Português · English · Español",
@@ -129,8 +129,10 @@ Object.assign(window.LT_I18N.es, {
   "goldtop.p": "En Gold está el Tour Vuelta al Mundo, el Tour Garimpo y varios otros tours para volar con nosotros. Es gratis: ¡venga a conocernos!",
   "goldtop.btn": "Conocer Gold", "goldtop.yt": "Ver en YouTube"
 });
-
-// Novidades desta versão (cartas do DECEA, celular/tablet, TOD do VNAV)
+
+
+// Novidades desta versão (cartas do DECEA, celular/tablet, TOD do VNAV)
+
 Object.assign(window.LT_I18N.en, {
  "hl.tag": "What's new",
  "hl.title": "New for your flight",
@@ -166,7 +168,8 @@ Object.assign(window.LT_I18N.en, {
  "hl5.s3": "Adjust the transparency on the slider beside it. It works the same way on the phone or tablet.",
  "hl5.n": "Only Brazil and United States charts for now. A chart only goes onto the map when its fixes match the simulator data; otherwise it still opens with the Open chart button. US SIDs and STARs are drawn not to scale by the FAA and are not placed on the map. Internet required.",
  "privacy.lgpd": "Your sign-up data is stored in a cloud database that only the developer can access. To see, correct or delete your data, write to the contact above."
-});
+});
+
 Object.assign(window.LT_I18N.es, {
  "hl.tag": "Novedades",
  "hl.title": "Novedades para su vuelo",
@@ -202,4 +205,5 @@ Object.assign(window.LT_I18N.es, {
  "hl5.s3": "Ajuste la transparencia en la barra al lado. En el celular o tablet funciona igual.",
  "hl5.n": "Solo cartas de Brasil y Estados Unidos, por ahora. La carta solo entra en el mapa cuando sus fijos coinciden con los datos del simulador; si no, sigue abriéndose con el botón Abrir carta. Las SID y STAR de EE. UU. están dibujadas fuera de escala por la FAA y no van al mapa. Necesita internet.",
  "privacy.lgpd": "Los datos del registro se guardan en una base de datos en la nube a la que solo accede el desarrollador. Para ver, corregir o borrar sus datos, escriba al contacto de arriba."
-});
+});
+

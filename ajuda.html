@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LT Planner — Central de Ajuda</title>
+<meta name="description" content="Central de Ajuda do LT Planner: vídeos completos e por assunto, em português, inglês e espanhol, e o manual em PDF.">
+<meta name="theme-color" content="#0d1424">
+<link rel="icon" href="assets/img/icone.png">
+<link rel="stylesheet" href="assets/style.css?v=202612181647">
+<style>
+.help-hero { position: relative; overflow: hidden; height: 50vh; min-height: 300px; max-height: 560px; }
+.help-hero .hero-img { height: 100%; min-height: 300px; }
+.help-hero .hero-logo { top: 44%; width: min(62%, 720px); }
+.help { max-width: var(--max); margin: -70px auto 0; padding: 0 24px 40px; position: relative; }
+.help h1 { font-size: clamp(30px, 4.4vw, 48px); margin: 0 0 6px; text-shadow: 0 2px 12px rgba(0,0,0,.6); }
+.help h1 .q { display: inline-flex; align-items: center; justify-content: center; width: 1.05em; height: 1.05em; margin-right: 12px;
+  border-radius: 50%; background: var(--yellow); color: #0d1424; font-size: .8em; vertical-align: .08em; }
+.help .lead { max-width: 760px; }
+.player { background: #000; margin: 22px 0 8px; box-shadow: 0 12px 30px rgba(0,0,0,.45); }
+.player video { display: block; width: 100%; max-height: 70vh; background: #000; }
+.now { color: var(--muted); margin: 0 0 26px; min-height: 1.6em; }
+.now strong { color: var(--yellow); }
+.now a { margin-left: 8px; }
+.help h2 { margin: 34px 0 4px; font-size: 24px; }
+.help h2 + p { margin: 0 0 14px; color: var(--muted); }
+.full-btn { display: flex; align-items: center; gap: 14px; width: 100%; background: var(--yellow); color: #0d1424; border: 0; padding: 16px 20px;
+  font: inherit; font-weight: 700; font-size: 18px; cursor: pointer; text-align: left; }
+.full-btn:hover, .full-btn:focus-visible { background: #ffe983; }
+.full-btn time, .vid time { margin-left: auto; font-variant-numeric: tabular-nums; }
+.vids { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+.vid { display: flex; align-items: center; gap: 12px; background: var(--card); color: var(--text); border: 0; padding: 14px 16px; font: inherit;
+  cursor: pointer; text-align: left; border-left: 4px solid transparent; }
+.vid:hover, .vid:focus-visible { background: var(--card-hover); }
+.vid[aria-current="true"] { border-left-color: var(--yellow); background: var(--card-hover); }
+.vid b { color: var(--cyan); font-variant-numeric: tabular-nums; }
+.vid time { color: var(--muted); font-size: 14px; }
+details.chaps { margin-top: 12px; background: var(--card); padding: 0 16px; }
+details.chaps summary { cursor: pointer; font-weight: 700; color: var(--yellow); padding: 14px 0; }
+.chap-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 2px 18px; padding-bottom: 14px; }
+.chap-list button { background: none; border: 0; color: var(--text); font: inherit; text-align: left; padding: 7px 0; cursor: pointer; display: flex; gap: 8px; }
+.chap-list button:hover { color: var(--cyan); }
+.chap-list time { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
+.manual { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; background: var(--card); padding: 16px 20px; border-left: 4px solid var(--cyan); }
+.manual p { margin: 0; color: var(--muted); flex: 1 1 260px; }
+.help-note { margin-top: 30px; color: var(--muted); font-size: 14px; }
+@media (max-width: 720px) { .menu { display: none; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="LT Planner"><img src="assets/img/logo-pequeno.png" alt="LT Planner" width="420" height="108"></a>
+  <nav class="menu" aria-label="Seções">
+    <a href="index.html" data-t="home">Página inicial</a>
+    <a href="index.html#inicio" data-t="download">Baixar o LT Planner</a>
+  </nav>
+  <div class="langs" role="group" aria-label="Idioma">
+    <button type="button" data-lang="pt">PT</button>
+    <button type="button" data-lang="en">EN</button>
+    <button type="button" data-lang="es">ES</button>
+  </div>
+</header>
+<main>
+  <section class="help-hero">
+    <img class="hero-img" src="assets/img/hero.jpg" alt="" width="2040" height="1292">
+    <div class="hero-fade"></div>
+    <img class="hero-logo" src="assets/img/logo.png" alt="LT Planner" width="1400" height="360">
+  </section>
+  <section class="help">
+    <h1><span class="q" aria-hidden="true">?</span><span data-t="title">Central de Ajuda</span></h1>
+    <p class="lead" data-t="lead"></p>
+    <div class="player"><video id="video" controls preload="metadata" playsinline></video></div>
+    <p class="now" id="now" aria-live="polite"></p>
+    <h2 data-t="full"></h2>
+    <p data-t="fulld"></p>
+    <button type="button" class="full-btn" id="full"></button>
+    <h2 data-t="parts"></h2>
+    <p data-t="partsd"></p>
+    <div class="vids" id="vids"></div>
+    <details class="chaps"><summary data-t="chap"></summary><div class="chap-list" id="chaps"></div></details>
+    <h2 data-t="manual"></h2>
+    <div class="manual"><p data-t="manuald"></p><a class="btn btn-outline" id="pdf" href="#" target="_blank" rel="noopener" data-t="manual"></a></div>
+    <p class="help-note" data-t="sim"></p>
+  </section>
+</main>
+<footer class="footer">
+  <span>© <span id="year"></span> LT Planner · <span data-t="dev">Desenvolvido por</span> <strong>Leandro Tezzon</strong></span>
+</footer>
+<script>
+(function () {
+  "use strict";
+  var REL = "https://github.com/leandrotezzon/ltplanner/releases/download/tutoriais-v1/";
+  var DATA = {"pt": {"full": {"f": "PT-completo.mp4", "d": "20:22"}, "videos": [{"n": "01", "t": "Plano de voo", "d": "0:56", "f": "PT-01-Plano-de-voo.mp4"}, {"n": "02", "t": "Aeronave e combustível", "d": "1:03", "f": "PT-02-Aeronave-e-combustivel.mp4"}, {"n": "03", "t": "Cartas aeronáuticas REA", "d": "1:13", "f": "PT-03-Cartas-aeronauticas-REA.mp4"}, {"n": "04", "t": "Exportar o plano", "d": "0:52", "f": "PT-04-Exportar-o-plano.mp4"}, {"n": "05", "t": "Controle ATC online", "d": "0:54", "f": "PT-05-Controle-ATC-online.mp4"}, {"n": "06", "t": "Perfil de elevação", "d": "0:59", "f": "PT-06-Perfil-de-elevacao.mp4"}, {"n": "07", "t": "Camadas e espaços aéreos", "d": "1:02", "f": "PT-07-Camadas-e-espacos-aereos.mp4"}, {"n": "08", "t": "Mapas e aeroportos", "d": "0:56", "f": "PT-08-Mapas-e-aeroportos.mp4"}, {"n": "09", "t": "Luminosidade do mapa", "d": "0:44", "f": "PT-09-Luminosidade-do-mapa.mp4"}, {"n": "10", "t": "Anotações", "d": "0:51", "f": "PT-10-Anotacoes.mp4"}, {"n": "11", "t": "SimBrief e exportação", "d": "1:51", "f": "PT-11-SimBrief-e-exportacao.mp4"}, {"n": "12", "t": "SID e carta de saída", "d": "1:11", "f": "PT-12-SID-e-carta-de-saida.mp4"}, {"n": "13", "t": "STAR e carta de chegada", "d": "1:06", "f": "PT-13-STAR-e-carta-de-chegada.mp4"}, {"n": "14", "t": "Carta de aproximação", "d": "1:09", "f": "PT-14-Carta-de-aproximacao.mp4"}, {"n": "15", "t": "Fixar a carta no mapa", "d": "1:28", "f": "PT-15-Fixar-a-carta-no-mapa.mp4"}, {"n": "16", "t": "Configurações do LT Planner", "d": "4:07", "f": "PT-16-Configuracoes-do-LT-Planner.mp4"}], "chapters": [{"t": "Adicionar tipos de mapa", "s": 11.533}, {"t": "Cadastrar perfil de aeronave", "s": 25.333}, {"t": "Alterar cores", "s": 52.2}, {"t": "Ajustar comportamento dos ícones", "s": 66.467}, {"t": "Biblioteca de cenários", "s": 79.8}, {"t": "Atualizar AIRAC e espaços aéreos", "s": 94.933}, {"t": "Verificar atualizações", "s": 108.8}, {"t": "Inserir dados de elevação", "s": 119.867}, {"t": "Conectar ao simulador", "s": 132.8}, {"t": "Espaços aéreos openAIP", "s": 146.467}, {"t": "Tablet ou celular (Wi-Fi)", "s": 161.333}, {"t": "Corredor meteorológico", "s": 187.867}, {"t": "Idiomas", "s": 201.4}, {"t": "Conta", "s": 211.467}, {"t": "Sair da conta", "s": 218.133}, {"t": "Central de Ajuda", "s": 226.933}]}, "en": {"full": {"f": "EN-completo.mp4", "d": "15:41"}, "videos": [{"n": "01", "t": "Flight plan", "d": "0:44", "f": "EN-01-Flight-plan.mp4"}, {"n": "02", "t": "Aircraft and fuel", "d": "0:48", "f": "EN-02-Aircraft-and-fuel.mp4"}, {"n": "03", "t": "REA aeronautical charts", "d": "0:56", "f": "EN-03-REA-aeronautical-charts.mp4"}, {"n": "04", "t": "Exporting the flight plan", "d": "0:38", "f": "EN-04-Exporting-the-flight-plan.mp4"}, {"n": "05", "t": "Online ATC", "d": "0:41", "f": "EN-05-Online-ATC.mp4"}, {"n": "06", "t": "Elevation profile", "d": "0:46", "f": "EN-06-Elevation-profile.mp4"}, {"n": "07", "t": "Layers and airspace", "d": "0:46", "f": "EN-07-Layers-and-airspace.mp4"}, {"n": "08", "t": "Maps and airports", "d": "0:44", "f": "EN-08-Maps-and-airports.mp4"}, {"n": "09", "t": "Map brightness", "d": "0:33", "f": "EN-09-Map-brightness.mp4"}, {"n": "10", "t": "Notes", "d": "0:38", "f": "EN-10-Notes.mp4"}, {"n": "11", "t": "SimBrief and export", "d": "1:23", "f": "EN-11-SimBrief-and-export.mp4"}, {"n": "12", "t": "SID and departure chart", "d": "0:59", "f": "EN-12-SID-and-departure-chart.mp4"}, {"n": "13", "t": "STAR and arrival chart", "d": "0:53", "f": "EN-13-STAR-and-arrival-chart.mp4"}, {"n": "14", "t": "Approach chart", "d": "0:57", "f": "EN-14-Approach-chart.mp4"}, {"n": "15", "t": "Pin a chart on the map", "d": "1:04", "f": "EN-15-Pin-a-chart-on-the-map.mp4"}, {"n": "16", "t": "LT Planner settings", "d": "3:11", "f": "EN-16-LT-Planner-settings.mp4"}], "chapters": [{"t": "Add map types", "s": 8.867}, {"t": "Register aircraft profile", "s": 18.667}, {"t": "Change colors", "s": 40.533}, {"t": "Adjust icon behavior", "s": 52.0}, {"t": "Scenery library", "s": 61.267}, {"t": "Update AIRAC and airspaces", "s": 72.0}, {"t": "Check for updates", "s": 81.933}, {"t": "Import elevation data", "s": 90.0}, {"t": "Connect to simulator", "s": 101.2}, {"t": "openAIP airspaces", "s": 111.8}, {"t": "Tablet or phone (Wi-Fi)", "s": 124.067}, {"t": "Weather corridor", "s": 145.2}, {"t": "Languages", "s": 154.933}, {"t": "Account", "s": 162.4}, {"t": "Sign out", "s": 169.267}, {"t": "Help Center", "s": 176.133}]}, "es": {"full": {"f": "ES-completo.mp4", "d": "16:38"}, "videos": [{"n": "01", "t": "Plan de vuelo", "d": "0:45", "f": "ES-01-Plan-de-vuelo.mp4"}, {"n": "02", "t": "Aeronave y combustible", "d": "0:51", "f": "ES-02-Aeronave-y-combustible.mp4"}, {"n": "03", "t": "Cartas aeronáuticas REA", "d": "0:59", "f": "ES-03-Cartas-aeronauticas-REA.mp4"}, {"n": "04", "t": "Exportar el plan", "d": "0:41", "f": "ES-04-Exportar-el-plan.mp4"}, {"n": "05", "t": "Control ATC en línea", "d": "0:45", "f": "ES-05-Control-ATC-en-linea.mp4"}, {"n": "06", "t": "Perfil de elevación", "d": "0:47", "f": "ES-06-Perfil-de-elevacion.mp4"}, {"n": "07", "t": "Capas y espacios aéreos", "d": "0:50", "f": "ES-07-Capas-y-espacios-aereos.mp4"}, {"n": "08", "t": "Mapas y aeropuertos", "d": "0:46", "f": "ES-08-Mapas-y-aeropuertos.mp4"}, {"n": "09", "t": "Luminosidad del mapa", "d": "0:38", "f": "ES-09-Luminosidad-del-mapa.mp4"}, {"n": "10", "t": "Anotaciones", "d": "0:40", "f": "ES-10-Anotaciones.mp4"}, {"n": "11", "t": "SimBrief y exportación", "d": "1:27", "f": "ES-11-SimBrief-y-exportacion.mp4"}, {"n": "12", "t": "SID y carta de salida", "d": "0:59", "f": "ES-12-SID-y-carta-de-salida.mp4"}, {"n": "13", "t": "STAR y carta de llegada", "d": "0:55", "f": "ES-13-STAR-y-carta-de-llegada.mp4"}, {"n": "14", "t": "Carta de aproximación", "d": "1:00", "f": "ES-14-Carta-de-aproximacion.mp4"}, {"n": "15", "t": "Fijar una carta en el mapa", "d": "1:09", "f": "ES-15-Fijar-una-carta-en-el-mapa.mp4"}, {"n": "16", "t": "Configuración de LT Planner", "d": "3:26", "f": "ES-16-Configuracion-de-LT-Planner.mp4"}], "chapters": [{"t": "Añadir tipos de mapa", "s": 9.8}, {"t": "Registrar perfil de aeronave", "s": 20.4}, {"t": "Cambiar colores", "s": 42.933}, {"t": "Ajustar comportamiento de los iconos", "s": 56.133}, {"t": "Biblioteca de escenarios", "s": 66.2}, {"t": "Actualizar AIRAC y espacios aéreos", "s": 78.467}, {"t": "Buscar actualizaciones", "s": 88.867}, {"t": "Importar datos de elevación", "s": 98.067}, {"t": "Conectar al simulador", "s": 109.533}, {"t": "Espacios aéreos openAIP", "s": 120.733}, {"t": "Tablet o celular (Wi-Fi)", "s": 132.667}, {"t": "Corredor meteorológico", "s": 155.0}, {"t": "Idiomas", "s": 166.267}, {"t": "Cuenta", "s": 174.333}, {"t": "Salir de la cuenta", "s": 181.133}, {"t": "Centro de ayuda", "s": 188.8}]}};
+  var TXT = {"pt": {"title": "Central de Ajuda", "lead": "Aprenda a usar o LT Planner com vídeos curtos. Assista ao vídeo completo ou escolha só o assunto que você precisa.", "full": "Vídeo completo", "fulld": "Tudo sobre o LT Planner num vídeo só.", "parts": "Vídeos por assunto", "partsd": "Cada recurso explicado separadamente.", "chap": "Ir direto a uma configuração", "now": "Assistindo", "manual": "Manual completo (PDF)", "manuald": "O manual do programa, para ler ou imprimir.", "home": "Página inicial", "download": "Baixar o LT Planner", "sim": "Somente para simulação. Nunca use para navegação real.", "dev": "Desenvolvido por", "nofile": "Não foi possível tocar o vídeo aqui.", "open": "Abrir o vídeo"}, "en": {"title": "Help Center", "lead": "Learn to use LT Planner with short videos. Watch the full video or pick only the topic you need.", "full": "Full video", "fulld": "Everything about LT Planner in a single video.", "parts": "Videos by topic", "partsd": "Each feature explained on its own.", "chap": "Jump to a setting", "now": "Now playing", "manual": "Full manual (PDF)", "manuald": "The program manual, to read or print.", "home": "Home page", "download": "Download LT Planner", "sim": "For simulation only. Never use it for real navigation.", "dev": "Developed by", "nofile": "The video could not be played here.", "open": "Open the video"}, "es": {"title": "Centro de ayuda", "lead": "Aprenda a usar LT Planner con videos cortos. Mire el video completo o elija solo el tema que necesita.", "full": "Video completo", "fulld": "Todo sobre LT Planner en un solo video.", "parts": "Videos por tema", "partsd": "Cada función explicada por separado.", "chap": "Ir a una opción de configuración", "now": "Reproduciendo", "manual": "Manual completo (PDF)", "manuald": "El manual del programa, para leer o imprimir.", "home": "Página de inicio", "download": "Descargar LT Planner", "sim": "Solo para simulación. Nunca lo use para navegación real.", "dev": "Desarrollado por", "nofile": "No fue posible reproducir el video aquí.", "open": "Abrir el video"}};
+  var lang = "pt", current = null;
+  var video = document.getElementById("video");
+  function pick() {
+    var q = (new URLSearchParams(location.search).get("lang") || "").slice(0, 2).toLowerCase();
+    if (DATA[q]) return q;
+    try { var s = localStorage.getItem("lt-lang"); if (DATA[s]) return s; } catch (e) {}
+    var n = (navigator.language || "pt").slice(0, 2).toLowerCase();
+    return DATA[n] ? n : "pt";
+  }
+  function el(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    (kids || []).forEach(function (k) { e.appendChild(typeof k === "string" ? document.createTextNode(k) : k); });
+    return e;
+  }
+  function mmss(s) { s = Math.round(s); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); }
+  function play(file, title, start, auto) {
+    var src = REL + file;
+    if (video.getAttribute("src") !== src) { video.setAttribute("src", src); video.load(); }
+    current = { file: file, title: title };
+    var t = TXT[lang], now = document.getElementById("now");
+    now.textContent = "";
+    now.appendChild(document.createTextNode(t.now + ": "));
+    now.appendChild(el("strong", {}, [title]));
+    document.querySelectorAll(".vid").forEach(function (b) { b.setAttribute("aria-current", String(b.getAttribute("data-f") === file)); });
+    var go = function () { if (start) video.currentTime = start; if (auto) { var p = video.play(); if (p && p.catch) p.catch(function () {}); } };
+    if (video.readyState >= 1) go(); else video.addEventListener("loadedmetadata", go, { once: true });
+    if (auto) document.querySelector(".player").scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  video.addEventListener("error", function () {
+    if (!current) return;
+    var t = TXT[lang], now = document.getElementById("now");
+    now.textContent = t.nofile + " ";
+    now.appendChild(el("a", { href: REL + current.file, target: "_blank", rel: "noopener" }, [t.open]));
+  });
+  function render() {
+    var d = DATA[lang], t = TXT[lang];
+    document.documentElement.lang = { pt: "pt-BR", en: "en", es: "es" }[lang];
+    document.title = "LT Planner — " + t.title;
+    document.querySelectorAll("[data-t]").forEach(function (e) { e.textContent = t[e.getAttribute("data-t")]; });
+    document.querySelectorAll(".langs button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang)); });
+    var full = document.getElementById("full");
+    full.textContent = "";
+    full.appendChild(document.createTextNode("\u25B6  " + t.full));
+    full.appendChild(el("time", {}, [d.full.d]));
+    full.onclick = function () { play(d.full.f, t.full, 0, true); };
+    var box = document.getElementById("vids"); box.textContent = "";
+    d.videos.forEach(function (v) {
+      var b = el("button", { type: "button", "class": "vid", "data-f": v.f }, [el("b", {}, [v.n]), v.t, el("time", {}, [v.d])]);
+      b.onclick = function () { play(v.f, v.n + " · " + v.t, 0, true); };
+      box.appendChild(b);
+    });
+    var settings = d.videos[d.videos.length - 1];
+    var ch = document.getElementById("chaps"); ch.textContent = "";
+    d.chapters.forEach(function (c) {
+      var b = el("button", { type: "button" }, ["\u25B6 " + c.t, el("time", {}, [mmss(c.s)])]);
+      b.onclick = function () { play(settings.f, settings.n + " · " + settings.t + " — " + c.t, c.s, true); };
+      ch.appendChild(b);
+    });
+    document.getElementById("pdf").href = "assets/manual/LT-Planner-" + lang + ".pdf";
+    play(d.full.f, t.full, 0, false);
+  }
+  function setLang(l) {
+    lang = DATA[l] ? l : "pt";
+    try { localStorage.setItem("lt-lang", lang); } catch (e) {}
+    render();
+  }
+  document.querySelectorAll(".langs button").forEach(function (b) { b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); }); });
+  document.getElementById("year").textContent = new Date().getFullYear();
+  setLang(pick());
+})();
+</script>
+</body>
+</html>

@@ -353,3 +353,7 @@ a.acc-small { color: var(--cyan); }
   .gold-tour-body { text-align: center; }
   .gold-tour-btns { justify-content: center; }
 }
+
+/* Link da Central de Ajuda no menu */
+.menu a.help-link { color: var(--yellow); font-weight: 700; }
+.menu a.help-link::before { content: "?"; display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; margin-right: 6px; border-radius: 50%; background: var(--yellow); color: #0d1424; font-size: 12px; }
