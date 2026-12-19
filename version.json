@@ -1,24 +1,66 @@
 {
-  "version": "1.2.5",
-  "date": "2026-12-18",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.2.5/LT_Planner_Setup_V1.2.5.exe",
+  "version": "1.3.0",
+  "date": "2026-12-19",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.3.0/LT_Planner_Setup_V1.3.0.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "Procedimentos no mapa: o ponto da pista (RWxx) das aproximações agora fica na cabeceira, e não mais no meio da pista.",
-      "Cartas no mapa: cartas digitalizadas (sem texto no PDF) agora são conferidas pela leitura da imagem, inclusive quando o mapa está de lado na folha."
+      "Perfil 3D muito mais fluido: girar e arrastar agora roda liso, mesmo com muitas nuvens.",
+      "Giro de 360° no 3D, pelo controle ou arrastando com o mouse.",
+      "Nuvens cúmulos com o formato natural, sem ficarem espremidas e pontudas.",
+      "Relevo com degradê suave na cor escolhida, contorno escuro e uma sombra leve logo abaixo da borda, no 2D e no 3D.",
+      "Perfil de elevação agora vai de ponta a ponta da tela.",
+      "A tela de abertura voltou a mostrar o logo do LT Planner."
     ],
     "en": [
-      "Procedures on the map: the runway point (RWxx) of approaches is now shown at the runway threshold, no longer in the middle of the runway.",
-      "Charts on the map: scanned charts (no text in the PDF) are now checked by reading the image, also when the map is sideways on the page."
+      "Much smoother 3D profile: rotating and dragging now run smoothly, even with many clouds.",
+      "360° rotation in 3D, with the slider or by dragging with the mouse.",
+      "Cumulus clouds keep their natural shape, no longer squeezed and spiky.",
+      "Terrain with a soft gradient in the chosen color, a dark outline and a light shade just below the edge, in 2D and 3D.",
+      "The elevation profile now spans the full width of the screen.",
+      "The startup screen shows the LT Planner logo again."
     ],
     "es": [
-      "Procedimientos en el mapa: el punto de pista (RWxx) de las aproximaciones ahora aparece en la cabecera, y ya no en el medio de la pista.",
-      "Cartas en el mapa: las cartas escaneadas (sin texto en el PDF) ahora se verifican leyendo la imagen, también cuando el mapa está de costado en la hoja."
+      "Perfil 3D mucho más fluido: girar y arrastrar ahora va suave, incluso con muchas nubes.",
+      "Giro de 360° en 3D, con el control o arrastrando con el ratón.",
+      "Los cúmulos mantienen su forma natural, ya no aparecen aplastados y puntiagudos.",
+      "Relieve con degradado suave en el color elegido, contorno oscuro y una sombra leve justo debajo del borde, en 2D y 3D.",
+      "El perfil de elevación ahora ocupa todo el ancho de la pantalla.",
+      "La pantalla de inicio vuelve a mostrar el logo de LT Planner."
     ]
   },
   "history": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-19",
+      "notes": {
+        "pt": [
+          "Perfil 3D muito mais fluido: girar e arrastar agora roda liso, mesmo com muitas nuvens.",
+          "Giro de 360° no 3D, pelo controle ou arrastando com o mouse.",
+          "Nuvens cúmulos com o formato natural, sem ficarem espremidas e pontudas.",
+          "Relevo com degradê suave na cor escolhida, contorno escuro e uma sombra leve logo abaixo da borda, no 2D e no 3D.",
+          "Perfil de elevação agora vai de ponta a ponta da tela.",
+          "A tela de abertura voltou a mostrar o logo do LT Planner."
+        ],
+        "en": [
+          "Much smoother 3D profile: rotating and dragging now run smoothly, even with many clouds.",
+          "360° rotation in 3D, with the slider or by dragging with the mouse.",
+          "Cumulus clouds keep their natural shape, no longer squeezed and spiky.",
+          "Terrain with a soft gradient in the chosen color, a dark outline and a light shade just below the edge, in 2D and 3D.",
+          "The elevation profile now spans the full width of the screen.",
+          "The startup screen shows the LT Planner logo again."
+        ],
+        "es": [
+          "Perfil 3D mucho más fluido: girar y arrastrar ahora va suave, incluso con muchas nubes.",
+          "Giro de 360° en 3D, con el control o arrastrando con el ratón.",
+          "Los cúmulos mantienen su forma natural, ya no aparecen aplastados y puntiagudos.",
+          "Relieve con degradado suave en el color elegido, contorno oscuro y una sombra leve justo debajo del borde, en 2D y 3D.",
+          "El perfil de elevación ahora ocupa todo el ancho de la pantalla.",
+          "La pantalla de inicio vuelve a mostrar el logo de LT Planner."
+        ]
+      }
+    },
     {
       "version": "1.2.5",
       "date": "2026-12-18",
