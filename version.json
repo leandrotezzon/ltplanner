@@ -1,33 +1,42 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "date": "2026-12-18",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.2.4/LT_Planner_Setup_V1.2.4.exe",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.2.5/LT_Planner_Setup_V1.2.5.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "MSFS 2020: a base AIRAC agora é montada direto dos arquivos do simulador, sem precisar abrir o MSFS, em cerca de 7 minutos. Ficou mais completa: mais aeroportos, procedimentos, pistas e vagas.",
-      "MSFS 2020: os aeroportos com cenário na pasta Community entram com o desenho do cenário (pistas, pátios, taxiways e vagas). Navdata de terceiros na Community (Navigraph e outras) não interfere mais.",
-      "MSFS 2024: sem base ainda, o programa avisa para abrir o simulador; a base é montada com ele aberto.",
-      "Correções nas aproximações: altitude da arremetida, altitude do IAF e ângulo de descida.",
-      "Nova Central de Ajuda: no menu de configurações, abre a página do site com vídeos em português, inglês e espanhol (vídeo completo e vídeos por assunto)."
+      "Procedimentos no mapa: o ponto da pista (RWxx) das aproximações agora fica na cabeceira, e não mais no meio da pista.",
+      "Cartas no mapa: cartas digitalizadas (sem texto no PDF) agora são conferidas pela leitura da imagem, inclusive quando o mapa está de lado na folha."
     ],
     "en": [
-      "MSFS 2020: the AIRAC database is now built straight from the simulator files, without opening MSFS, in about 7 minutes. It is more complete: more airports, procedures, runways and parking spots.",
-      "MSFS 2020: airports with a scenery in the Community folder use the scenery layout (runways, aprons, taxiways and parking). Third-party navdata in Community (Navigraph and others) no longer interferes.",
-      "MSFS 2024: when there is no database yet, the program asks you to open the simulator; the database is built while it is open.",
-      "Approach fixes: missed approach altitude, IAF altitude and descent angle.",
-      "New Help Center: in the settings menu, it opens the website page with videos in Portuguese, English and Spanish (full video and videos by topic)."
+      "Procedures on the map: the runway point (RWxx) of approaches is now shown at the runway threshold, no longer in the middle of the runway.",
+      "Charts on the map: scanned charts (no text in the PDF) are now checked by reading the image, also when the map is sideways on the page."
     ],
     "es": [
-      "MSFS 2020: la base AIRAC ahora se arma directamente desde los archivos del simulador, sin abrir MSFS, en unos 7 minutos. Es más completa: más aeropuertos, procedimientos, pistas y posiciones de estacionamiento.",
-      "MSFS 2020: los aeropuertos con escenario en la carpeta Community usan el diseño del escenario (pistas, plataformas, calles de rodaje y estacionamientos). La navdata de terceros en Community (Navigraph y otras) ya no interfiere.",
-      "MSFS 2024: si todavía no hay base, el programa pide abrir el simulador; la base se arma con él abierto.",
-      "Correcciones en las aproximaciones: altitud de aproximación frustrada, altitud del IAF y ángulo de descenso.",
-      "Nuevo Centro de ayuda: en el menú de configuración, abre la página del sitio con videos en portugués, inglés y español (video completo y videos por tema)."
+      "Procedimientos en el mapa: el punto de pista (RWxx) de las aproximaciones ahora aparece en la cabecera, y ya no en el medio de la pista.",
+      "Cartas en el mapa: las cartas escaneadas (sin texto en el PDF) ahora se verifican leyendo la imagen, también cuando el mapa está de costado en la hoja."
     ]
   },
   "history": [
+    {
+      "version": "1.2.5",
+      "date": "2026-12-18",
+      "notes": {
+        "pt": [
+          "Procedimentos no mapa: o ponto da pista (RWxx) das aproximações agora fica na cabeceira, e não mais no meio da pista.",
+          "Cartas no mapa: cartas digitalizadas (sem texto no PDF) agora são conferidas pela leitura da imagem, inclusive quando o mapa está de lado na folha."
+        ],
+        "en": [
+          "Procedures on the map: the runway point (RWxx) of approaches is now shown at the runway threshold, no longer in the middle of the runway.",
+          "Charts on the map: scanned charts (no text in the PDF) are now checked by reading the image, also when the map is sideways on the page."
+        ],
+        "es": [
+          "Procedimientos en el mapa: el punto de pista (RWxx) de las aproximaciones ahora aparece en la cabecera, y ya no en el medio de la pista.",
+          "Cartas en el mapa: las cartas escaneadas (sin texto en el PDF) ahora se verifican leyendo la imagen, también cuando el mapa está de costado en la hoja."
+        ]
+      }
+    },
     {
       "version": "1.2.4",
       "date": "2026-12-18",
