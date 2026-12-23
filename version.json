@@ -1,24 +1,78 @@
 {
-  "version": "1.3.1",
-  "date": "2026-12-20",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.3.1/LT_Planner_Setup_V1.3.1.exe",
+  "version": "1.3.6",
+  "date": "2026-12-22",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.3.6/LT_Planner_Setup_V1.3.6.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "No MSFS 2020 e 2024, a presença da Navigraph na pasta Community não bloqueia mais a geração ou a atualização da base AIRAC.",
-      "O catálogo continua identificando aeroportos personalizados e ignora os pacotes de navegação da Navigraph."
+      "Base de navegação do MSFS 2024 mais rápida: a leitura pelo SimConnect foi otimizada e a base é montada em bem menos tempo.",
+      "AIRAC sempre em dia, sem avisos: o LT Planner acompanha a navdata do simulador sozinho, confere o conteúdo dos arquivos com alta precisão e só pede para você clicar em Atualizar quando a base nova está pronta.",
+      "Aeroportos da Community identificados automaticamente: no MSFS 2024, as pastas Community e Community2024 (Addons Linker); no MSFS 2020, a Community. Ao ativar ou tirar um cenário, o mapa se atualiza sozinho.",
+      "A pasta Packages é lida sempre do simulador (UserCfg.opt): mover o simulador para outro disco não exige nenhuma configuração.",
+      "Relevo do perfil totalmente automático: os dados de elevação são baixados só para a região da sua rota, sem precisar inserir nada.",
+      "Nuvens mais bonitas e fiéis ao tempo real: cúmulos, camadas, nevoeiro, névoa e céu encoberto com aparência fotográfica, mais variedade e na altitude certa, usando também os METAR da REDEMET.",
+      "Indicador da base e dos espaços aéreos no rodapé, ao lado do simulador conectado, com o andamento em porcentagem.",
+      "Janela de Anotações agora pode ser arrastada para qualquer lugar do mapa."
     ],
     "en": [
-      "In MSFS 2020 and 2024, having Navigraph in the Community folder no longer blocks AIRAC database creation or updates.",
-      "The scenery catalog still detects custom airports and skips Navigraph navigation data packages."
+      "Faster MSFS 2024 navigation database: reading through SimConnect was optimized and the database is built in much less time.",
+      "AIRAC always up to date, with no prompts: LT Planner follows the simulator navdata on its own, checks the file contents with high accuracy and only asks you to click Update when the new database is ready.",
+      "Community airports detected automatically: in MSFS 2024, the Community and Community2024 (Addons Linker) folders; in MSFS 2020, the Community folder. When you add or remove a scenery, the map updates by itself.",
+      "The Packages folder is always read from the simulator (UserCfg.opt): moving the simulator to another drive needs no setup.",
+      "Fully automatic profile terrain: elevation data is downloaded only for your route area, nothing to add by hand.",
+      "Nicer clouds that match real weather: cumulus, layers, fog, mist and overcast skies with a photographic look, more variety and at the right altitude, also using REDEMET METARs.",
+      "Database and airspace status in the bottom bar, next to the connected simulator, with progress in percent.",
+      "The Notes window can now be dragged anywhere on the map."
     ],
     "es": [
-      "En MSFS 2020 y 2024, la presencia de Navigraph en la carpeta Community ya no bloquea la creación ni la actualización de la base AIRAC.",
-      "El catálogo sigue detectando aeropuertos personalizados e ignora los paquetes de datos de navegación de Navigraph."
+      "Base de navegación de MSFS 2024 más rápida: la lectura por SimConnect fue optimizada y la base se arma en mucho menos tiempo.",
+      "AIRAC siempre al día, sin avisos: LT Planner sigue solo la navdata del simulador, verifica el contenido de los archivos con alta precisión y solo le pide hacer clic en Actualizar cuando la nueva base está lista.",
+      "Aeropuertos de Community detectados automáticamente: en MSFS 2024, las carpetas Community y Community2024 (Addons Linker); en MSFS 2020, la Community. Al activar o quitar un escenario, el mapa se actualiza solo.",
+      "La carpeta Packages se lee siempre del simulador (UserCfg.opt): mover el simulador a otro disco no requiere ninguna configuración.",
+      "Relieve del perfil totalmente automático: los datos de elevación se descargan solo para la zona de su ruta, sin tener que agregar nada.",
+      "Nubes más bonitas y fieles al tiempo real: cúmulos, capas, niebla, neblina y cielo cubierto con aspecto fotográfico, más variedad y a la altitud correcta, usando también los METAR de REDEMET.",
+      "Indicador de la base y de los espacios aéreos en la barra inferior, junto al simulador conectado, con el avance en porcentaje.",
+      "La ventana de Notas ahora se puede arrastrar a cualquier lugar del mapa."
     ]
   },
   "history": [
+    {
+      "version": "1.3.6",
+      "date": "2026-12-22",
+      "notes": {
+        "pt": [
+          "Base de navegação do MSFS 2024 mais rápida: a leitura pelo SimConnect foi otimizada e a base é montada em bem menos tempo.",
+          "AIRAC sempre em dia, sem avisos: o LT Planner acompanha a navdata do simulador sozinho, confere o conteúdo dos arquivos com alta precisão e só pede para você clicar em Atualizar quando a base nova está pronta.",
+          "Aeroportos da Community identificados automaticamente: no MSFS 2024, as pastas Community e Community2024 (Addons Linker); no MSFS 2020, a Community. Ao ativar ou tirar um cenário, o mapa se atualiza sozinho.",
+          "A pasta Packages é lida sempre do simulador (UserCfg.opt): mover o simulador para outro disco não exige nenhuma configuração.",
+          "Relevo do perfil totalmente automático: os dados de elevação são baixados só para a região da sua rota, sem precisar inserir nada.",
+          "Nuvens mais bonitas e fiéis ao tempo real: cúmulos, camadas, nevoeiro, névoa e céu encoberto com aparência fotográfica, mais variedade e na altitude certa, usando também os METAR da REDEMET.",
+          "Indicador da base e dos espaços aéreos no rodapé, ao lado do simulador conectado, com o andamento em porcentagem.",
+          "Janela de Anotações agora pode ser arrastada para qualquer lugar do mapa."
+        ],
+        "en": [
+          "Faster MSFS 2024 navigation database: reading through SimConnect was optimized and the database is built in much less time.",
+          "AIRAC always up to date, with no prompts: LT Planner follows the simulator navdata on its own, checks the file contents with high accuracy and only asks you to click Update when the new database is ready.",
+          "Community airports detected automatically: in MSFS 2024, the Community and Community2024 (Addons Linker) folders; in MSFS 2020, the Community folder. When you add or remove a scenery, the map updates by itself.",
+          "The Packages folder is always read from the simulator (UserCfg.opt): moving the simulator to another drive needs no setup.",
+          "Fully automatic profile terrain: elevation data is downloaded only for your route area, nothing to add by hand.",
+          "Nicer clouds that match real weather: cumulus, layers, fog, mist and overcast skies with a photographic look, more variety and at the right altitude, also using REDEMET METARs.",
+          "Database and airspace status in the bottom bar, next to the connected simulator, with progress in percent.",
+          "The Notes window can now be dragged anywhere on the map."
+        ],
+        "es": [
+          "Base de navegación de MSFS 2024 más rápida: la lectura por SimConnect fue optimizada y la base se arma en mucho menos tiempo.",
+          "AIRAC siempre al día, sin avisos: LT Planner sigue solo la navdata del simulador, verifica el contenido de los archivos con alta precisión y solo le pide hacer clic en Actualizar cuando la nueva base está lista.",
+          "Aeropuertos de Community detectados automáticamente: en MSFS 2024, las carpetas Community y Community2024 (Addons Linker); en MSFS 2020, la Community. Al activar o quitar un escenario, el mapa se actualiza solo.",
+          "La carpeta Packages se lee siempre del simulador (UserCfg.opt): mover el simulador a otro disco no requiere ninguna configuración.",
+          "Relieve del perfil totalmente automático: los datos de elevación se descargan solo para la zona de su ruta, sin tener que agregar nada.",
+          "Nubes más bonitas y fieles al tiempo real: cúmulos, capas, niebla, neblina y cielo cubierto con aspecto fotográfico, más variedad y a la altitud correcta, usando también los METAR de REDEMET.",
+          "Indicador de la base y de los espacios aéreos en la barra inferior, junto al simulador conectado, con el avance en porcentaje.",
+          "La ventana de Notas ahora se puede arrastrar a cualquier lugar del mapa."
+        ]
+      }
+    },
     {
       "version": "1.3.1",
       "date": "2026-12-20",
