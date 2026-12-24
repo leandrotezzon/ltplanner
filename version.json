@@ -1,42 +1,84 @@
 {
-  "version": "1.3.6",
-  "date": "2026-12-22",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.3.6/LT_Planner_Setup_V1.3.6.exe",
+  "version": "1.4.0",
+  "date": "2026-12-24",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.4.0/LT_Planner_Setup_V1.4.0.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "Base de navegação do MSFS 2024 mais rápida: a leitura pelo SimConnect foi otimizada e a base é montada em bem menos tempo.",
-      "AIRAC sempre em dia, sem avisos: o LT Planner acompanha a navdata do simulador sozinho, confere o conteúdo dos arquivos com alta precisão e só pede para você clicar em Atualizar quando a base nova está pronta.",
-      "Aeroportos da Community identificados automaticamente: no MSFS 2024, as pastas Community e Community2024 (Addons Linker); no MSFS 2020, a Community. Ao ativar ou tirar um cenário, o mapa se atualiza sozinho.",
-      "A pasta Packages é lida sempre do simulador (UserCfg.opt): mover o simulador para outro disco não exige nenhuma configuração.",
-      "Relevo do perfil totalmente automático: os dados de elevação são baixados só para a região da sua rota, sem precisar inserir nada.",
-      "Nuvens mais bonitas e fiéis ao tempo real: cúmulos, camadas, nevoeiro, névoa e céu encoberto com aparência fotográfica, mais variedade e na altitude certa, usando também os METAR da REDEMET.",
-      "Indicador da base e dos espaços aéreos no rodapé, ao lado do simulador conectado, com o andamento em porcentagem.",
-      "Janela de Anotações agora pode ser arrastada para qualquer lugar do mapa."
+      "Mapa mais leve e sem o travamento que acontecia ao mostrar uma carta fora da tela. Se o mapa parar de funcionar, ele abre de novo sozinho, na mesma posição.",
+      "Cartas no mapa ganham um botão na barra de cima, na cor do procedimento: um clique leva até a carta fixada, outro volta para onde você estava, e o X tira a carta do mapa.",
+      "O botão da mira agora abre um menu para ir até a aeronave, a partida ou o destino.",
+      "Aeronaves mais bonitas no mapa e no perfil de elevação, com um desenho para cada tipo: monomotor, bimotor, jato executivo, jato comercial, quadrimotor e helicóptero. Vale também para VATSIM e IVAO.",
+      "No perfil 3D, a aeronave é um modelo 3D preso à rota: ela continua no seu ponto quando você gira. Fora do eixo, o perfil mostra a distância e o lado do desvio.",
+      "As nuvens do perfil não somem mais quando o simulador conecta, cai ou reconecta, e voltam sozinhas depois de uma falha da internet.",
+      "A exportação para o PMS50 GTN 750 agora leva a saída, a chegada e a aproximação com nome, pista e transição.",
+      "O LT Planner abre só uma vez: clicar de novo no ícone mostra a janela que já está aberta.",
+      "Menos memória em processadores com muitos núcleos. A qualidade das nuvens Econômica passa a ser o padrão; para mudar, abra as Configurações."
     ],
     "en": [
-      "Faster MSFS 2024 navigation database: reading through SimConnect was optimized and the database is built in much less time.",
-      "AIRAC always up to date, with no prompts: LT Planner follows the simulator navdata on its own, checks the file contents with high accuracy and only asks you to click Update when the new database is ready.",
-      "Community airports detected automatically: in MSFS 2024, the Community and Community2024 (Addons Linker) folders; in MSFS 2020, the Community folder. When you add or remove a scenery, the map updates by itself.",
-      "The Packages folder is always read from the simulator (UserCfg.opt): moving the simulator to another drive needs no setup.",
-      "Fully automatic profile terrain: elevation data is downloaded only for your route area, nothing to add by hand.",
-      "Nicer clouds that match real weather: cumulus, layers, fog, mist and overcast skies with a photographic look, more variety and at the right altitude, also using REDEMET METARs.",
-      "Database and airspace status in the bottom bar, next to the connected simulator, with progress in percent.",
-      "The Notes window can now be dragged anywhere on the map."
+      "Lighter map, without the freeze that happened when showing a chart that was off screen. If the map stops working, it reopens by itself at the same position.",
+      "Charts on the map get a button on the top bar, in the procedure color: one click goes to the pinned chart, another goes back to where you were, and the X removes the chart from the map.",
+      "The target button now opens a menu to go to the aircraft, the departure or the destination.",
+      "Better-looking aircraft on the map and on the elevation profile, with one drawing for each type: single-engine, twin, business jet, airliner, four-engine and helicopter. Also for VATSIM and IVAO.",
+      "On the 3D profile, the aircraft is a 3D model fixed to the route: it stays at its point as you rotate. When you are off the route, the profile shows how far and on which side.",
+      "Clouds on the profile no longer vanish when the simulator connects, drops or reconnects, and come back by themselves after an internet failure.",
+      "The PMS50 GTN 750 export now carries the departure, arrival and approach with name, runway and transition.",
+      "LT Planner opens only once: clicking the icon again shows the window that is already open.",
+      "Less memory on processors with many cores. Economy cloud quality is now the default; you can change it in Settings."
     ],
     "es": [
-      "Base de navegación de MSFS 2024 más rápida: la lectura por SimConnect fue optimizada y la base se arma en mucho menos tiempo.",
-      "AIRAC siempre al día, sin avisos: LT Planner sigue solo la navdata del simulador, verifica el contenido de los archivos con alta precisión y solo le pide hacer clic en Actualizar cuando la nueva base está lista.",
-      "Aeropuertos de Community detectados automáticamente: en MSFS 2024, las carpetas Community y Community2024 (Addons Linker); en MSFS 2020, la Community. Al activar o quitar un escenario, el mapa se actualiza solo.",
-      "La carpeta Packages se lee siempre del simulador (UserCfg.opt): mover el simulador a otro disco no requiere ninguna configuración.",
-      "Relieve del perfil totalmente automático: los datos de elevación se descargan solo para la zona de su ruta, sin tener que agregar nada.",
-      "Nubes más bonitas y fieles al tiempo real: cúmulos, capas, niebla, neblina y cielo cubierto con aspecto fotográfico, más variedad y a la altitud correcta, usando también los METAR de REDEMET.",
-      "Indicador de la base y de los espacios aéreos en la barra inferior, junto al simulador conectado, con el avance en porcentaje.",
-      "La ventana de Notas ahora se puede arrastrar a cualquier lugar del mapa."
+      "Mapa más liviano y sin el bloqueo que ocurría al mostrar una carta fuera de la pantalla. Si el mapa deja de funcionar, se vuelve a abrir solo en la misma posición.",
+      "Las cartas en el mapa tienen un botón en la barra superior, del color del procedimiento: un clic lleva a la carta fijada, otro vuelve a donde estaba, y la X quita la carta del mapa.",
+      "El botón de la mira ahora abre un menú para ir a la aeronave, la salida o el destino.",
+      "Aeronaves más bonitas en el mapa y en el perfil de elevación, con un dibujo para cada tipo: monomotor, bimotor, jet ejecutivo, avión comercial, cuatrimotor y helicóptero. También para VATSIM e IVAO.",
+      "En el perfil 3D, la aeronave es un modelo 3D fijo a la ruta: queda en su punto cuando usted gira. Fuera del eje, el perfil muestra la distancia y el lado del desvío.",
+      "Las nubes del perfil ya no desaparecen cuando el simulador se conecta, se cae o se reconecta, y vuelven solas después de un fallo de internet.",
+      "La exportación para el PMS50 GTN 750 ahora lleva la salida, la llegada y la aproximación con nombre, pista y transición.",
+      "LT Planner se abre una sola vez: al hacer clic de nuevo en el icono se muestra la ventana que ya está abierta.",
+      "Menos memoria en procesadores con muchos núcleos. La calidad de nubes Económica pasa a ser la predeterminada; puede cambiarla en Configuración."
     ]
   },
   "history": [
+    {
+      "version": "1.4.0",
+      "date": "2026-12-24",
+      "notes": {
+        "pt": [
+          "Mapa mais leve e sem o travamento que acontecia ao mostrar uma carta fora da tela. Se o mapa parar de funcionar, ele abre de novo sozinho, na mesma posição.",
+          "Cartas no mapa ganham um botão na barra de cima, na cor do procedimento: um clique leva até a carta fixada, outro volta para onde você estava, e o X tira a carta do mapa.",
+          "O botão da mira agora abre um menu para ir até a aeronave, a partida ou o destino.",
+          "Aeronaves mais bonitas no mapa e no perfil de elevação, com um desenho para cada tipo: monomotor, bimotor, jato executivo, jato comercial, quadrimotor e helicóptero. Vale também para VATSIM e IVAO.",
+          "No perfil 3D, a aeronave é um modelo 3D preso à rota: ela continua no seu ponto quando você gira. Fora do eixo, o perfil mostra a distância e o lado do desvio.",
+          "As nuvens do perfil não somem mais quando o simulador conecta, cai ou reconecta, e voltam sozinhas depois de uma falha da internet.",
+          "A exportação para o PMS50 GTN 750 agora leva a saída, a chegada e a aproximação com nome, pista e transição.",
+          "O LT Planner abre só uma vez: clicar de novo no ícone mostra a janela que já está aberta.",
+          "Menos memória em processadores com muitos núcleos. A qualidade das nuvens Econômica passa a ser o padrão; para mudar, abra as Configurações."
+        ],
+        "en": [
+          "Lighter map, without the freeze that happened when showing a chart that was off screen. If the map stops working, it reopens by itself at the same position.",
+          "Charts on the map get a button on the top bar, in the procedure color: one click goes to the pinned chart, another goes back to where you were, and the X removes the chart from the map.",
+          "The target button now opens a menu to go to the aircraft, the departure or the destination.",
+          "Better-looking aircraft on the map and on the elevation profile, with one drawing for each type: single-engine, twin, business jet, airliner, four-engine and helicopter. Also for VATSIM and IVAO.",
+          "On the 3D profile, the aircraft is a 3D model fixed to the route: it stays at its point as you rotate. When you are off the route, the profile shows how far and on which side.",
+          "Clouds on the profile no longer vanish when the simulator connects, drops or reconnects, and come back by themselves after an internet failure.",
+          "The PMS50 GTN 750 export now carries the departure, arrival and approach with name, runway and transition.",
+          "LT Planner opens only once: clicking the icon again shows the window that is already open.",
+          "Less memory on processors with many cores. Economy cloud quality is now the default; you can change it in Settings."
+        ],
+        "es": [
+          "Mapa más liviano y sin el bloqueo que ocurría al mostrar una carta fuera de la pantalla. Si el mapa deja de funcionar, se vuelve a abrir solo en la misma posición.",
+          "Las cartas en el mapa tienen un botón en la barra superior, del color del procedimiento: un clic lleva a la carta fijada, otro vuelve a donde estaba, y la X quita la carta del mapa.",
+          "El botón de la mira ahora abre un menú para ir a la aeronave, la salida o el destino.",
+          "Aeronaves más bonitas en el mapa y en el perfil de elevación, con un dibujo para cada tipo: monomotor, bimotor, jet ejecutivo, avión comercial, cuatrimotor y helicóptero. También para VATSIM e IVAO.",
+          "En el perfil 3D, la aeronave es un modelo 3D fijo a la ruta: queda en su punto cuando usted gira. Fuera del eje, el perfil muestra la distancia y el lado del desvío.",
+          "Las nubes del perfil ya no desaparecen cuando el simulador se conecta, se cae o se reconecta, y vuelven solas después de un fallo de internet.",
+          "La exportación para el PMS50 GTN 750 ahora lleva la salida, la llegada y la aproximación con nombre, pista y transición.",
+          "LT Planner se abre una sola vez: al hacer clic de nuevo en el icono se muestra la ventana que ya está abierta.",
+          "Menos memoria en procesadores con muchos núcleos. La calidad de nubes Económica pasa a ser la predeterminada; puede cambiarla en Configuración."
+        ]
+      }
+    },
     {
       "version": "1.3.6",
       "date": "2026-12-22",
