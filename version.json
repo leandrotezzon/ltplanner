@@ -1,45 +1,60 @@
 {
-  "version": "1.4.0",
-  "date": "2026-12-24",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.4.0/LT_Planner_Setup_V1.4.0.exe",
+  "version": "1.4.2",
+  "date": "2026-12-27",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.4.2/LT_Planner_Setup_V1.4.2.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "Mapa mais leve e sem o travamento que acontecia ao mostrar uma carta fora da tela. Se o mapa parar de funcionar, ele abre de novo sozinho, na mesma posição.",
-      "Cartas no mapa ganham um botão na barra de cima, na cor do procedimento: um clique leva até a carta fixada, outro volta para onde você estava, e o X tira a carta do mapa.",
-      "O botão da mira agora abre um menu para ir até a aeronave, a partida ou o destino.",
-      "Aeronaves mais bonitas no mapa e no perfil de elevação, com um desenho para cada tipo: monomotor, bimotor, jato executivo, jato comercial, quadrimotor e helicóptero. Vale também para VATSIM e IVAO.",
-      "No perfil 3D, a aeronave é um modelo 3D preso à rota: ela continua no seu ponto quando você gira. Fora do eixo, o perfil mostra a distância e o lado do desvio.",
-      "As nuvens do perfil não somem mais quando o simulador conecta, cai ou reconecta, e voltam sozinhas depois de uma falha da internet.",
-      "A exportação para o PMS50 GTN 750 agora leva a saída, a chegada e a aproximação com nome, pista e transição.",
-      "O LT Planner abre só uma vez: clicar de novo no ícone mostra a janela que já está aberta.",
-      "Menos memória em processadores com muitos núcleos. A qualidade das nuvens Econômica passa a ser o padrão; para mudar, abra as Configurações."
+      "O botão Seguir a aeronave agora vale também para o perfil de elevação, no 2D e no 3D: com zoom, a aeronave fica no centro e o perfil desliza. Com a rota inteira na tela, ela anda pelo perfil. Arrastar o perfil com zoom desliga o Seguir.",
+      "No perfil 3D, a aeronave aparece ao lado da rota quando você se afasta dela, do lado certo, e aponta para onde está voando.",
+      "A mais de 2 NM da rota, a aeronave some do perfil e um aviso mostra a distância. Ela volta sozinha quando você se aproxima da rota.",
+      "O zoom do perfil 3D agora separa as nuvens, como no 2D, para ver melhor a profundidade. O zoom máximo passou de 8 para 20 vezes.",
+      "Perfil 3D mais leve com zoom: o que está fora da tela não é mais desenhado."
     ],
     "en": [
-      "Lighter map, without the freeze that happened when showing a chart that was off screen. If the map stops working, it reopens by itself at the same position.",
-      "Charts on the map get a button on the top bar, in the procedure color: one click goes to the pinned chart, another goes back to where you were, and the X removes the chart from the map.",
-      "The target button now opens a menu to go to the aircraft, the departure or the destination.",
-      "Better-looking aircraft on the map and on the elevation profile, with one drawing for each type: single-engine, twin, business jet, airliner, four-engine and helicopter. Also for VATSIM and IVAO.",
-      "On the 3D profile, the aircraft is a 3D model fixed to the route: it stays at its point as you rotate. When you are off the route, the profile shows how far and on which side.",
-      "Clouds on the profile no longer vanish when the simulator connects, drops or reconnects, and come back by themselves after an internet failure.",
-      "The PMS50 GTN 750 export now carries the departure, arrival and approach with name, runway and transition.",
-      "LT Planner opens only once: clicking the icon again shows the window that is already open.",
-      "Less memory on processors with many cores. Economy cloud quality is now the default; you can change it in Settings."
+      "The Follow aircraft button now also works on the elevation profile, in 2D and 3D: when zoomed in, the aircraft stays in the center and the profile slides. With the whole route on screen, it moves along the profile. Dragging the zoomed profile turns Follow off.",
+      "On the 3D profile, the aircraft is shown beside the route when you move away from it, on the correct side, and points where it is flying.",
+      "More than 2 NM from the route, the aircraft disappears from the profile and a notice shows the distance. It comes back by itself when you get close to the route.",
+      "Zooming the 3D profile now spreads the clouds apart, as in 2D, so depth is easier to see. Maximum zoom went from 8 to 20 times.",
+      "Lighter 3D profile when zoomed in: what is off screen is no longer drawn."
     ],
     "es": [
-      "Mapa más liviano y sin el bloqueo que ocurría al mostrar una carta fuera de la pantalla. Si el mapa deja de funcionar, se vuelve a abrir solo en la misma posición.",
-      "Las cartas en el mapa tienen un botón en la barra superior, del color del procedimiento: un clic lleva a la carta fijada, otro vuelve a donde estaba, y la X quita la carta del mapa.",
-      "El botón de la mira ahora abre un menú para ir a la aeronave, la salida o el destino.",
-      "Aeronaves más bonitas en el mapa y en el perfil de elevación, con un dibujo para cada tipo: monomotor, bimotor, jet ejecutivo, avión comercial, cuatrimotor y helicóptero. También para VATSIM e IVAO.",
-      "En el perfil 3D, la aeronave es un modelo 3D fijo a la ruta: queda en su punto cuando usted gira. Fuera del eje, el perfil muestra la distancia y el lado del desvío.",
-      "Las nubes del perfil ya no desaparecen cuando el simulador se conecta, se cae o se reconecta, y vuelven solas después de un fallo de internet.",
-      "La exportación para el PMS50 GTN 750 ahora lleva la salida, la llegada y la aproximación con nombre, pista y transición.",
-      "LT Planner se abre una sola vez: al hacer clic de nuevo en el icono se muestra la ventana que ya está abierta.",
-      "Menos memoria en procesadores con muchos núcleos. La calidad de nubes Económica pasa a ser la predeterminada; puede cambiarla en Configuración."
+      "El botón Seguir la aeronave ahora también funciona en el perfil de elevación, en 2D y 3D: con zoom, la aeronave queda en el centro y el perfil se desliza. Con la ruta completa en pantalla, avanza por el perfil. Arrastrar el perfil con zoom desactiva Seguir.",
+      "En el perfil 3D, la aeronave aparece al lado de la ruta cuando usted se aleja de ella, del lado correcto, y apunta hacia donde vuela.",
+      "A más de 2 NM de la ruta, la aeronave desaparece del perfil y un aviso muestra la distancia. Vuelve sola cuando usted se acerca a la ruta.",
+      "El zoom del perfil 3D ahora separa las nubes, como en 2D, para ver mejor la profundidad. El zoom máximo pasó de 8 a 20 veces.",
+      "Perfil 3D más liviano con zoom: lo que está fuera de la pantalla ya no se dibuja."
     ]
   },
   "history": [
+    {
+      "version": "1.4.2",
+      "date": "2026-12-27",
+      "notes": {
+        "pt": [
+          "O botão Seguir a aeronave agora vale também para o perfil de elevação, no 2D e no 3D: com zoom, a aeronave fica no centro e o perfil desliza. Com a rota inteira na tela, ela anda pelo perfil. Arrastar o perfil com zoom desliga o Seguir.",
+          "No perfil 3D, a aeronave aparece ao lado da rota quando você se afasta dela, do lado certo, e aponta para onde está voando.",
+          "A mais de 2 NM da rota, a aeronave some do perfil e um aviso mostra a distância. Ela volta sozinha quando você se aproxima da rota.",
+          "O zoom do perfil 3D agora separa as nuvens, como no 2D, para ver melhor a profundidade. O zoom máximo passou de 8 para 20 vezes.",
+          "Perfil 3D mais leve com zoom: o que está fora da tela não é mais desenhado."
+        ],
+        "en": [
+          "The Follow aircraft button now also works on the elevation profile, in 2D and 3D: when zoomed in, the aircraft stays in the center and the profile slides. With the whole route on screen, it moves along the profile. Dragging the zoomed profile turns Follow off.",
+          "On the 3D profile, the aircraft is shown beside the route when you move away from it, on the correct side, and points where it is flying.",
+          "More than 2 NM from the route, the aircraft disappears from the profile and a notice shows the distance. It comes back by itself when you get close to the route.",
+          "Zooming the 3D profile now spreads the clouds apart, as in 2D, so depth is easier to see. Maximum zoom went from 8 to 20 times.",
+          "Lighter 3D profile when zoomed in: what is off screen is no longer drawn."
+        ],
+        "es": [
+          "El botón Seguir la aeronave ahora también funciona en el perfil de elevación, en 2D y 3D: con zoom, la aeronave queda en el centro y el perfil se desliza. Con la ruta completa en pantalla, avanza por el perfil. Arrastrar el perfil con zoom desactiva Seguir.",
+          "En el perfil 3D, la aeronave aparece al lado de la ruta cuando usted se aleja de ella, del lado correcto, y apunta hacia donde vuela.",
+          "A más de 2 NM de la ruta, la aeronave desaparece del perfil y un aviso muestra la distancia. Vuelve sola cuando usted se acerca a la ruta.",
+          "El zoom del perfil 3D ahora separa las nubes, como en 2D, para ver mejor la profundidad. El zoom máximo pasó de 8 a 20 veces.",
+          "Perfil 3D más liviano con zoom: lo que está fuera de la pantalla ya no se dibuja."
+        ]
+      }
+    },
     {
       "version": "1.4.0",
       "date": "2026-12-24",
