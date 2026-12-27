@@ -1,33 +1,60 @@
 {
-  "version": "1.4.2",
+  "version": "1.4.3",
   "date": "2026-12-27",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.4.2/LT_Planner_Setup_V1.4.2.exe",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.4.3/LT_Planner_Setup_V1.4.3.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "O botão Seguir a aeronave agora vale também para o perfil de elevação, no 2D e no 3D: com zoom, a aeronave fica no centro e o perfil desliza. Com a rota inteira na tela, ela anda pelo perfil. Arrastar o perfil com zoom desliga o Seguir.",
-      "No perfil 3D, a aeronave aparece ao lado da rota quando você se afasta dela, do lado certo, e aponta para onde está voando.",
-      "A mais de 2 NM da rota, a aeronave some do perfil e um aviso mostra a distância. Ela volta sozinha quando você se aproxima da rota.",
-      "O zoom do perfil 3D agora separa as nuvens, como no 2D, para ver melhor a profundidade. O zoom máximo passou de 8 para 20 vezes.",
-      "Perfil 3D mais leve com zoom: o que está fora da tela não é mais desenhado."
+      "Primeira vez no programa: se você tentar fazer um plano de voo antes de a base de navegação ficar pronta, uma mensagem explica que é preciso esperar, mostra a porcentagem e abre o progresso com um clique.",
+      "Cada simulador usa a própria base: ao abrir o MSFS 2020 ou o MSFS 2024, o LT Planner troca sozinho para a base dele e só prepara a que faltar.",
+      "Na primeira vez, se o MSFS 2020 estiver instalado, a base dele começa a ser preparada sem precisar abrir o simulador.",
+      "A janela de atualização mostra em destaque de qual simulador é a base.",
+      "Se a leitura da base sair com defeito, o programa apaga a parte incompleta e começa de novo sozinho. Se o erro continuar, aparece o botão \"Começar do zero\". A base em uso não é apagada."
     ],
     "en": [
-      "The Follow aircraft button now also works on the elevation profile, in 2D and 3D: when zoomed in, the aircraft stays in the center and the profile slides. With the whole route on screen, it moves along the profile. Dragging the zoomed profile turns Follow off.",
-      "On the 3D profile, the aircraft is shown beside the route when you move away from it, on the correct side, and points where it is flying.",
-      "More than 2 NM from the route, the aircraft disappears from the profile and a notice shows the distance. It comes back by itself when you get close to the route.",
-      "Zooming the 3D profile now spreads the clouds apart, as in 2D, so depth is easier to see. Maximum zoom went from 8 to 20 times.",
-      "Lighter 3D profile when zoomed in: what is off screen is no longer drawn."
+      "First time in the program: if you try to make a flight plan before the navigation database is ready, a message explains that you need to wait, shows the percentage and opens the progress window with one click.",
+      "Each simulator uses its own database: when you open MSFS 2020 or MSFS 2024, LT Planner switches to its database by itself and prepares only the one that is missing.",
+      "The first time, if MSFS 2020 is installed, its database starts being prepared without opening the simulator.",
+      "The update window now highlights which simulator the database belongs to.",
+      "If the database reading turns out faulty, the program deletes the incomplete part and starts over by itself. If the error continues, a \"Start over\" button appears. The database in use is not deleted."
     ],
     "es": [
-      "El botón Seguir la aeronave ahora también funciona en el perfil de elevación, en 2D y 3D: con zoom, la aeronave queda en el centro y el perfil se desliza. Con la ruta completa en pantalla, avanza por el perfil. Arrastrar el perfil con zoom desactiva Seguir.",
-      "En el perfil 3D, la aeronave aparece al lado de la ruta cuando usted se aleja de ella, del lado correcto, y apunta hacia donde vuela.",
-      "A más de 2 NM de la ruta, la aeronave desaparece del perfil y un aviso muestra la distancia. Vuelve sola cuando usted se acerca a la ruta.",
-      "El zoom del perfil 3D ahora separa las nubes, como en 2D, para ver mejor la profundidad. El zoom máximo pasó de 8 a 20 veces.",
-      "Perfil 3D más liviano con zoom: lo que está fuera de la pantalla ya no se dibuja."
+      "Primera vez en el programa: si intenta hacer un plan de vuelo antes de que la base de navegación esté lista, un mensaje explica que debe esperar, muestra el porcentaje y abre el progreso con un clic.",
+      "Cada simulador usa su propia base: al abrir MSFS 2020 o MSFS 2024, LT Planner cambia solo a la base de ese simulador y prepara únicamente la que falte.",
+      "La primera vez, si MSFS 2020 está instalado, su base empieza a prepararse sin abrir el simulador.",
+      "La ventana de actualización destaca de qué simulador es la base.",
+      "Si la lectura de la base sale defectuosa, el programa borra la parte incompleta y empieza de nuevo solo. Si el error continúa, aparece el botón \"Empezar de cero\". La base en uso no se borra."
     ]
   },
   "history": [
+    {
+      "version": "1.4.3",
+      "date": "2026-12-27",
+      "notes": {
+        "pt": [
+          "Primeira vez no programa: se você tentar fazer um plano de voo antes de a base de navegação ficar pronta, uma mensagem explica que é preciso esperar, mostra a porcentagem e abre o progresso com um clique.",
+          "Cada simulador usa a própria base: ao abrir o MSFS 2020 ou o MSFS 2024, o LT Planner troca sozinho para a base dele e só prepara a que faltar.",
+          "Na primeira vez, se o MSFS 2020 estiver instalado, a base dele começa a ser preparada sem precisar abrir o simulador.",
+          "A janela de atualização mostra em destaque de qual simulador é a base.",
+          "Se a leitura da base sair com defeito, o programa apaga a parte incompleta e começa de novo sozinho. Se o erro continuar, aparece o botão \"Começar do zero\". A base em uso não é apagada."
+        ],
+        "en": [
+          "First time in the program: if you try to make a flight plan before the navigation database is ready, a message explains that you need to wait, shows the percentage and opens the progress window with one click.",
+          "Each simulator uses its own database: when you open MSFS 2020 or MSFS 2024, LT Planner switches to its database by itself and prepares only the one that is missing.",
+          "The first time, if MSFS 2020 is installed, its database starts being prepared without opening the simulator.",
+          "The update window now highlights which simulator the database belongs to.",
+          "If the database reading turns out faulty, the program deletes the incomplete part and starts over by itself. If the error continues, a \"Start over\" button appears. The database in use is not deleted."
+        ],
+        "es": [
+          "Primera vez en el programa: si intenta hacer un plan de vuelo antes de que la base de navegación esté lista, un mensaje explica que debe esperar, muestra el porcentaje y abre el progreso con un clic.",
+          "Cada simulador usa su propia base: al abrir MSFS 2020 o MSFS 2024, LT Planner cambia solo a la base de ese simulador y prepara únicamente la que falte.",
+          "La primera vez, si MSFS 2020 está instalado, su base empieza a prepararse sin abrir el simulador.",
+          "La ventana de actualización destaca de qué simulador es la base.",
+          "Si la lectura de la base sale defectuosa, el programa borra la parte incompleta y empieza de nuevo solo. Si el error continúa, aparece el botón \"Empezar de cero\". La base en uso no se borra."
+        ]
+      }
+    },
     {
       "version": "1.4.2",
       "date": "2026-12-27",
