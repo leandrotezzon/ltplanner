@@ -1,33 +1,48 @@
 {
-  "version": "1.4.3",
-  "date": "2026-12-27",
-  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.4.3/LT_Planner_Setup_V1.4.3.exe",
+  "version": "1.4.4",
+  "date": "2027-01-01",
+  "download_url": "https://github.com/leandrotezzon/ltplanner/releases/download/v1.4.4/LT_Planner_Setup_V1.4.4.exe",
   "page_url": "https://leandrotezzon.github.io/ltplanner/",
   "repo_url": "https://github.com/leandrotezzon/ltplanner",
   "notes": {
     "pt": [
-      "Primeira vez no programa: se você tentar fazer um plano de voo antes de a base de navegação ficar pronta, uma mensagem explica que é preciso esperar, mostra a porcentagem e abre o progresso com um clique.",
-      "Cada simulador usa a própria base: ao abrir o MSFS 2020 ou o MSFS 2024, o LT Planner troca sozinho para a base dele e só prepara a que faltar.",
-      "Na primeira vez, se o MSFS 2020 estiver instalado, a base dele começa a ser preparada sem precisar abrir o simulador.",
-      "A janela de atualização mostra em destaque de qual simulador é a base.",
-      "Se a leitura da base sair com defeito, o programa apaga a parte incompleta e começa de novo sozinho. Se o erro continuar, aparece o botão \"Começar do zero\". A base em uso não é apagada."
+      "Acesso pela rede preparado para tablets dentro da cabine do simulador: o tablet abre a página do LT Planner no próprio avião, com o mesmo código de 6 números usado no celular.",
+      "A página para tablet e celular funciona também em navegadores mais antigos.",
+      "Os planos PLN exportados aparecem no tablet da cabine, que manda o escolhido direto para o G1000."
     ],
     "en": [
-      "First time in the program: if you try to make a flight plan before the navigation database is ready, a message explains that you need to wait, shows the percentage and opens the progress window with one click.",
-      "Each simulator uses its own database: when you open MSFS 2020 or MSFS 2024, LT Planner switches to its database by itself and prepares only the one that is missing.",
-      "The first time, if MSFS 2020 is installed, its database starts being prepared without opening the simulator.",
-      "The update window now highlights which simulator the database belongs to.",
-      "If the database reading turns out faulty, the program deletes the incomplete part and starts over by itself. If the error continues, a \"Start over\" button appears. The database in use is not deleted."
+      "Network access is ready for tablets inside the simulator cockpit: the tablet opens the LT Planner page in the aircraft itself, with the same 6-digit code used on the phone.",
+      "The tablet and phone page also works in older browsers.",
+      "Exported PLN plans show up on the cockpit tablet, which sends the chosen one straight to the G1000."
     ],
     "es": [
-      "Primera vez en el programa: si intenta hacer un plan de vuelo antes de que la base de navegación esté lista, un mensaje explica que debe esperar, muestra el porcentaje y abre el progreso con un clic.",
-      "Cada simulador usa su propia base: al abrir MSFS 2020 o MSFS 2024, LT Planner cambia solo a la base de ese simulador y prepara únicamente la que falte.",
-      "La primera vez, si MSFS 2020 está instalado, su base empieza a prepararse sin abrir el simulador.",
-      "La ventana de actualización destaca de qué simulador es la base.",
-      "Si la lectura de la base sale defectuosa, el programa borra la parte incompleta y empieza de nuevo solo. Si el error continúa, aparece el botón \"Empezar de cero\". La base en uso no se borra."
+      "El acceso por la red está preparado para tabletas dentro de la cabina del simulador: la tableta abre la página de LT Planner en el propio avión, con el mismo código de 6 números que se usa en el teléfono.",
+      "La página para tableta y teléfono también funciona en navegadores más antiguos.",
+      "Los planes PLN exportados aparecen en la tableta de la cabina, que envía el elegido directamente al G1000."
     ]
   },
   "history": [
+    {
+      "version": "1.4.4",
+      "date": "2027-01-01",
+      "notes": {
+        "pt": [
+          "Acesso pela rede preparado para tablets dentro da cabine do simulador: o tablet abre a página do LT Planner no próprio avião, com o mesmo código de 6 números usado no celular.",
+          "A página para tablet e celular funciona também em navegadores mais antigos.",
+          "Os planos PLN exportados aparecem no tablet da cabine, que manda o escolhido direto para o G1000."
+        ],
+        "en": [
+          "Network access is ready for tablets inside the simulator cockpit: the tablet opens the LT Planner page in the aircraft itself, with the same 6-digit code used on the phone.",
+          "The tablet and phone page also works in older browsers.",
+          "Exported PLN plans show up on the cockpit tablet, which sends the chosen one straight to the G1000."
+        ],
+        "es": [
+          "El acceso por la red está preparado para tabletas dentro de la cabina del simulador: la tableta abre la página de LT Planner en el propio avión, con el mismo código de 6 números que se usa en el teléfono.",
+          "La página para tableta y teléfono también funciona en navegadores más antiguos.",
+          "Los planes PLN exportados aparecen en la tableta de la cabina, que envía el elegido directamente al G1000."
+        ]
+      }
+    },
     {
       "version": "1.4.3",
       "date": "2026-12-27",
